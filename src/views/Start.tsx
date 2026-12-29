@@ -92,7 +92,7 @@ export function Tuning() {
       <Dial value={v} goal={s.goal} known label="Tu señal hoy" />
       <div className="placed">
         <p>{base >= 5 ? 'Vas a empezar desde los cimientos: verbos, pronombres y preguntas, con vocabulario esencial. Las tareas largas del examen esperan hasta que esa base esté puesta.' : base > 0 ? `Tienes buena parte de la base. Cerramos ${base === 1 ? 'un hueco' : `${base} huecos`} y pasamos a la gramática del examen.` : 'La base ya está. Empiezas directo con lo que el examen pone a prueba.'}</p>
-        <p>{s.known.length > 0 ? <>Te saltamos {s.known.length} {s.known.length === 1 ? 'lección que ya dominas' : 'lecciones que ya dominas'}: {s.known.map(k => LESSONS.find(l => l.id === k)!.title).join('; ')}. Siguen abiertas por si quieres leerlas.</> : 'No te saltamos ninguna lección: las verás todas, en orden y a tu ritmo.'}</p>
+        <p>{s.known.length > 0 ? <>Te saltamos {s.known.length} {s.known.length === 1 ? 'lección que ya dominas' : 'lecciones que ya dominas'}{s.known.length <= 6 ? `: ${s.known.map(k => LESSONS.find(l => l.id === k)!.title).join('; ')}` : ''}. Siguen abiertas en <a href="#/curso">Lecciones</a> por si quieres leerlas.</> : 'No te saltamos ninguna lección: las verás todas, en orden y a tu ritmo.'}</p>
         {first && <p>Tu primera lección: <b>{first.title}</b>.</p>}
         <p className="tip">Es una estimación, y se corrige sola conforme practiques. Puedes repetir el examen desde Ajustes.</p>
         <p className="row"><a className="btn main" href="#/">Ver mi programación</a></p>
