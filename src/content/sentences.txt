@@ -1,0 +1,43 @@
+# nivel | lo que dice la otra persona | piezas en orden / separadas | pieza sobrante (opcional) | nota
+1 | What did you do last weekend? | I / visited / my cousins / in Boston / . | | Sujeto + verbo + objeto + lugar. El lugar va después del objeto.
+1 | Is the cafeteria open now? | No, / it / doesn't / open / until noon / . | opens | Con "doesn't" el verbo vuelve a su forma base: open, no opens.
+1 | Where should I put these books? | You / can / leave / them / on my desk / . | to | Después de "can" el verbo va sin "to". El pronombre "them" va justo tras el verbo.
+1 | Do you like your new apartment? | Yes, / it / is / much quieter / than / my old one / . | more | "Quieter" ya es comparativo; "more quieter" es un error clásico.
+1 | Why are you studying so late? | I / have / a chemistry exam / tomorrow morning / . | | El tiempo suele cerrar la oración.
+1 | Did you talk to the coach? | I / tried to / call / him / but / he / didn't / answer / . | answered | "Didn't" ya marca el pasado: answer.
+1 | What is your brother like? | He / is / the funniest / person / I / know / . | that is | "The funniest person I know": el "that" puede omitirse.
+1 | How do you get to campus? | I / usually / take / the number six bus / . | am | Los adverbios de frecuencia van antes del verbo principal. | usually i take the number six bus
+2 | What was the highlight of your trip? | The tour guide / who / showed us / around / the old city / was / fantastic / . | which | "Who" se refiere a personas. Toda la cláusula relativa va pegada a "The tour guide".
+2 | Did you find out about the parking permits? | The office / told me / that / they / had / already / run out / . | did | Estilo indirecto en pasado: "had run out". "Already" va entre auxiliar y participio.
+2 | Are you coming to the review session? | It / depends on / whether / I / finish / my shift / on time / . | will | Tras "whether" con sentido condicional usamos presente, no "will".
+2 | How was the documentary? | It / was / so interesting / that / I / watched / it / twice / . | such | "So + adjetivo + that". "Such" necesita un sustantivo.
+2 | Do you know where Professor Diaz is? | I / have / no idea / where / she / went / . | did | En la pregunta indirecta no hay inversión ni auxiliar "did".
+2 | Why did you leave the club? | I / didn't / have / enough time / to attend / the meetings / . | for | "Enough time to do something": infinitivo, no "for attend".
+2 | Has the package arrived yet? | It / was / delivered / to the wrong building / this morning / . | has | Voz pasiva en pasado: was + participio. "This morning" fija el pasado. | it was delivered this morning to the wrong building
+2 | Can I still sign up for the workshop? | You / will / need to / contact / the organizer / directly / . | with | "Contact" es transitivo en inglés: contact someone, sin "with". | you will need to directly contact the organizer
+2 | What did the librarian say? | She / asked me / to return / the book / as soon as possible / . | that I | "Ask someone to do something". No se dice "asked me that I return".
+2 | Is your roommate feeling better? | She / has been / sleeping / since / we / got back / . | for | "Since" + punto de inicio; "for" + duración.
+2 | Why was the game canceled? | There / wasn't / enough light / to continue / playing / . | It | Para expresar existencia: "There was/wasn't". "Continue playing", con gerundio.
+2 | Have you decided on a topic? | I / am / thinking about / writing / on renewable energy / . | to write | Después de una preposición (about) el verbo va en -ing.
+2 | Did your team finish the project? | We / would have / finished / if / the printer / had / worked / . | would | Tercer condicional: "would have" en el resultado, "had + participio" tras "if".
+2 | Which laptop did you buy? | The one / that / the salesperson / recommended / was / too heavy / , / so / I / bought / a smaller one / . | | "The one that the salesperson recommended" es el sujeto completo de "was".
+2 | Are the tickets expensive? | They / are / not as / expensive as / I / expected / . | than | "Not as ... as". "Than" va solo con comparativos.
+3 | Did you ask about the scholarship? | They / told me / I / should have / applied / before / the end of June / . | must | "Should have + participio": reproche o arrepentimiento sobre el pasado.
+3 | How did the interview go? | I / wish / I / had / prepared / more questions / to ask them / . | have | "I wish" sobre el pasado pide pasado perfecto.
+3 | Do you know why the road is closed? | I / was / wondering / whether / it / had / something / to do with / the festival / . | does | Pregunta indirecta: orden normal de sujeto y verbo.
+3 | What did you think of the lecture? | What / surprised / me / most / was / how few / people / showed up / . | how much | Cláusula con "what" como sujeto. "Few" con contables: people.
+3 | Could the meeting be moved? | Not until / the director / gets back / will / we / know / for sure / . | we will | "Not until..." al inicio obliga a invertir: will we know.
+3 | Did you enjoy working there? | Never / have / I / learned / so much / in such / a short time / . | I have | Adverbio negativo al inicio = inversión: "Never have I".
+3 | Is the library always this crowded? | Only / during / finals / does / it / get / this busy / . | it gets | "Only + tiempo" al inicio también invierte: does it get.
+3 | Why didn't you say anything? | By the time / I / had / figured out / the answer / , / the class / had / moved on / . | has | Dos acciones previas a un punto del pasado: pasado perfecto.
+3 | What happened to the old gym? | It / is / being / turned into / a student center / . | been | Pasiva continua: is being + participio.
+3 | Will Sarah join us? | She / would rather / stay home / than / sit / through / another long movie / . | to stay | "Would rather" + forma base ... "than" + forma base.
+3 | Did he accept the offer? | He / insisted on / being given / more time / to think it over / . | to be | "Insist on" + -ing; en pasiva, "being given".
+4 | Why was the project delayed? | Had / the committee / responded / sooner / , / we / would have / been able to / begin / on schedule / . | If | Condicional sin "if": Had + sujeto + participio. Con "If" delante sobraría la inversión.
+4 | Did the new policy help? | Not only / did / it / fail to / reduce / costs / , / but / it / also / alienated / the staff / . | it did | "Not only" al inicio invierte: did it fail.
+4 | What did the reviewer recommend? | She / insisted / that / the final chapter / be / rewritten / before / publication / . | is | Subjuntivo tras "insist that": be, no "is".
+4 | Is the author well known? | So / influential / was / her first book / that / it / is / still / quoted / today / . | such | "So + adjetivo" al inicio invierte: was her first book.
+4 | How did you find the exhibit? | Little / did / I / know / that / the best room / was / hidden / behind / the gift shop / . | knew | "Little did I know" = no tenía ni idea.
+4 | Should I mention the error? | It / is / high time / someone / brought / it / to / their attention / . | bring | "It's high time" + pasado, aunque el sentido sea presente.
+4 | Were the results published? | Having / been / rejected / twice / , / the paper / was / finally / accepted / last spring / . | Being | Participio perfecto pasivo: acción anterior a la principal.
+4 | Do you agree with him? | Much as / I / admire / his work / , / I / find / the conclusion / hard / to accept / . | Although | "Much as" = por mucho que.

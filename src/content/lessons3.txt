@@ -1,0 +1,179 @@
+# participio | altura | Oraciones de participio | 5 | 8
+"Having lost the map, we asked for directions." Una sola oración, dos acciones y ningún conector. Es de lo que más separa una prosa de 4 de una de 6.
+## Tres formas
+Simultánea: -ing. Anterior: having + participio. Pasiva: participio solo.
+> Walking home, she noticed the smoke. = De camino a casa, notó el humo.
+> Having finished the draft, he slept for ten hours. = Terminado el borrador, durmió diez horas.
+> Built in 1890, the theater still operates. = Construido en 1890, el teatro sigue en funciones.
+## La regla que nadie perdona
+El sujeto oculto debe ser el mismo que el de la oración principal.
+x Walking to class, the rain started. -> Walking to class, I got caught in the rain.
+La lluvia no iba caminando a clase. Se llama "dangling participle", y es el error típico de quien ya escribe bien.
+## Al final también sirve
+> The river flooded, destroying two bridges. = El río se desbordó y destruyó dos puentes.
+Aquí -ing expresa consecuencia. Va con coma.
+## Con medida
+Una por párrafo da ritmo. Tres seguidas suenan a ejercicio.
+? ___ the contract, she noticed an error. | Having read | Have read | Having been read | Being read :: Acción anterior y activa.
+? Which sentence is correct? | Tired after the trip, he went straight to bed. | Tired after the trip, the bed looked perfect. | Tired after the trip, it was time to sleep. | Tired after the trip, nobody's phone rang. :: El único sujeto que puede estar cansado es "he".
+? The company raised its prices, ___ many customers. | losing | lost | having lose | it lost :: Consecuencia: coma + -ing.
+? ___ in simple language, the report reached a wide audience. | Written | Writing | Having written | Wrote :: Sentido pasivo: fue escrito.
+? ___ twice, the author nearly gave up. | Having been rejected | Having rejected | Rejecting | Been rejected :: Anterior y pasiva.
+
+# subjuntivo | altura | El subjuntivo que sí existe | 5 | 7
+Dicen que el inglés no tiene subjuntivo. Lo tiene, casi escondido, y en registro formal se nota mucho cuando falta.
+## Pedir, exigir, recomendar
+Tras suggest, recommend, insist, demand, propose, require + that, el verbo va en forma base para todas las personas, incluso be.
+> The doctor recommended that he rest. = El médico recomendó que descansara.
+> They demanded that the law be changed. = Exigieron que se cambiara la ley.
+x She insisted that he is present. -> She insisted that he be present.
+Ojo: si insist significa "asegurar", no hay subjuntivo. She insists that he is innocent.
+## También con adjetivos
+> It is essential that every student have access. = Es esencial que cada estudiante tenga acceso.
+## Lo irreal
+> If I were you, I would wait. = Yo que tú, esperaría.
+> He speaks as though he were the owner. = Habla como si fuera el dueño.
+> It's high time we left. = Ya es hora de que nos vayamos.
+## Fórmulas fijas
+Be that as it may (sea como sea), if need be (si hace falta), far be it from me (no quisiera yo), so be it (que así sea).
+? The committee proposed that the rule ___ abolished. | be | is | was | would be :: Propose that + forma base.
+? It is vital that she ___ the truth. | know | knows | knew | will know :: Sin -s: subjuntivo.
+? He acts as if he ___ everything. | knew | know | is knowing | has know :: Irreal: forma de pasado.
+? It's about time you ___ a decision. | made | make | will make | making :: It's time + pasado.
+? She insists that she ___ the letter. She has a receipt. | sent | send | be sent | sending :: Aquí insist = asegurar un hecho.
+
+# matizar | altura | Matizar como un académico | 5 | 8
+"Technology is bad for children" es una opinión de 3. "Heavy use appears to affect sleep in some children" es una de 6. La diferencia no está en el vocabulario, sino en cuánto afirmas.
+## Verbos y modales que miden
+Suggest, indicate, appear, seem, tend to, may, might, is likely to.
+> The data suggest a link, though they fall short of proving one. = Los datos sugieren una relación, aunque no llegan a probarla.
+## Cuantificar con precisión
+Some, many, most, a majority of, a handful of, in most cases, by and large, to some extent.
+x Everybody knows that exams are useless. -> Many students question how much exams reveal.
+## Conceder y volver
+Granted, ... still. Admittedly, ... even so. While it is true that..., ...
+> Granted, the sample was small. Even so, the pattern is striking. = Es cierto que la muestra era pequeña. Aun así, el patrón llama la atención.
+## No te pases
+"It might perhaps possibly seem" no es prudencia, es miedo. Una marca por afirmación. Y cuando estés seguro, dilo sin adornos.
+? Which claim is best measured? | Late classes may improve attendance among commuters. | Late classes are always better. | Everyone prefers late classes. | It might perhaps possibly be better. :: Una sola marca y un grupo concreto.
+? ___, the study is old. Still, no one has repeated it. | Granted | Therefore | For instance | Likewise :: Concesión seguida de "still".
+? "By and large, the plan worked" means | it worked in most respects | it was a large plan | it worked by accident | it worked completely :: En términos generales.
+? The evidence ___ that diet plays a role. | suggests | proves maybe | says possibly | obligates :: Verbo de cautela, solo.
+? Which is over-hedged? | It could perhaps seem to possibly suggest a link. | It suggests a link. | It may indicate a link. | There appears to be a link. :: Cuatro marcas para una afirmación.
+
+# nominal | altura | Densidad: nombres que resumen ideas | 5 | 8
+Los textos académicos convierten acciones en nombres. Entenderlo acelera tu lectura; usarlo con criterio da cohesión a tu escritura.
+## De verbo a nombre
+> The city expanded quickly. This expansion strained the water supply. = La ciudad creció rápido. Ese crecimiento puso a prueba el suministro de agua.
+Decide, decision. Fail, failure. Rely, reliance. Refuse, refusal. Grow, growth. Lose, loss.
+## This + nombre: el mejor conector
+Un "this" suelto obliga a adivinar. Con un nombre, resume y además opina.
+x He resigned. This surprised us. -> He resigned. This decision surprised us.
+Prueba con: this shift, this tension, this assumption, such reluctance, that distinction.
+## Cómo desarmar una frase densa al leer
+Busca el verbo principal y pregunta quién hace qué.
+> The committee's reluctance to disclose the figures fueled speculation. = El comité no quería dar las cifras, y eso alimentó los rumores.
+## Cuándo no
+En un correo o al hablar, el verbo es mejor. "We decided" gana a "a decision was made by us".
+? Prices rose. This ___ affected poor families most. | increase | rise up | raising | increased :: This + nombre que resume.
+? "The refusal of the board to comment" means | the board would not comment | the board commented badly | someone refused the board | the board's comment was refused :: Desarma el nombre: refuse + to comment.
+? The noun from "rely" is | reliance | relying on | relation | relief :: Rely, reliance.
+? Best sentence for an email to a friend | We decided to cancel. | A decision regarding cancellation was made. | The cancellation of our plan was decided. | There was a decision of canceling. :: En lo informal, verbo.
+? She praised his honesty but doubted his judgment. ___ runs through the whole review. | This ambivalence | This | It ambivalent | Such ambivalent :: Un nombre que interpreta lo anterior.
+
+# elipsis | altura | Lo que se calla: elipsis, so, do | 5 | 6
+Un hablante avanzado no repite. Omite, y espera que lo sigas. En Listening, perder la palabra omitida es perder la respuesta.
+## Cortar tras el auxiliar
+> She said she would call, but she didn't. = Dijo que llamaría, pero no llamó.
+> I can't come, though I'd love to. = No puedo ir, aunque me encantaría.
+## So, not, neither
+> Is it open? I think so. I hope not. = ¿Está abierto? Creo que sí. Espero que no.
+> I didn't understand it, and neither did she. = Yo no lo entendí, y ella tampoco.
+x I think yes. -> I think so.
+## One, that, those
+> The new results contradict those of 2010. = Los nuevos resultados contradicen los de 2010.
+x The climate of Lima is milder than of Quito. -> The climate of Lima is milder than that of Quito.
+## Partes que se callan al hablar
+"Want some?" (Do you want some?), "Seen Tom?" (Have you seen Tom?), "Couldn't agree more" (estoy totalmente de acuerdo).
+? The population of Lagos is larger than ___ of Accra. | that | the | those | it :: Sustituye a "the population".
+? "Will it rain?" "I ___." | hope not | don't hope | hope no | not hope :: Hope not.
+? He promised to help, and he ___. | did | helped to | has done help | was :: Did sustituye a "helped".
+? "Couldn't agree more" means the speaker | agrees completely | disagrees | is undecided | cannot answer :: Es imposible estar más de acuerdo.
+? She hasn't replied, and ___. | neither has he | neither he has | he hasn't neither | so has he :: Neither + auxiliar + sujeto.
+
+# colocar | altura | Palabras que andan juntas | 5 | 8
+"Do a decision" se entiende, pero delata. En las notas altas no se premia la palabra rara, sino la combinación exacta.
+## Verbo + nombre
+Draw a conclusion, raise a question, pose a threat, bear in mind, reach an agreement, meet a need, conduct a study, shed light on, take into account.
+x make a research -> conduct research
+x arrive to a conclusion -> reach a conclusion
+## Adverbio + adjetivo
+Deeply concerned, highly unlikely, widely available, sorely needed, strikingly similar, painfully slow.
+> It is highly unlikely that she will resign. = Es muy poco probable que renuncie.
+## Adjetivo + nombre
+Heavy traffic, strong evidence, a steep decline, a sharp increase, a narrow escape, common ground.
+x strong rain -> heavy rain
+x a big attention -> close attention
+## Cómo se aprenden
+Nunca apuntes una palabra sola. Apunta la pareja: no "conclusion", sino "draw a conclusion from".
+? The study ___ light on a neglected topic. | sheds | gives | makes | puts :: Shed light on.
+? The results ___ an important question. | raise | rise | make | do :: Raise a question.
+? It is ___ unlikely. | highly | strongly | hugely | deeply :: Highly unlikely.
+? They failed to ___ an agreement. | reach | arrive | do | get to do :: Reach an agreement.
+? There was ___ rain all night. | heavy | strong | hard | big :: Heavy rain.
+
+# seis-lectura | altura | Lectura de 6: ironía, estructura y trampas finas | 6 | 9
+En el módulo superior las cuatro opciones parecen posibles. Dos lo son. Aquí se aprende a quitar la que casi está bien.
+## La opción casi correcta
+Suele fallar en una palabra: cambia "some" por "most", "contributed to" por "caused", o invierte causa y efecto. Lee la opción completa y comprueba cada adjetivo.
+## Distancia del autor
+"So-called", "ostensibly", "is said to", "supposedly": el autor informa, pero no lo suscribe.
+> The policy was ostensibly introduced to protect children. = El autor sospecha que el motivo era otro.
+## Litotes
+"Not without merit" (tiene mérito), "less than candid" (mintió un poco), "hardly surprising" (previsible). El inglés culto afirma negando.
+## Función de un párrafo
+Pregúntate qué perdería el texto sin él. ¿Prueba, objeción, matiz, consecuencia? Un último párrafo que empieza con "This is not to say" está limitando la tesis, no cambiándola.
+## Entre dos opciones
+Vuelve al texto y señala con el dedo la frase que la apoya. Si tienes que explicar por qué "podría" ser, es la otra.
+? "Her explanation was less than candid." The author thinks she | hid something | was very honest | spoke too briefly | was confused :: Litotes: no del todo sincera.
+? "The so-called experts agreed." The author | doubts their expertise | admires them | is one of them | does not know them :: So-called marca distancia.
+? The text says "The drought contributed to the decline." Which option is wrong? | The drought caused the decline by itself. | The drought was one factor. | The decline had more than one cause, possibly. | The drought played a part. :: Contributed to no es causa única.
+? "The proposal is not without merit." The author | sees some value in it | rejects it | finds it perfect | has not read it :: Doble negación con sentido positivo moderado.
+
+# seis-habla | altura | Hablar para un 6 | 6 | 8
+A este nivel ya no pierdes puntos por errores, sino por sonar plano o genérico.
+## Entonación que organiza
+Sube la voz en lo que contrasta y baja al cerrar una idea. Si todas tus frases terminan igual, quien escucha no sabe qué importa.
+## El acento contrastivo
+> I didn't say he STOLE it. / I didn't say HE stole it. = No dije que lo robara (quizá lo tomó prestado). / No dije que fuera él.
+## Abrir por un ángulo
+En vez de "I think yes because", entra por un matiz: "Only up to a point", "It depends what we mean by...", "I used to think so, until...".
+## Una imagen, no tres argumentos
+Un detalle concreto y un poco inesperado vale más que una lista. "I now travel with two copies, and a marker."
+## Cerrar de verdad
+La última frase debe decir algo nuevo: una consecuencia, un límite. No repitas la primera.
+## En Listen and Repeat
+A partir de la quinta oración, la estructura manda: identifica la cláusula inicial (Had they consulted..., Not until...) y el resto se vuelve predecible.
+? Most sophisticated opening for "Is progress always good?" | It depends on what we count as progress. | Yes, I think that progress is good. | Progress is a very important topic. | There are good things and bad things. :: Cuestiona el término y abre un camino.
+? "I didn't say HE stole it." The stress suggests | someone else did it | he borrowed it | he said it | nothing was stolen :: El contraste recae en la persona.
+? Best closing after arguing that rules protect workers | So the real question is who enforces them. | So, that is why rules protect workers. | That's all. | In conclusion, I said that rules are good. :: Añade una consecuencia en vez de repetir.
+? A long sentence starts "Not until the third year". What should you expect? | An inverted verb: did the committee... | A question | A list of dates | A second "not" :: Inversión tras "Not until".
+
+# seis-escribe | altura | Escribir para un 6 | 6 | 9
+Un 5 responde bien. Un 6 hace avanzar la conversación.
+## Encuentra el supuesto
+Antes de elegir bando, pregunta qué dan por hecho los dos compañeros. Nombrarlo te da una aportación que nadie más tendrá.
+> Ruben's airplane works only when everybody has already agreed on the destination. = Se toma su propio ejemplo y se muestra dónde falla.
+## Varía la longitud
+Una oración larga que construye, seguida de una corta que remata. Se nota.
+## Precisión antes que adorno
+x In today's modern society, technology plays a vital role. -> My grandmother renews her prescriptions by phone and hates it.
+Las frases que sirven para cualquier tema no aportan a ninguno.
+## Verbos con filo
+Say puede ser concede, contend, overlook, imply, dismiss. Show puede ser reveal, underline, expose. Elige por el significado, no por variar.
+## Los últimos noventa segundos
+Lee en silencio moviendo los labios. Revisa en este orden: sujeto y verbo, artículos, preposición tras verbo, comas entre oraciones completas.
+? Which adds most to a discussion? | Both posts assume that students have a choice. | I agree with both of my classmates. | This is a very controversial topic nowadays. | There are advantages and disadvantages. :: Nombra un supuesto compartido.
+? "Claire ___ the cost." She never mentioned it. | overlooks | concedes | emphasizes | contends :: Overlook = pasar por alto.
+? Which is the most precise? | Rents near campus have doubled since 2018. | Rents are a big problem nowadays. | In our society, money is important. | Many things have changed a lot. :: Un hecho concreto y comprobable.
+? After a long, complex sentence, good rhythm calls for | a short one | another long one | a question always | a list :: La corta remata.

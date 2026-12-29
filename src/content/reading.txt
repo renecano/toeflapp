@@ -1,0 +1,792 @@
+@cw 1 | The Corner Library
+Small libraries have started to appear on street corners in many cities. A small box holds a few books, and anyone may take one home. There are no cards to sign and no dates to remember. People simply return the book when they finish it, or they leave a different one in its place. Neighbors often stop to talk while they look for something to read. In this way, a simple wooden box can bring a whole street together.
+
+@cw 1 | Why Cats Purr
+Most people believe that cats purr only when they are happy. This is partly true, because a cat often makes the sound while it rests near a person it trusts. However, cats also purr when they are hurt or afraid. Some scientists think the gentle movement may help their bones and muscles heal after an injury. If this idea is correct, purring is more than a sign of pleasure. It may also be a natural kind of medicine.
+
+@cw 1 | Learning to Cook
+Many students learn to cook when they move away from home. At first they prepare simple meals, such as rice with eggs or pasta with tomato sauce. After a few weeks, they begin to notice how much money they save by eating at home. They also find that cooking with friends is a pleasant way to relax after class. By the end of the year, some of them can prepare a full dinner without reading a single recipe.
+
+@cw 2 | Urban Heat
+Cities are often several degrees warmer than the countryside around them. During the day, dark surfaces such as roads and roofs absorb energy from the sun and release it slowly after sunset. Tall buildings also trap warm air and block the wind that would normally carry it away. To reduce the problem, some local governments are planting trees along busy streets and painting roofs white. These measures are cheap, and they can lower the demand for electricity during the hottest months.
+
+@cw 2 | The Origins of Paper
+Before paper was invented, people wrote on materials that were heavy, expensive, or difficult to store. In China, craftsmen discovered that plant fibers could be mixed with water, pressed into thin sheets, and dried in the sun. The new material was light and cheap to produce, and its use spread gradually along trade routes to the west. As paper became common, books could be copied in greater numbers. Knowledge that had belonged to a small group slowly became available to a wider public.
+
+@cw 2 | Memory and Sleep
+Students who stay awake all night before an exam may be making a serious mistake. While we sleep, the brain continues to process the information that it received during the day. New memories are repeated and strengthened, and unimportant details are gradually removed. People who sleep well after studying usually remember more than those who remain awake for the same number of hours. Rest, therefore, should be considered an essential part of learning rather than a break from it.
+
+@cw 2 | Honeybee Communication
+A honeybee that finds a rich source of food does not keep the discovery to herself. She returns to the hive and performs a short dance on the surface of the comb. The angle of her movement shows the direction of the flowers in relation to the sun, while the length of the dance indicates how far away they are. Other bees follow her closely and then leave to search for the same place. Few animals share such precise information about distant objects.
+
+@cw 2 | The Museum Label
+Visitors to a museum spend surprisingly little time in front of each object. Studies suggest that most people look at a painting for less than thirty seconds, and much of that time is devoted to the label beside it. For this reason, curators must choose their words with great care. A good label directs attention back to the work instead of replacing it with a long explanation. When the text is brief and specific, visitors tend to look longer and remember more.
+
+@cw 3 | Glass and Time
+A popular story claims that old church windows are thicker at the bottom because glass flows slowly over the centuries. The explanation is attractive, but the evidence does not support it. Medieval glassmakers were unable to produce perfectly even sheets, and workers generally placed the heavier edge at the base for stability. Calculations indicate that any measurable flow at normal temperatures would require longer than the present age of the universe. The uneven panes therefore reveal the limits of early manufacturing, not the behavior of the material itself.
+
+@cw 3 | The Placebo Effect
+Patients sometimes improve after receiving a treatment that contains no active ingredient. This phenomenon, known as the placebo effect, complicates the evaluation of new drugs because researchers must separate genuine chemical benefits from the influence of expectation. Consequently, reliable trials compare a medicine with an inactive substitute that looks identical. Neither the participants nor the doctors know who has received which version until the results have been recorded. Such procedures may appear excessive, yet without them ineffective treatments could easily be mistaken for successful ones.
+
+@cw 3 | Language Loss
+Linguists estimate that thousands of languages currently spoken around the world could disappear within a few generations. A language rarely vanishes because its speakers suddenly abandon it. More commonly, parents decide that a dominant language will offer their children greater economic opportunity, and transmission within the family gradually ceases. When this occurs, communities lose more than vocabulary. Detailed knowledge of local plants, weather patterns, and history is frequently encoded in expressions that have no direct equivalent elsewhere, and translation preserves only a fraction of it.
+
+@cw 3 | Coral Architecture
+Coral reefs occupy a tiny proportion of the ocean floor, yet they support a remarkable share of marine species. The structure itself is produced by small animals that extract minerals from seawater and deposit them as rigid skeletons. Over thousands of years, successive generations build upon the remains of their predecessors, creating complex formations with countless sheltered spaces. When water temperatures rise excessively, the corals expel the algae on which they depend for nourishment. Unless conditions improve rapidly, the weakened colonies die and the framework begins to erode.
+
+@daily 1 | Aviso | Laundry room notice
+MAPLE HALL LAUNDRY ROOM
+Machines 3 and 4 are out of order until Friday, October 9. A repair person has been called.
+Please use the machines in Cedar Hall. Your Maple Hall key card will open the door there until the repairs are finished.
+Do not leave clothes in the dryers overnight. Items left after 11 p.m. will be moved to the blue bin by the entrance.
+Q What should Maple Hall residents do until October 9?
++ Do some of their laundry in another building
+- Ask for a new key card at the office
+- Wash their clothes only before 11 p.m.
+- Report broken machines to a repair person
+! El aviso pide usar las máquinas de Cedar Hall ("Please use the machines in Cedar Hall"). La tarjeta actual ya sirve, así que no hace falta pedir otra.
+Q What happens to clothes left in a dryer at midnight?
++ They are placed in a container near the door.
+- They are taken to Cedar Hall.
+- They are thrown away on Friday.
+- They are kept by the repair person.
+! "Moved to the blue bin by the entrance": bin = container y entrance = door. La respuesta correcta casi siempre es una paráfrasis.
+
+@daily 1 | Mensaje de texto | A change of plans
+Priya: Hey, the study group is moving. The library closes early today because of the staff meeting.
+Tom: Oh no. Where to?
+Priya: The café next to the bookstore. Same time, 4:30. Can you bring your notes from Tuesday? I missed the second half.
+Tom: Sure. I'll be about ten minutes late, my lab ends at 4:20.
+Priya: No problem. I'll save you a seat.
+Q Why is the group meeting in a different place?
++ The usual place will not be open as long as normal.
+- The café is closer to Tom's lab.
+- The bookstore is having a special event.
+- The library is too noisy for a group.
+! "The library closes early today" equivale a "will not be open as long as normal".
+Q What does Priya ask Tom to do?
++ Share what he wrote in a recent class
+- Save her a seat at the café
+- Leave his lab before it ends
+- Tell the others about the staff meeting
+! Pide sus notas ("notes") del martes. Ella es quien guarda el asiento, no él: esa opción invierte los papeles.
+
+@daily 1 | Menú | Campus Kitchen
+CAMPUS KITCHEN: LUNCH
+Soup of the day with bread: $4
+Garden salad: $5 (add chicken, +$2)
+Vegetable curry with rice: $7
+Grilled fish plate: $9 (Fridays only)
+Students receive 10% off any order over $8 with a valid ID.
+Free coffee or tea with every hot meal before noon.
+Q Which order would get the student discount?
++ A grilled fish plate
+- A garden salad with chicken
+- A vegetable curry with rice
+- Soup of the day with bread
+! El descuento exige más de 8 dólares. El pescado cuesta 9; la ensalada con pollo suma 7.
+Q What is true about the free drinks?
++ They are offered only during part of the day.
+- They come with every salad.
+- They are only for customers with an ID.
+- They cost extra on Fridays.
+! "Before noon" limita el horario. La credencial es requisito del descuento, no de la bebida.
+
+@daily 1 | Correo | Package pickup
+From: Mail Center
+To: Daniel Ortiz
+Subject: Your package has arrived
+
+Dear Daniel,
+A package addressed to you arrived this morning. It was too large for your mailbox, so we are holding it at the front counter. Please bring a photo ID when you come. We are open Monday to Friday, 9 to 5.
+Packages that are not collected within 14 days are returned to the sender. If a friend will collect it for you, reply to this message with that person's full name.
+Q Why does Daniel have to go to the counter?
++ His package does not fit in his mailbox.
+- He forgot to pay for delivery.
+- His address was written incorrectly.
+- He needs to return an item to the sender.
+! "Too large for your mailbox" es lo mismo que "does not fit".
+Q What should Daniel do if he cannot go himself?
++ Send the name of the person who will go
+- Give his photo ID to a friend
+- Ask the center to hold the package longer
+- Call the front counter before 5 p.m.
+! Hay que responder al correo con el nombre completo de quien lo recogerá.
+
+@daily 2 | Publicación | Community garden post
+Riverside Community Garden
+Big news, neighbors! After two years on the waiting list, we've finally been given the empty lot behind the fire station. That means 24 new plots, and for the first time we can offer raised beds for anyone who has trouble kneeling.
+Current members get first choice until March 15. After that, plots go to whoever signs up first. The yearly fee stays at $30, but we're asking everyone to give four hours a season to shared jobs like fixing fences and turning compost.
+Tools are provided. Enthusiasm isn't, so bring your own!
+Q What is the main purpose of the post?
++ To announce that the garden is expanding
+- To thank members for their work on the fences
+- To explain why the yearly fee has increased
+- To ask the fire station for more land
+! La noticia central es el terreno nuevo con 24 parcelas. La cuota "stays at $30", es decir, no subió.
+Q What is suggested about the raised beds?
++ They were not available before.
+- They cost more than ordinary plots.
+- They are reserved for current members.
+- They must be built by the gardeners.
+! "For the first time we can offer raised beds" implica que antes no existían.
+Q What will all gardeners be expected to do?
++ Help with some group tasks
+- Bring their own tools
+- Choose a plot before March 15
+- Join a waiting list
+! "Give four hours a season to shared jobs" = ayudar con tareas comunes. Las herramientas sí se proporcionan.
+
+@daily 2 | Correo | Internship follow-up
+From: Lena Hofmann, Hartwell Design
+To: Marcus Bell
+Subject: Summer internship
+
+Dear Marcus,
+Thank you for speaking with us last week. The team was impressed by your portfolio, particularly the transit map project. Before we make a final decision, we'd like to see how you respond to feedback. Attached is a short brief for a poster. Please send us a first draft by Thursday; we'll reply with comments on Friday, and you'll have the weekend to revise it.
+We know this is finals season, so if the timing is impossible, tell me now and we'll work something out.
+Best,
+Lena
+Q Why does Lena want Marcus to design a poster?
++ To see how he handles suggestions about his work
+- To replace the transit map in his portfolio
+- To help the company meet a deadline
+- To compare his speed with that of other interns
+! "We'd like to see how you respond to feedback": lo que evalúan es su reacción a los comentarios.
+Q What will probably happen on Friday?
++ Marcus will receive comments on his draft.
+- Marcus will submit his final version.
+- Lena will announce who got the internship.
+- Marcus will take his last exam.
+! El borrador se entrega el jueves y ellos responden con comentarios el viernes.
+Q What does Lena imply about the schedule?
++ It could be changed if Marcus asks soon.
+- It was decided by Marcus's professors.
+- It is the same for every applicant.
+- It cannot be moved past the weekend.
+! "Tell me now and we'll work something out" deja abierta la posibilidad de moverlo, siempre que avise ya.
+
+@daily 2 | Reseña | Review of a used bicycle shop
+Second Spin Cycles ★★★★☆
+I went in expecting to be talked into something expensive. Instead, the owner asked how far I ride, watched me pedal around the parking lot, and brought out a ten-year-old bike that cost half my budget. That was in April. I've ridden it to work every day since, and the only thing I've replaced is the bell.
+Why not five stars? They don't take appointments for repairs, and on Saturdays the line goes out the door. Go on a weekday morning and you'll have the place to yourself.
+Q What surprised the reviewer about the owner?
++ He did not try to sell a costly bike.
+- He offered a free test of the bell.
+- He refused to lower the price.
+- He knew the reviewer's route to work.
+! Esperaba que lo convencieran de algo caro ("talked into something expensive"), y pasó lo contrario.
+Q Why did the reviewer not give the shop a perfect score?
++ Getting repairs can involve a long wait.
+- The bicycle needed several new parts.
+- The shop is closed on weekday mornings.
+- The selection of older bikes is limited.
+! Sin citas y con fila hasta la calle los sábados: la espera es la queja.
+
+@daily 2 | Aviso | Library renovation
+NOTICE TO ALL LIBRARY USERS
+From January 11, the third floor of Whitman Library will be closed for the installation of new windows. Work is expected to last six weeks.
+Books shelved on the third floor (art, music, and architecture) can still be borrowed. Request them online, and staff will bring them to the main desk, usually within two hours.
+Group study rooms are not affected, but expect some noise before noon. Free earplugs are available at the main desk.
+Q How can a student get a music book during the renovation?
++ By ordering it through the website
+- By visiting the third floor after noon
+- By borrowing it from a different library
+- By asking a staff member to open the floor
+! "Request them online": el resto del piso está cerrado, pero el servicio continúa.
+Q Why are earplugs mentioned?
++ Morning work may disturb people who are studying.
+- Group study rooms have become too crowded.
+- Music students will be practicing nearby.
+- Staff members have complained about visitors.
+! El ruido de la obra "before noon" es el motivo.
+
+@daily 2 | Factura | Internet bill message
+BRIGHTLINE INTERNET
+Hello, Ms. Adeyemi. Your bill for November is $52.00, which is $12.00 higher than last month. Your 12-month introductory price ended on October 31.
+You have three options:
+1. Do nothing and keep your current speed at the regular price.
+2. Switch to the Basic plan for $38.00. This is slower, but suitable for one or two devices.
+3. Sign a new one-year agreement and pay $44.00 for your current speed.
+Changes made before November 20 will be applied to this bill.
+Q Why did the bill go up?
++ A temporary discount came to an end.
+- The customer added more devices.
+- The customer paid last month's bill late.
+- The internet speed was increased.
+! "Introductory price ended" = se acabó una tarifa promocional.
+Q What must the customer do to pay less without losing speed?
++ Agree to stay with the company for a year
+- Move to the Basic plan
+- Wait until November 20
+- Use fewer than three devices
+! La opción 3 conserva la velocidad por 44 dólares, a cambio de un contrato de un año.
+Q If the customer chooses the Basic plan on November 10, how much will she pay for November?
++ $38.00
+- $44.00
+- $52.00
+- $40.00
+! Los cambios hechos antes del 20 de noviembre se aplican a esta misma factura.
+
+@daily 3 | Correo | Feedback on a grant proposal
+From: Prof. Ruth Amsel
+To: Kenji Watanabe
+Subject: Your draft
+
+Kenji,
+I've read the proposal twice. The research question is excellent and I wouldn't touch it. My concern is the budget. You've set aside almost nothing for transcription, and forty interviews will bury you if you do them all yourself. Reviewers notice that sort of thing; to them it signals that the applicant hasn't done fieldwork before.
+I'd cut the second trip rather than the interviews. You can always collect follow-up data by video.
+One small thing: the committee rotates every year, so don't assume they remember your earlier application.
+Happy to look at another version, provided it reaches me before I leave on the 14th.
+R.A.
+Q What is Professor Amsel's main criticism of the proposal?
++ It underestimates the cost of processing the interviews.
+- Its research question is too broad to be answered.
+- It includes more travel than the topic requires.
+- It fails to describe the applicant's experience.
+! Casi no hay presupuesto para transcripción. Recortar el segundo viaje es la solución que propone, no la crítica principal.
+Q What does the phrase "will bury you" suggest?
++ The amount of work would be overwhelming.
+- The project would damage Kenji's reputation.
+- The interviews would be difficult to arrange.
+- The reviewers would reject the application.
+! Uso figurado: quedar sepultado bajo el trabajo.
+Q What does the professor imply about the earlier application?
++ Kenji should explain relevant points from it again.
+- Kenji should ask the committee to reread it.
+- It was stronger than the current version.
+- It was rejected because of its budget.
+! Si el comité cambia cada año, los nuevos miembros no la conocen: hay que volver a explicar.
+
+@daily 3 | Aviso legal | Bicycle share terms
+CITYWHEEL MEMBERSHIP: WHAT YOU SHOULD KNOW
+Trips of up to 30 minutes are included in your membership. Longer trips are billed at $0.20 per additional minute, unless the delay results from a full docking station, in which case press "No space" on the screen to receive 15 extra minutes at no charge.
+Members are responsible for a bicycle until the dock light turns green. Reports of theft must be filed within 24 hours; otherwise, the full replacement cost applies.
+Memberships renew automatically. You may cancel at any time, although fees already paid are not refunded.
+Q When can a member ride for more than 30 minutes without paying extra?
++ When there is nowhere to leave the bicycle
+- When the trip is reported within 24 hours
+- When the dock light does not turn green
+- When the membership has just been renewed
+! La excepción empieza con "unless": estación llena y botón "No space".
+Q What is indicated about canceling a membership?
++ It does not result in money being returned.
+- It must be done before a trip begins.
+- It is possible only at renewal time.
+- It requires a written report.
+! "Fees already paid are not refunded".
+Q Why should members wait for the green light?
++ Until it appears, they could be charged if the bicycle disappears.
+- It shows that the station has space for more bicycles.
+- It confirms that the extra minutes have been added.
+- It means the bicycle is ready for the next trip.
+! Hasta la luz verde el socio es responsable, incluido el costo de reemplazo.
+
+@daily 3 | Publicación | Post in an alumni forum
+Does anyone else miss being bad at things? I spent my twenties getting good at one job, and somewhere along the way I stopped doing anything I might fail at. Last month I joined a beginners' choir. I am, by some distance, the weakest singer there. The director, who must be eighty, told me my timing was "adventurous."
+I haven't enjoyed anything this much in years. I'm not suggesting that everyone run out and buy sheet music. But if your week contains nothing you're terrible at, it might be worth asking why.
+Q What is the writer's main point?
++ Doing something unfamiliar and difficult can be rewarding.
+- Older teachers tend to be more patient with beginners.
+- People should change careers after their twenties.
+- Singing in a group is easier than singing alone.
+! El coro es el ejemplo; la idea es que hacer algo en lo que eres malo tiene valor.
+Q What did the director most likely mean by "adventurous"?
++ The writer did not sing at the correct moments.
+- The writer chose unusually difficult music.
+- The writer was braver than the other singers.
+- The writer improved faster than expected.
+! Es un eufemismo amable: su ritmo ("timing") era malo.
+
+@daily 3 | Correo | Apartment sublet
+From: Ines Carvalho
+To: Building Management
+Subject: Unit 5C, sublet request
+
+Hello,
+I'm writing about my request to sublet Unit 5C from February to June, which I submitted on December 2. The lease says that management will respond within ten business days, and it has now been more than three weeks. I realize the holidays slow everything down, but my subletter has another offer and needs an answer by Friday.
+Her references and proof of income were included with the form. If anything is missing, I can send it the same day. Failing that, could you at least confirm that the request has been received?
+Thank you,
+Ines Carvalho
+Q Why did Ines write this email?
++ To press for a decision that is overdue
+- To cancel a request she made in December
+- To complain about the rules in her lease
+- To introduce a new tenant to the building
+! El plazo de diez días hábiles ya pasó y ella necesita respuesta antes del viernes.
+Q What does "Failing that" refer to?
++ The possibility that no decision can be given yet
+- The possibility that the subletter lacks references
+- The rejection of the original form
+- The delay caused by the holidays
+! "Si eso no es posible, al menos confirmen que la recibieron": acepta una respuesta menor.
+Q What can be inferred about the subletter?
++ She may rent a different place if there is no answer soon.
+- She has already moved into Unit 5C.
+- She has not provided proof of income.
+- She wants to stay longer than June.
+! "Has another offer and needs an answer by Friday".
+
+@acad 1 | The Bicycle and the City
+When the modern bicycle appeared in the 1880s, it changed more than transportation. Earlier models, with one enormous front wheel, were dangerous and were used mainly by athletic young men. The new "safety bicycle" had two wheels of equal size and a chain that turned the back wheel. It was easier to control, and soon it was cheap enough for ordinary workers to buy.
+The effects were social as well as practical. People could live farther from their jobs, and young people could visit friends in other villages without asking for a horse. For women, the bicycle offered a rare chance to travel alone. It also influenced clothing: long, heavy skirts were difficult to ride in, so some women began to wear looser, more practical garments, despite criticism in the newspapers.
+Cyclists even helped prepare the way for the automobile. In several countries, their organizations demanded smoother roads long before cars were common. When drivers arrived, they found that much of the political work had already been done.
+Q What is the passage mainly about?
++ How the bicycle affected everyday life and society
+- Why early bicycles were dangerous to ride
+- How bicycles were manufactured in the 1880s
+- Why cars replaced bicycles in many countries
+! Cada párrafo trata un efecto distinto: trabajo, mujeres, caminos. Las otras opciones son detalles o no aparecen.
+Q According to the passage, how was the safety bicycle different from earlier models?
++ Its wheels were the same size.
+- Its front wheel was larger.
+- It did not have a chain.
+- It was designed for athletes.
+! "Two wheels of equal size".
+Q The word "rare" in the passage is closest in meaning to
++ uncommon
+- expensive
+- dangerous
+- exciting
+! "A rare chance" es una oportunidad poco frecuente.
+Q Why does the author mention newspapers?
++ To show that new clothing was not accepted by everyone
+- To explain how women learned about bicycles
+- To give an example of a cheap product
+- To show how cyclists asked for better roads
+! "Despite criticism in the newspapers": sirve para mostrar la resistencia social.
+Q What can be inferred about early drivers?
++ They benefited from the efforts of cyclists.
+- They opposed the demands of cyclists.
+- They had often been cyclists themselves.
+- They paid for the first smooth roads.
+! "Much of the political work had already been done" por las organizaciones ciclistas.
+
+@acad 1 | How Seeds Travel
+Plants cannot walk, but their seeds can travel surprising distances. If all the seeds of a tree fell directly below it, the young plants would compete with their parent for light, water, and nutrients. For this reason, many plants have developed ways of sending their seeds elsewhere.
+Some use the wind. The seeds of the dandelion hang beneath tiny structures that act like parachutes, while maple seeds spin like the blades of a helicopter. Others depend on water. A coconut can float in the sea for weeks and still grow when it reaches a beach.
+Animals are perhaps the most important carriers. Birds eat fruit and later drop the seeds far from the original plant, often with a small amount of natural fertilizer. Other seeds have hooks that attach to fur. In the 1940s, a Swiss engineer examined the hooked seeds that stuck to his dog after a walk. The design inspired him to invent a fastening material that is now used on shoes, bags, and even spacesuits.
+Q What is the main topic of the passage?
++ The ways in which seeds are carried to new places
+- The reasons some seeds fail to grow
+- The inventions that were inspired by plants
+- The animals that eat fruit in forests
+! El tema une viento, agua y animales. El invento es solo un detalle final.
+Q According to the passage, why is it a problem for seeds to fall below the parent tree?
++ The new plants would have to share limited resources.
+- The seeds would be eaten by animals more easily.
+- The soil under trees contains too much water.
+- The parent tree would stop producing fruit.
+! Competirían por "light, water, and nutrients" = recursos limitados.
+Q Why does the author mention a helicopter?
++ To describe how a certain seed moves
+- To explain how engineers study plants
+- To compare the speed of different seeds
+- To show how seeds are collected
+! Es una comparación visual: las semillas de arce giran.
+Q The word "attach" in the passage is closest in meaning to
++ stick
+- grow
+- jump
+- belong
+! "Hooks that attach to fur": ganchos que se pegan al pelaje. Más adelante el texto usa "stuck".
+Q What is stated about coconuts?
++ They can grow after a long time in the sea.
+- They are carried to beaches by birds.
+- They need natural fertilizer to grow.
+- They travel farther than any other seed.
+! "Can float in the sea for weeks and still grow".
+
+@acad 2 | The Invention of Standard Time
+Until the middle of the nineteenth century, every town kept its own time. Noon was simply the moment when the sun stood highest over the town square, so clocks in cities only a hundred kilometers apart could differ by several minutes. As long as journeys took days, nobody was troubled by this.
+Railways made the arrangement unworkable. A train traveling across a country might pass through dozens of local times, and timetables became a source of confusion and even of accidents, since two trains sharing a single track depended on precise coordination. Railway companies responded by imposing their own time on every station along the line. For a while, many public buildings displayed two clocks: one for the town and one for the trains.
+The change was not universally welcomed. Some residents objected that a distant company had no right to alter the hour at which they ate lunch. Yet convenience gradually prevailed, and governments eventually gave legal force to a system that commerce had already adopted. Standard time, which now seems as natural as sunrise, began as a business decision.
+Q What is the main idea of the passage?
++ The needs of railways led to a shared system of time.
+- Governments created standard time to prevent accidents.
+- Local time was more accurate than railway time.
+- Early clocks were unable to measure minutes precisely.
+! Los ferrocarriles impusieron el sistema y los gobiernos solo lo legalizaron después. Cuidado con la opción de "Governments created": invierte el orden.
+Q Why were different local times not a problem before railways?
++ People traveled too slowly for the differences to matter.
+- Most towns did not own a public clock.
+- Towns agreed on the time at noon each day.
+- Few people traveled outside their own country.
+! "As long as journeys took days, nobody was troubled by this".
+Q The word "imposing" in the passage is closest in meaning to
++ enforcing
+- displaying
+- suggesting
+- calculating
+! Impusieron su hora en cada estación, quisieran o no. "Suggesting" es demasiado débil.
+Q Why does the author mention buildings with two clocks?
++ To illustrate a period when both systems existed together
+- To show that railway clocks were often wrong
+- To explain how passengers avoided accidents
+- To give an example of an expensive public project
+! "For a while" marca una etapa de transición en la que convivían los dos horarios.
+Q What does the author suggest in the last sentence?
++ Something that feels natural may have a practical, human origin.
+- Businesses should have more influence over daily life.
+- People should return to measuring time by the sun.
+- Standard time is likely to change again in the future.
+! Contrasta "seems as natural as sunrise" con "business decision".
+
+@acad 2 | Desire Paths
+In parks and on university campuses, planners lay out paved walkways, and pedestrians promptly ignore them. Across the grass appear narrow tracks of bare earth, worn by thousands of people taking the shortest or most pleasant route. Designers call these tracks desire paths.
+For many years they were treated as a problem of discipline. Authorities put up fences and signs, and new tracks simply formed around them. More recently, some planners have begun to see the paths as information. A trail through a flower bed is, in effect, a vote: it shows where people actually want to go, as opposed to where someone at a desk assumed they would. Several universities have reportedly waited months before paving new grounds, allowing students to mark the routes first.
+The approach has limits. The shortest path may cross a fragile habitat, or exclude people who use wheelchairs, whose preferences leave no visible trace on steep or uneven ground. Observing behavior is therefore a useful beginning, but it cannot replace the harder work of asking who is missing from the picture.
+Q What is a desire path?
++ An unofficial route created by repeated use
+- A paved walkway designed for scenic views
+- A temporary road used during construction
+- A trail that connects two universities
+! "Narrow tracks of bare earth, worn by thousands of people".
+Q Why does the author compare a trail to a vote?
++ It reveals what a large number of people prefer.
+- It must be approved by the authorities.
+- It often causes disagreement among planners.
+- It is counted at the end of each year.
+! Los dos puntos introducen la explicación: "it shows where people actually want to go".
+Q What happened when authorities put up fences?
++ People made new routes to avoid them.
+- Fewer people used the parks.
+- The grass recovered within months.
+- Planners decided to pave the tracks.
+! "New tracks simply formed around them".
+Q The word "exclude" in the passage is closest in meaning to
++ leave out
+- slow down
+- point out
+- look after
+! Excluir = dejar fuera, igual que "missing from the picture" al final.
+Q What does the author conclude about studying desire paths?
++ It is helpful but does not represent everyone.
+- It is less reliable than the judgment of experts.
+- It should be limited to university campuses.
+- It makes careful planning unnecessary.
+! "A useful beginning, but it cannot replace..." Busca siempre la opción que conserve los dos lados del contraste.
+
+@acad 2 | The Price of Free Things
+Economists normally assume that lowering a price increases demand in a smooth and predictable way. Experiments suggest, however, that zero is not just another low number. In one well-known study, researchers offered passersby a choice between a fine chocolate at fifteen cents and an ordinary one at a single cent. Most chose the better chocolate. When each price was reduced by one cent, so that the ordinary chocolate became free, preferences reversed, although the difference in price had not changed at all.
+One explanation is that free items appear to carry no risk. Any purchase involves the possibility of regret, and removing the cost removes that possibility, or seems to. The emotional appeal of this security can outweigh a rational comparison of value.
+The finding helps explain why shoppers add unnecessary items to an order to qualify for free shipping. It may also matter for public policy: a small charge for plastic bags, even a few cents, tends to alter behavior far more than its actual size would predict.
+Q What is the passage mainly about?
++ The unusual effect that a price of zero has on choices
+- The best way for shops to sell expensive chocolate
+- The reasons public policies about prices often fail
+- The difference between rational and emotional shoppers
+! "Zero is not just another low number" es la tesis, y todo lo demás la ilustra.
+Q What did the chocolate study show?
++ People changed their choice when one item became free.
+- People preferred ordinary chocolate at every price.
+- People refused to pay more than fifteen cents.
+- People could not notice a difference in quality.
+! "Preferences reversed".
+Q Why does the author point out that the price difference had not changed?
++ To show that the result cannot be explained by ordinary calculation
+- To suggest that the researchers made an error
+- To prove that both chocolates had the same value
+- To explain how the prices were chosen
+! Catorce centavos antes y después: si la gente calculara, nada debería cambiar.
+Q The word "outweigh" in the passage is closest in meaning to
++ be stronger than
+- be added to
+- be caused by
+- be similar to
+! Literalmente "pesar más que".
+Q What can be inferred about charging for plastic bags?
++ Even a tiny fee can lead many people to stop using them.
+- The fee must be high in order to be effective.
+- Shoppers dislike the policy more than free shipping.
+- It works only in shops that offer free items.
+! "Alter behavior far more than its actual size would predict".
+
+@acad 2 | Tree Rings as Records
+A tree in a temperate climate adds a layer of wood each year. Growth is rapid in spring, producing pale wood, and slows in late summer, producing a darker band. Together the two form a ring, and counting the rings gives the age of the tree. What interests climate scientists, however, is not their number but their width. A wide ring generally indicates favorable conditions, a narrow one stress, often from drought or cold.
+Because all the trees in a region experience the same weather, they share the same sequence of wide and narrow rings. This makes it possible to match the inner rings of a living tree with the outer rings of an older piece of timber, perhaps a beam from a medieval barn, and so extend the record backward well beyond the life of any single tree. In some regions, continuous sequences now cover more than ten thousand years.
+The method has weaknesses. Tropical trees, which grow throughout the year, may not form clear rings. A narrow ring may also reflect an insect attack rather than poor weather. For this reason, researchers rarely rely on a single sample.
+Q According to the passage, what does the dark part of a ring show?
++ Slower growth near the end of summer
+- Rapid growth in spring
+- Damage caused by insects
+- A year with unusually little rain
+! "Slows in late summer, producing a darker band".
+Q Why does the author mention a medieval barn?
++ To give an example of old wood that can extend the record
+- To show how strong certain types of timber are
+- To explain why some trees were cut down
+- To compare building methods in different regions
+! Una viga vieja aporta anillos anteriores a los de un árbol vivo.
+Q What allows scientists to match different pieces of wood?
++ Trees in the same area have the same pattern of rings.
+- Trees of the same age are equally wide.
+- Every species produces a unique color of wood.
+- Old beams are usually labeled with a date.
+! "They share the same sequence of wide and narrow rings".
+Q What is implied about trees in tropical regions?
++ They are less useful for this type of research.
+- They live longer than trees in cold regions.
+- They are more often attacked by insects.
+- They grow only during the rainy season.
+! Sin anillos claros, no hay registro que leer.
+Q Why do researchers usually examine more than one sample?
++ A single tree may have been affected by something other than climate.
+- One tree cannot provide enough wood to analyze.
+- The outer rings are often lost when a tree is cut.
+- Different scientists count the rings in different ways.
+! "For this reason" remite a la frase anterior: un ataque de insectos también da anillos estrechos.
+
+@acad 3 | The Uses of Forgetting
+Forgetting is usually regarded as a failure of memory, a gap where something ought to be. A growing number of researchers argue that it is better understood as one of memory's functions. A mind that retained every detail with equal clarity would struggle to generalize, much as a map drawn at the scale of the territory itself would be of little help to a traveler.
+Evidence for this view comes partly from studies of retrieval. Recalling one item from a category tends to make related but unpractised items harder to remember, at least temporarily. Far from being a defect, this suppression may reduce competition among similar memories, so that the most relevant one can be reached quickly. A person who has moved house benefits from being unable to summon the old address each time the new one is needed.
+None of this means that forgetting is always benign. The mechanism that clears away obsolete information does not consult us about what we would prefer to keep. What the research does suggest is that the ideal memory is not the most complete one, but the one that is best adapted to the demands that will be made on it.
+Q What is the main purpose of the passage?
++ To present forgetting as a useful process rather than a simple fault
+- To describe techniques for improving a weak memory
+- To argue that people should try to forget unpleasant events
+- To compare several competing definitions of memory
+! La tesis llega en la segunda oración: "better understood as one of memory's functions".
+Q Why does the author mention a map?
++ To illustrate that too much detail can make something less useful
+- To show how travelers rely on memory
+- To suggest that memory works mainly through images
+- To explain how researchers record their findings
+! Un mapa de tamaño real contiene todo y no sirve de nada. Es una analogía sobre la necesidad de resumir.
+Q According to the passage, what may happen when a person recalls one item?
++ Similar items become more difficult to recall for a time.
+- The item becomes confused with a newer one.
+- All the items in the category are strengthened.
+- The person loses the ability to form categories.
+! "Tends to make related but unpractised items harder to remember, at least temporarily".
+Q The word "benign" in the passage is closest in meaning to
++ harmless
+- permanent
+- deliberate
+- noticeable
+! "None of this means that forgetting is always benign" matiza lo dicho: a veces sí hace daño.
+Q What can be inferred from the statement that the mechanism "does not consult us"?
++ People may lose memories that they value.
+- People can learn to control what they forget.
+- Obsolete information is never fully removed.
+- Researchers disagree about how the process works.
+! Si no elegimos qué se borra, puede borrarse algo que queríamos conservar.
+
+@acad 3 | Islands and Body Size
+Animals isolated on islands often evolve in one of two directions. Large mammals tend to shrink: fossils of elephants no taller than a pony have been found on several Mediterranean islands. Small animals, by contrast, may become giants, as in the case of the tortoises, rodents, and flightless birds for which remote islands are famous. Biologists refer to this pattern as the island rule.
+The usual explanation appeals to two pressures. Food on an island is limited, which favors large animals that can survive on less. At the same time, predators are often absent. A mouse on the mainland benefits from being small enough to hide; once there is nothing to hide from, larger individuals, which retain heat better and win contests for mates, gain the advantage.
+Recent work has complicated this tidy account. When data from hundreds of species are combined, the pattern appears strongly in some groups and hardly at all in others, and climate and the distance from the mainland both influence the outcome. Some authors now prefer to speak of a tendency rather than a rule. Even so, few dispute that islands, with their simplified communities, remain among the best places to watch evolution at work.
+Q What does the "island rule" describe?
++ Opposite changes in size among large and small animals
+- The disappearance of predators from remote islands
+- The way animals travel from the mainland to islands
+- The number of species that an island can support
+! Los grandes se encogen y los pequeños crecen: direcciones opuestas.
+Q According to the passage, why might a mouse on the mainland remain small?
++ Being small helps it avoid being eaten.
+- Being small helps it to stay warm.
+- It has less food than a mouse on an island.
+- It must compete with larger mice for mates.
+! "Benefits from being small enough to hide". Conservar el calor es ventaja de los grandes.
+Q The word "tidy" in the passage is closest in meaning to
++ neat and simple
+- old and outdated
+- widely accepted
+- carefully tested
+! Un "tidy account" es una explicación ordenada, quizá demasiado sencilla.
+Q Why do some authors prefer the word "tendency"?
++ The pattern does not appear equally in all groups.
+- The original term was used by too few biologists.
+- The fossils on Mediterranean islands were misidentified.
+- The pattern has been observed on the mainland as well.
+! "Strongly in some groups and hardly at all in others": una regla no debería fallar tanto.
+Q What is the author's attitude toward islands as places for research?
++ They remain valuable despite uncertainty about the rule.
+- They have been studied too much in recent years.
+- They are useful only for the study of fossils.
+- They give misleading results because they are too simple.
+! "Even so" introduce la concesión: pese a las dudas, siguen siendo de los mejores lugares.
+
+@acad 3 | Reading in Silence
+A well-known passage from the fourth century describes a visitor's astonishment at finding a bishop reading without moving his lips. For generations, scholars cited the scene as proof that ancient readers always read aloud, and that silent reading was a later invention. The claim supported an appealing narrative in which the private, reflective self emerged alongside the silent page.
+Closer examination has weakened it. Greek plays written centuries earlier contain moments in which a character reads a letter silently while the audience waits, a device that would have baffled spectators unfamiliar with the practice. What surprised the visitor may not have been the bishop's ability but his manners: he continued to read in silence while guests stood before him.
+What did change was the page. Ancient manuscripts commonly ran words together without spaces, so that readers had to work out where each began, a task made easier by sounding them aloud. When scribes in the early Middle Ages began to separate words, rapid silent reading became accessible to people of ordinary skill. The history of reading, then, may owe less to a transformation of the mind than to the humble blank space.
+Q What is the main point of the passage?
++ A change in the written page mattered more than a change in readers' minds.
+- Ancient readers were unable to read without speaking.
+- The practice of reading aloud should be restored.
+- Greek plays were usually read rather than performed.
+! La última oración lo resume: "may owe less to a transformation of the mind than to the humble blank space".
+Q Why does the author mention Greek plays?
++ To provide evidence that silent reading was already known
+- To show that letters were important in ancient society
+- To explain why audiences preferred spoken stories
+- To describe the origin of the visitor's surprise
+! Contradicen la teoría: si nadie leyera en silencio, el público no habría entendido la escena.
+Q The word "baffled" in the passage is closest in meaning to
++ confused
+- amused
+- offended
+- bored
+! Habría desconcertado a quienes no conocieran la práctica.
+Q According to the author, what may really have surprised the visitor?
++ The bishop's failure to pay attention to his guests
+- The bishop's knowledge of ancient texts
+- The speed at which the bishop could read
+- The unusual spacing of the bishop's book
+! "Not have been the bishop's ability but his manners".
+Q What can be inferred about manuscripts without spaces?
++ Reading them silently required more than ordinary skill.
+- They were produced mainly for the theater.
+- They were cheaper than later manuscripts.
+- Only bishops were permitted to read them.
+! Si la separación hizo la lectura silenciosa accesible a gente de habilidad normal, antes exigía más.
+
+@acad 3 | Counting the Uncounted
+A census appears to be a simple act of counting, but every census must first decide what counts. Should a student be recorded at the family home or at the university? Is a boat a dwelling? Such questions seem technical until one notices that public money and political representation are often distributed according to the answers.
+Categories pose a deeper difficulty. When people are asked to select an occupation or an ethnic group from a list, the list does not merely describe society; to some degree it organizes it. Groups that share a box on a form may begin to act together, while those without a box can find it hard to demonstrate that they exist at all. In the nineteenth century, women who worked on family farms were frequently recorded as having no occupation, and later economists, relying on those figures, underestimated the contribution of women to agriculture.
+Statisticians are well aware of these problems and revise their questions regularly. Revision, however, has a cost of its own, since a changed category cannot easily be compared with its predecessor. Every census is thus a compromise between describing the present accurately and preserving a usable past.
+Q What is the main idea of the passage?
++ Taking a census involves choices that have real consequences.
+- Censuses should be carried out by independent organizations.
+- Modern censuses are far more accurate than older ones.
+- Most people give incorrect information on official forms.
+! "Every census must first decide what counts", y luego el texto muestra las consecuencias.
+Q Why does the author ask whether a boat is a dwelling?
++ To give an example of a definition that must be settled in advance
+- To show that some people avoid being counted
+- To suggest that some census questions are foolish
+- To introduce a discussion of nineteenth-century housing
+! Las preguntas retóricas del primer párrafo ejemplifican las decisiones previas.
+Q What does the example of women on farms show?
++ Errors in categories can mislead later researchers.
+- Women were not allowed to complete the census.
+- Agriculture was less important than economists believed.
+- Families refused to report how much they earned.
+! Los economistas posteriores confiaron en esas cifras y subestimaron la contribución.
+Q The word "predecessor" in the passage is closest in meaning to
++ earlier version
+- main competitor
+- original author
+- likely result
+! "Pre-" = antes. La categoría anterior.
+Q According to the passage, what is a disadvantage of revising census questions?
++ It becomes harder to compare new results with old ones.
+- It increases the amount of time needed to answer.
+- It reduces public trust in the figures.
+- It creates groups that did not previously exist.
+! "A changed category cannot easily be compared with its predecessor".
+
+@cw 4 | The Limits of Models
+Economic models are frequently criticized for resting on assumptions that no reasonable person would accept. The objection, though understandable, mistakes the purpose of abstraction. A model that reproduced every feature of an economy would be as unwieldy as the economy itself and would explain nothing. What matters is whether the simplifications distort the particular mechanism under investigation. Assumptions that are harmless in one context may prove disastrous in another, and the difficulty lies less in constructing elegant models than in recognizing the circumstances under which they cease to apply.
+
+@cw 4 | Ruins and Restoration
+Restoring a damaged monument inevitably involves a choice between competing versions of its past. Architects who remove later additions in pursuit of an original state often destroy evidence that subsequent generations considered equally valuable. Conversely, those who preserve every alteration risk leaving a structure that is scarcely intelligible to visitors. Contemporary guidelines therefore recommend that interventions remain distinguishable from the surrounding fabric and, wherever feasible, reversible. Such restraint implicitly acknowledges that current judgments, however well informed, will themselves eventually be subject to revision.
+
+@cw 4 | Tacit Knowledge
+Much of what skilled practitioners know resists being put into words. An experienced baker can judge whether dough has rested sufficiently merely by touching it, yet may struggle to articulate the criteria involved. Philosophers describe such competence as tacit knowledge, and its existence poses an awkward problem for organizations that depend upon written procedures. When veteran employees retire, the documentation they leave behind seldom captures the subtle adjustments through which they compensated for its deficiencies. Apprenticeship, though slow and costly, remains remarkably difficult to replace.
+
+@acad 4 | The Trouble with Origins
+Historians of science have grown wary of the question "Who discovered it?" The question presupposes that a discovery is an event, located in a single mind at a single moment, when the record more often resembles a gradual negotiation. Oxygen is the textbook case. One chemist isolated the gas but interpreted it in terms of a theory that was soon to be abandoned; another, working slightly later, offered an interpretation closer to our own while borrowing, with something less than full acknowledgment, from the experiments of the first. To award priority to either is to decide in advance whether discovering a thing means encountering it or understanding it.
+The preference for solitary originators is not merely an innocent simplification. It shapes the allocation of prizes, the naming of laws, and the expectations of students, who may conclude that insight arrives fully formed and that their own confusion disqualifies them. A more faithful history would be untidier and, arguably, more encouraging.
+This is not to say that individuals are interchangeable. Some contributions do redirect a field, and it would be perverse to pretend otherwise. The point is rather that even these acquire their significance retrospectively, from what others were subsequently able to make of them.
+Q What is the main argument of the passage?
++ Crediting a discovery to one person at one moment usually misrepresents how science develops.
+- Prizes in science should be awarded to groups rather than to individuals.
+- The discovery of oxygen has been attributed to the wrong chemist.
+- Historians of science have failed to agree on what counts as evidence.
+! La tesis está en "presupposes that a discovery is an event... when the record more often resembles a gradual negotiation". El oxígeno es el caso; los premios, una consecuencia.
+Q Why does the author discuss the two chemists?
++ To show that deciding who came first depends on how discovery is defined
+- To argue that the second chemist deserves less credit than he has received
+- To illustrate how quickly scientific theories are abandoned
+- To demonstrate that experiments matter more than interpretations
+! "To award priority to either is to decide in advance whether discovering a thing means encountering it or understanding it".
+Q What does the phrase "with something less than full acknowledgment" imply about the second chemist?
++ He did not openly admit how much he owed to the earlier work.
+- He was unaware that the earlier experiments had taken place.
+- He publicly rejected the conclusions of the first chemist.
+- He received little recognition during his lifetime.
+! Es un eufemismo irónico: tomó prestado y no lo reconoció del todo.
+Q The word "perverse" in the passage is closest in meaning to
++ unreasonable
+- immoral
+- complicated
+- amusing
+! "It would be perverse to pretend otherwise": sería absurdo negarlo. El sentido moral, el más conocido, no encaja.
+Q What is the function of the final paragraph?
++ To prevent the argument from being taken to an extreme
+- To introduce evidence that contradicts the main argument
+- To summarize the history described in the first paragraph
+- To propose a new method for assigning credit
+! "This is not to say that..." anuncia un matiz: hay aportaciones individuales decisivas, pero su peso se ve después.
+
+@acad 4 | Noise in Living Systems
+Engineers generally regard noise, that is, random fluctuation, as something to be minimized. Biology presents a more ambivalent picture. Genetically identical bacteria raised in identical conditions nevertheless differ from one another, because the chemical reactions inside a cell often involve so few molecules that chance has an appreciable effect on the outcome. For a long time this variability was dismissed as an imperfection that evolution had not managed to eliminate.
+An alternative view holds that some of it has been retained because it pays. In a fluctuating environment, a population in which every member behaves identically is staking everything on a single forecast. If a small fraction of cells happens to be dormant when an antibiotic arrives, those cells may survive where their more vigorous siblings perish, and the population is subsequently rebuilt from them. The dormant cells are not better adapted in any ordinary sense; under favorable conditions they are at a clear disadvantage. What has been favored is the tendency to produce them at a modest rate.
+Demonstrating that variability is an adaptation, as opposed to an unavoidable by-product, is nonetheless demanding. It must be shown not only that the variation is useful but that its extent responds to selection. Experiments in which bacteria exposed to regular doses of antibiotic evolve periods of dormancy matched to the length of the treatment come closest to meeting that standard.
+Q What is the passage mainly about?
++ The possibility that random variation among cells can be beneficial
+- The methods by which engineers reduce noise in machines
+- The reasons bacteria become permanently resistant to antibiotics
+- The difficulty of raising bacteria in identical conditions
+! El giro llega con "some of it has been retained because it pays".
+Q According to the passage, why do identical cells differ from one another?
++ Some of their reactions depend on very small numbers of molecules.
+- They are exposed to different concentrations of antibiotics.
+- Their genes change rapidly during growth.
+- They compete with one another for limited space.
+! "Involve so few molecules that chance has an appreciable effect".
+Q What does the author mean by "staking everything on a single forecast"?
++ Relying completely on conditions turning out one particular way
+- Predicting future events with great accuracy
+- Sharing resources equally among all members
+- Reacting too slowly to a sudden change
+! Metáfora de apuesta: si todos se comportan igual y el entorno cambia, se pierden todos.
+Q What can be inferred about dormant cells when no antibiotic is present?
++ They are outperformed by active cells.
+- They cannot be distinguished from active cells.
+- They gradually become the majority.
+- They produce no dormant descendants.
+! "Under favorable conditions they are at a clear disadvantage".
+Q Why does the author mention periods of dormancy "matched to the length of the treatment"?
++ To provide evidence that the variation is shaped by natural selection
+- To show that antibiotics should be given for longer periods
+- To explain why the experiments were difficult to repeat
+- To suggest that dormancy is controlled by the researchers
+! Si la duración evoluciona hasta coincidir con el tratamiento, responde a la selección. Es justo el criterio que se exigía antes.
+
+@acad 4 | The Paradox of the Archive
+An archive is commonly imagined as a place where the past is stored. It would be more accurate to say that it is where the past is selected. For every document that has been preserved, countless others were discarded by clerks with limited shelf space, burned by the embarrassed, or never written because those concerned could not write. The silences that result are not random. They fall most heavily on people whose lives generated paperwork only when they came into conflict with authority, so that whole communities are visible to us chiefly as defendants, debtors, and patients.
+Some historians have responded by reading such records, in a phrase now almost worn out by use, "against the grain": treating a court transcript, for instance, not as an account of a crime but as inadvertent testimony about wages, friendships, or the layout of a kitchen. The results can be dazzling. They can also tempt the historian to hear, in the pauses of a transcript, precisely the voice that he or she was hoping to find.
+Digitization is often presented as a remedy. Yet scanning what already exists reproduces its omissions on a larger scale, and adds one of its own, since material that does not appear in a search is increasingly presumed not to exist.
+Q What is the author's main point about archives?
++ They reflect choices and inequalities rather than a neutral record.
+- They should be made available to the public online.
+- They contain more court documents than any other type of record.
+- They are less reliable than the testimony of witnesses.
+! "Where the past is selected", no donde se guarda.
+Q According to the passage, how do certain communities mostly appear in archives?
++ Through records of trouble with institutions
+- Through letters written by their members
+- Through descriptions by travelers
+- Through documents that were later destroyed
+! "Visible to us chiefly as defendants, debtors, and patients".
+Q What does reading a record "against the grain" involve?
++ Using it to learn about matters it was not intended to describe
+- Comparing it with other accounts of the same event
+- Questioning whether it is genuine
+- Reading it in a different order from the original
+! "Inadvertent testimony about wages, friendships...": información que el documento da sin querer.
+Q What danger does the author see in this approach?
++ Historians may find only what they wish to find.
+- Historians may overlook the details of everyday life.
+- Historians may rely too heavily on digital tools.
+- Historians may become too sympathetic to authority.
+! "Tempt the historian to hear... precisely the voice that he or she was hoping to find".
+Q What is the author's attitude toward digitization?
++ Skeptical, because it can hide existing gaps and create a new one
+- Enthusiastic, because it makes research more efficient
+- Indifferent, because it does not affect historical method
+- Hostile, because it damages fragile documents
+! "Often presented as a remedy. Yet...": reproduce las omisiones y suma otra.

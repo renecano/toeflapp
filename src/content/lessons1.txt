@@ -1,0 +1,300 @@
+# orden | gramatica | El orden de la oración | 2 | 8
+El inglés depende del orden de las palabras mucho más que el español. En la tarea Build a Sentence tienes diez oraciones para demostrar que lo dominas.
+## El esqueleto
+Casi toda oración enunciativa sigue el mismo orden: sujeto, verbo, objeto, modo, lugar, tiempo. En español puedes decir "Ayer llegó mi hermano"; en inglés el sujeto va delante del verbo.
+> My brother arrived yesterday. = Mi hermano llegó ayer.
+> She read the report carefully in the library last night. = Anoche leyó el informe con cuidado en la biblioteca.
+## Nada entre el verbo y su objeto
+El adverbio no separa al verbo de su objeto directo.
+x I speak very well English. -> I speak English very well.
+x She explained carefully the problem. -> She explained the problem carefully.
+## Dónde van los adverbios de frecuencia
+Always, usually, often, never, already y just van antes del verbo principal, pero después de "be" y después del primer auxiliar.
+> He usually takes the bus. = Suele tomar el autobús.
+> He is usually late. = Suele llegar tarde.
+> They have already left. = Ya se fueron.
+## En el examen
+Busca primero el verbo conjugado, luego su sujeto. Las piezas que sobran suelen ser un auxiliar repetido o una forma verbal que no encaja.
+? Which sentence is correct? | We finished the project on time. | We finished on time the project. | Finished we the project on time. | On time we the project finished. :: El objeto (the project) va pegado al verbo; el tiempo, al final.
+? Choose the correct position for "always". | She is always polite. | She always is polite. | Always she is polite. | She is polite always. :: Después del verbo "be".
+? I ___ the answer. | have just found | just have found | have found just | found have just :: "Just" va entre el auxiliar y el participio.
+? He plays ___. | the piano beautifully | beautifully the piano | the beautifully piano | piano the beautifully :: Objeto primero, modo después.
+? Which one is natural? | They sell used books at the market on Sundays. | They sell on Sundays used books at the market. | They at the market sell used books on Sundays. | On Sundays sell they used books at the market. :: Objeto, lugar, tiempo.
+
+# sujeto | gramatica | El sujeto nunca se calla: it y there | 2 | 7
+En español omitimos el sujeto casi siempre. En inglés, una oración sin sujeto suena rota, y en Writing es uno de los errores que más se notan.
+## It como sujeto vacío
+Úsalo para clima, hora, distancia y para adelantar una idea larga.
+> It is important to arrive early. = Es importante llegar temprano.
+> It takes two hours to get there. = Se tarda dos horas en llegar.
+x Is difficult to find a job. -> It is difficult to find a job.
+## There para lo que existe
+"Hay" se traduce con there is / there are, según lo que sigue.
+> There are three reasons for this change. = Hay tres razones para este cambio.
+x Exist many problems. -> There are many problems.
+x It has a park near my house. -> There is a park near my house.
+## No dupliques el sujeto
+x My sister she works in a bank. -> My sister works in a bank.
+x The book that I read it was good. -> The book that I read was good.
+? ___ a lot of traffic this morning. | There was | It was | There were | Had :: "Traffic" es incontable y singular: there was.
+? ___ is raining again. | It | There | That | (nothing) :: El clima lleva "it".
+? In my opinion, ___ necessary to study every day. | it is | is | there is | are :: Falta el sujeto vacío.
+? Choose the correct sentence. | The movie that we saw was too long. | The movie that we saw it was too long. | The movie we saw it too long. | Was too long the movie that we saw. :: "That" ya representa a "the movie"; sobra "it".
+? ___ several ways to solve this. | There are | There is | It has | They are :: "Several ways" es plural.
+
+# presentes | gramatica | Pasado simple o presente perfecto | 2 | 9
+"He vivido" y "viví" se reparten el terreno de otra manera en inglés. La clave es si el momento está cerrado o sigue conectado con el presente.
+## Momento terminado: pasado simple
+Con yesterday, last year, in 2019, two days ago, el tiempo está cerrado. Solo cabe el pasado simple.
+> I visited Chicago in 2019. = Visité Chicago en 2019.
+x I have visited Chicago in 2019. -> I visited Chicago in 2019.
+## Conexión con ahora: presente perfecto
+Experiencias sin fecha, situaciones que continúan y resultados visibles.
+> I have never tried it. = Nunca lo he probado.
+> She has lived here for ten years. = Vive aquí desde hace diez años.
+## La trampa de "desde hace"
+Donde el español usa presente, el inglés usa perfecto.
+x I live here since 2015. -> I have lived here since 2015.
+x I am studying English for two years. -> I have been studying English for two years.
+"For" acompaña a una duración; "since", al punto de inicio.
+? She ___ in this lab since January. | has worked | works | worked | is working :: "Since January" conecta con el presente.
+? I ___ my keys two days ago. | lost | have lost | had lost | lose :: "Two days ago" cierra el tiempo.
+? We have known each other ___ five years. | for | since | from | during :: Five years es duración.
+? ___ you ever ___ a play in English? | Have / seen | Did / seen | Have / saw | Do / see :: "Ever", experiencia sin fecha.
+? He has been waiting ___ noon. | since | for | from | by :: Noon es un punto de inicio.
+
+# narrar | gramatica | Contar en pasado | 3 | 8
+En la entrevista de Speaking casi siempre te piden una experiencia. Contarla bien exige tres tiempos, no uno.
+## El fondo y la acción
+El pasado continuo pinta la escena; el pasado simple cuenta lo que ocurrió.
+> I was walking home when I saw the smoke. = Iba caminando a casa cuando vi el humo.
+## Lo anterior a lo anterior
+El pasado perfecto (had + participio) marca que algo sucedió antes de otro momento pasado.
+> When we arrived, the film had already started. = Cuando llegamos, la película ya había empezado.
+Si el orden ya queda claro con before o after, el pasado simple basta. No lo pongas en todos los verbos.
+## Costumbres del pasado
+Para "solía" o el imperfecto habitual, used to o would.
+> We used to spend summers with my aunt. = Pasábamos los veranos con mi tía.
+x I use to play tennis when I was a child. -> I used to play tennis when I was a child.
+Ojo: be used to + -ing significa "estar acostumbrado a".
+? By the time the police came, the thief ___. | had escaped | escaped already | has escaped | was escape :: Acción previa a otra acción pasada.
+? I ___ dinner when the phone rang. | was cooking | cooked | have cooked | had cook :: Acción en desarrollo interrumpida.
+? My father ___ smoke, but he quit. | used to | was used to | use to | uses to :: Hábito pasado que ya terminó.
+? She is used to ___ early. | getting up | get up | got up | gets up :: Be used to + -ing.
+? Which sentence tells the events in the clearest order? | After I had saved enough, I bought the ticket. | After I save enough, I had bought the ticket. | I had bought the ticket after I have saved enough. | I buy the ticket after I had saved enough. :: Primero ahorró (had saved), luego compró.
+
+# condicionales | gramatica | Condicionales | 3 | 9
+Sirven para opinar, negociar y especular, que es justo lo que te piden en Academic Discussion.
+## Real, imaginario e imposible
+Real: if + presente, will + verbo.
+> If it rains, we will stay home. = Si llueve, nos quedaremos en casa.
+Imaginario: if + pasado, would + verbo.
+> If I had more time, I would learn Japanese. = Si tuviera más tiempo, aprendería japonés.
+Imposible, porque ya pasó: if + had + participio, would have + participio.
+> If I had known, I would have called. = Si lo hubiera sabido, habría llamado.
+## Las dos trampas
+No pongas will ni would detrás de if en estos casos.
+x If I would have money, I would travel. -> If I had money, I would travel.
+x If it will rain, we will leave. -> If it rains, we will leave.
+## Otras formas de decir "si"
+Unless = if not. Provided that = siempre que. En registro formal, la inversión reemplaza a if.
+> Had I known, I would have called. = De haberlo sabido, habría llamado.
+? If she ___ harder, she would pass. | studied | would study | studies | will study :: Imaginario: pasado después de if.
+? If we had left earlier, we ___ the train. | would have caught | would catch | had caught | will catch :: Resultado imposible en pasado.
+? You won't get a refund ___ you have the receipt. | unless | if | provided that | without :: "Unless" ya incluye la negación.
+? ___ the climate been colder, the crop would have failed. | Had | If | Has | Would :: Inversión formal sin if.
+? If you ___ any questions, please email me. | have | will have | would have | had had :: Condición real: presente.
+
+# articulos | gramatica | A, an, the o nada | 2 | 8
+El español pone artículo donde el inglés no lo quiere. Es un error pequeño que se repite veinte veces en un ensayo.
+## Generalizaciones: sin artículo
+Al hablar de algo en general, el plural y el incontable van solos.
+x The life is hard. -> Life is hard.
+x I love the music. -> I love music.
+x The people need the sleep. -> People need sleep.
+## The: los dos sabemos cuál
+Úsalo cuando se identifica por el contexto, por ser único o porque se mencionó antes.
+> I bought a lamp and a chair. The lamp is broken. = Compré una lámpara y una silla. La lámpara está rota.
+## Profesiones y objetos: con a/an
+x She is engineer. -> She is an engineer.
+x I don't have car. -> I don't have a car.
+A o an depende del sonido, no de la letra: an hour, a university.
+## Incontables traicioneros
+Information, advice, research, equipment, homework, furniture y news no tienen plural ni llevan a/an.
+x an advice, informations -> a piece of advice, information
+? ___ is essential for good health. | Sleep | The sleep | A sleep | Sleeps :: Generalización con incontable.
+? He wants to become ___ architect. | an | a | the | (nothing) :: Profesión, y empieza con sonido vocálico.
+? She gave me ___. | some useful advice | an useful advice | useful advices | a useful advices :: Advice es incontable.
+? We waited for ___ hour. | an | a | the | (nothing) :: La h de "hour" no suena.
+? I saw a dog in the park. ___ dog was wearing a hat. | The | A | One | Any :: Segunda mención.
+
+# preposiciones | gramatica | Preposiciones que no se traducen | 2 | 8
+Las preposiciones se aprenden pegadas a la palabra que las pide. Traducirlas una por una falla casi siempre.
+## Tiempo y lugar
+In para lo amplio (in 2020, in May, in Mexico), on para días y superficies (on Monday, on the table), at para puntos precisos (at six, at the door).
+## Verbos con preposición distinta
+> It depends on the weather. = Depende del clima.
+> I dreamed about you. = Soñé contigo.
+> She is married to a dentist. = Está casada con un dentista.
+> We arrived at the station. = Llegamos a la estación.
+> They consist of two parts. = Constan de dos partes.
+## Verbos que no llevan ninguna
+x I entered to the room. -> I entered the room.
+x We discussed about the plan. -> We discussed the plan.
+x He asked to me a question. -> He asked me a question.
+x I attended to the class. -> I attended the class.
+## Después de preposición, -ing
+> She is good at solving puzzles. = Es buena para resolver acertijos.
+x Thank you for help me. -> Thank you for helping me.
+? The price depends ___ the size. | on | of | in | from :: Depend on.
+? The meeting is ___ Thursday ___ noon. | on / at | in / at | on / in | at / on :: On con días, at con horas.
+? We discussed ___ for an hour. | the problem | about the problem | on the problem | of the problem :: Discuss no lleva preposición.
+? She is interested in ___ abroad. | studying | study | to study | studied :: Preposición + -ing.
+? They arrived ___ the airport late. | at | to | in to | on :: Arrive at un lugar; arrive in una ciudad o país.
+
+# gerundio | gramatica | To do o doing | 3 | 8
+Tras un verbo, el inglés elige entre infinitivo y -ing. El significado ayuda un poco; el resto es costumbre.
+## Verbos con -ing
+Enjoy, avoid, finish, consider, suggest, mind, keep, practice, miss, can't help.
+> I enjoy cooking. = Me gusta cocinar.
+x I enjoy to cook. -> I enjoy cooking.
+## Verbos con to
+Want, decide, hope, plan, agree, refuse, learn, offer, promise, afford, manage.
+> They agreed to help. = Aceptaron ayudar.
+## Persona + to
+Donde el español pone "que + subjuntivo", el inglés usa objeto + infinitivo.
+x I want that you come. -> I want you to come.
+> She asked me to wait. = Me pidió que esperara.
+Con suggest y recommend, en cambio: I suggest that he come, o I suggest going.
+## El -ing como sujeto
+x To read is good for you. -> Reading is good for you.
+Stop cambia de sentido: stop smoking (dejar de fumar), stop to smoke (detenerse para fumar).
+? He avoided ___ the question. | answering | to answer | answer | answered :: Avoid + -ing.
+? I want ___ honest with me. | you to be | that you are | you be | that you be :: Want + persona + to.
+? ___ a new language takes patience. | Learning | Learn | The learn | For learn :: Sujeto en -ing.
+? We can't afford ___ another car. | to buy | buying | buy | for buying :: Afford + to.
+? She suggested ___ the train. | taking | to take | us to take | take :: Suggest + -ing.
+
+# relativas | gramatica | Who, which, that, whose | 3 | 8
+Una cláusula relativa mete dos ideas en una oración. Aparece todo el tiempo en Build a Sentence y mejora tu sintaxis en Writing.
+## Cuál usar
+Who para personas, which para cosas, that para ambas si la información es esencial, whose para posesión, where para lugares.
+> The student who won the prize is my cousin. = El estudiante que ganó el premio es mi primo.
+> A company whose workers are happy grows faster. = Una empresa cuyos trabajadores están contentos crece más rápido.
+## Cuándo se puede quitar
+Si después viene otro sujeto, el pronombre es opcional.
+> The book (that) I bought was expensive. = El libro que compré era caro.
+> The book that fell was mine. = Aquí "that" es el sujeto y no se puede quitar.
+## Con comas, nunca that
+La información extra va entre comas y lleva who o which.
+> My oldest friend, who lives in Lima, is visiting me. = Mi amigo más antiguo, que vive en Lima, viene a visitarme.
+## Reducidas
+En textos académicos se acortan.
+> Paintings made in this period are rare. = Las pinturas hechas en esta época son raras. (= that were made)
+? The scientist ___ discovered it was very young. | who | which | whose | whom :: Persona y sujeto.
+? This is the café ___ we first met. | where | which | that | who :: Lugar en el que.
+? The Nile, ___ flows north, is very long. | which | that | who | where :: Información extra entre comas.
+? An author ___ books sell well can be selective. | whose | who | which | who's :: Posesión.
+? The method ___ in this study is new. | used | using | which used | was used :: Relativa reducida: that is used.
+
+# pasiva | gramatica | La voz pasiva | 3 | 7
+Los textos académicos la usan para poner el foco en el resultado. En español preferimos "se": se construyó, se cree, se habla.
+## Forma
+Be en el tiempo que toque + participio.
+> The bridge was built in 1890. = El puente se construyó en 1890.
+> The results are being analyzed. = Se están analizando los resultados.
+> The door must be locked. = La puerta debe cerrarse con llave.
+## El "se" español
+x Speaks English here. -> English is spoken here.
+x It was discovered a new species. -> A new species was discovered.
+> It is believed that the city was abandoned. = Se cree que la ciudad fue abandonada.
+## Cuándo no
+En tus propios ensayos no abuses. "I made a mistake" es más claro que "a mistake was made".
+? The letters ___ yesterday. | were sent | was sent | sent | have been sent :: Plural y pasado cerrado.
+? A new library ___ at the moment. | is being built | is building | has built | is been built :: Pasiva continua.
+? The work must ___ by Friday. | be finished | finished | be finish | to be finished :: Modal + be + participio.
+? ___ that coffee improves memory. | It is said | Is said | It says | They are said :: "Se dice que".
+? Which sentence is correct? | Three errors were found. | It was found three errors. | Were found three errors. | Found three errors. :: El sujeto va delante.
+
+# indirectas | gramatica | Preguntas dentro de oraciones | 3 | 7
+"Do you know where is the library?" es quizá el error más común de los hispanohablantes avanzados. Build a Sentence lo pone a prueba con frecuencia.
+## Orden normal dentro
+Cuando la pregunta queda dentro de otra oración, desaparecen la inversión y el auxiliar do.
+x Do you know where is the station? -> Do you know where the station is?
+x I don't know what does it mean. -> I don't know what it means.
+## Sí o no: if o whether
+> I wonder whether she got my message. = Me pregunto si recibió mi mensaje.
+## Contar lo que otro dijo
+El verbo suele retroceder un tiempo.
+> "I am tired." He said that he was tired. = Dijo que estaba cansado.
+> "Did you call?" She asked if I had called. = Preguntó si había llamado.
+Say no lleva persona directa; tell sí.
+x He said me the truth. -> He told me the truth.
+? Can you tell me what time ___? | it is | is it | does it | it does :: Orden normal dentro de la oración.
+? I have no idea why ___. | she left | did she leave | she did left | left she :: Sin auxiliar.
+? She asked me ___ I needed help. | if | that | do | what :: Pregunta de sí o no.
+? He ___ that he would be late. | told us | said us | told | said to :: Tell + persona.
+? We need to find out how much ___. | it costs | does it cost | costs it | it does cost :: Pregunta indirecta.
+
+# conectores | gramatica | Conectores que sí conectan | 3 | 8
+Un conector mal usado confunde más que ninguno. Aprende pocos y con su puntuación.
+## Contraste
+Although + oración. Despite + sustantivo o -ing. However empieza una oración nueva y lleva coma.
+> Although it was late, we kept working. = Aunque era tarde, seguimos trabajando.
+> Despite the rain, we went out. = A pesar de la lluvia, salimos.
+> It was late. However, we kept working. = Era tarde. Sin embargo, seguimos trabajando.
+x Although it was late, but we continued. -> Although it was late, we continued.
+x Despite it was raining, we went. -> Although it was raining, we went.
+## Causa y efecto
+Because + oración; because of + sustantivo; therefore y as a result, tras punto o punto y coma.
+## Ejemplo y añadido
+For example, for instance, such as (dentro de la oración), in addition, moreover.
+## Menos es más
+Los evaluadores premian la conexión lógica, no la lista. Una palabra que retome la idea anterior ("This cost...", "Such a rule...") conecta mejor que otro "moreover".
+? ___ the noise, she fell asleep. | Despite | Although | However | Even though :: Sigue un sustantivo.
+? The museum was closed; ___, we went to the park. | therefore | because | although | despite :: Consecuencia tras punto y coma.
+? He passed ___ he hadn't studied much. | even though | despite | however | because of :: Sigue una oración completa.
+? The flight was canceled ___ the storm. | because of | because | since | therefore :: Sustantivo tras "because of".
+? She enjoys outdoor sports ___ climbing and rowing. | such as | for example | as such | like as :: "Such as" introduce ejemplos dentro de la oración.
+
+# inversion | gramatica | Oraciones que empiezan al revés | 5 | 7
+Es gramática de nivel C1. Aparece en las piezas difíciles de Build a Sentence y en lecturas académicas.
+## Negativo delante, auxiliar después
+Never, rarely, not only, not until, under no circumstances: si abren la oración, el auxiliar salta delante del sujeto.
+> Never have I seen such a storm. = Nunca he visto una tormenta así.
+> Not only did she win, but she also broke the record. = No solo ganó, sino que además rompió el récord.
+> Only then did we understand. = Solo entonces entendimos.
+## La inversión va en la parte principal
+> Not until the lights went out did we notice the stars. = Solo cuando se apagaron las luces notamos las estrellas.
+Fíjate: "the lights went out" conserva el orden normal; quien se invierte es "did we notice".
+## Dar énfasis sin invertir
+> What matters is the evidence. = Lo que importa es la evidencia.
+> It was the smell that woke me. = Fue el olor lo que me despertó.
+? Rarely ___ such honesty. | do we see | we see | we do see | see we :: Adverbio negativo + auxiliar + sujeto.
+? Not only ___ late, but he forgot the tickets. | was he | he was | did he | he did :: Con be se invierte el propio verbo.
+? Only after the war ___ the truth. | did they learn | they learned | they did learn | learned they :: Only + tiempo al inicio.
+? ___ surprised me was the silence. | What | That | Which | It :: Cláusula con what como sujeto.
+? Not until the rain stopped ___ outside. | did we go | we went | we did go | went we :: Se invierte la parte principal.
+
+# concordancia | gramatica | Concordancia, plurales y comparaciones | 2 | 7
+Son errores que ya conoces y que se escapan con prisa. Dedícales los últimos sesenta segundos de cada texto.
+## La s de tercera persona
+Aparece aunque el sujeto esté lejos del verbo.
+> The price of these houses rises every year. = El precio de estas casas sube cada año.
+Everyone, nobody, each y every llevan singular. People es plural.
+x People is friendly. -> People are friendly.
+x Everyone have a phone. -> Everyone has a phone.
+## Adjetivos sin plural
+x differents ideas -> different ideas
+x a ten-years-old building -> a ten-year-old building
+## Comparar
+Corto: -er / -est. Largo: more / most. Nunca los dos.
+x more easier -> easier
+> The more you read, the faster you become. = Cuanto más lees, más rápido te vuelves.
+## Many, much, few, little
+Many y few con contables; much y little con incontables.
+? The quality of the photos ___ excellent. | is | are | were | be :: El sujeto es "quality".
+? Everybody ___ a different opinion. | has | have | are having | having :: Everybody es singular.
+? This route is ___ than the other one. | shorter | more short | more shorter | shortest :: Adjetivo corto.
+? There is ___ time left. | little | few | many | a few :: Time es incontable.
+? They live in a ___ house. | two-story | two-stories | two story's | second-stories :: Adjetivo compuesto en singular.

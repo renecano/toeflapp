@@ -1,0 +1,365 @@
+@ esencial | Palabras esenciales
+need | v. | necesitar | to have to have something | I *need* a new phone.
+want | v. | querer | to wish for something | They *want* to buy a house.
+know | v. | saber, conocer | to have information in your mind | I don't *know* his name.
+think | v. | pensar, creer | to use your mind; to have an opinion | I *think* it is a good idea.
+find | v. | encontrar | to see something you were looking for | I can't *find* my keys.
+give | v. | dar | to put something in another person's hands | Please *give* me your address.
+ask | v. | preguntar, pedir | to say a question | She wants to *ask* you something.
+answer | n./v. | respuesta; contestar | what you say after a question | He didn't *answer* my message.
+learn | v. | aprender | to get new knowledge | Children *learn* very quickly.
+begin | v. | empezar | to start | The class *begins* at nine.
+bring | v. | traer | to come with something | Can you *bring* some water?
+leave | v. | irse, dejar | to go away from a place | We *leave* the house at eight.
+choose | v. | elegir | to decide which one you want | You can *choose* two colors.
+because | conj. | porque | for the reason that | I'm tired *because* I worked all night.
+but | conj. | pero | used to join two different ideas | The room is small *but* comfortable.
+always | adv. | siempre | every time | She *always* arrives early.
+never | adv. | nunca | not at any time | I *never* drink coffee at night.
+often | adv. | a menudo | many times | We *often* eat together.
+enough | det. | suficiente | as much as you need | We don't have *enough* time.
+together | adv. | juntos | with each other | They work *together*.
+early | adv. | temprano | before the usual time | The train arrived *early*.
+late | adj. | tarde | after the correct time | Sorry, I'm *late*.
+easy | adj. | fácil | not difficult | The first question was *easy*.
+difficult | adj. | difícil | not easy | This exercise is *difficult*.
+different | adj. | diferente | not the same | The two brothers are very *different*.
+important | adj. | importante | having great value | Sleep is *important* for your health.
+people | n. | gente, personas | more than one person | Many *people* live in the city.
+place | n. | lugar | an area or point | This is a quiet *place* to study.
+way | n. | manera, camino | how you do something | There is another *way* to do it.
+question | n. | pregunta | what you ask | I have a *question* about the exam.
+word | n. | palabra | a group of letters with a meaning | What does this *word* mean?
+street | n. | calle | a road in a city | The bank is on this *street*.
+money | n. | dinero | what you use to pay | He doesn't have much *money*.
+week | n. | semana | seven days | I go to the gym twice a *week*.
+between | prep. | entre | in the middle of two things | The café is *between* the bank and the school.
+behind | prep. | detrás de | at the back of | The cat is *behind* the door.
+through | prep. | a través de | from one side to the other | We walked *through* the park.
+about | prep. | sobre, acerca de | on the subject of | The book is *about* space.
+@ investigacion | Investigación y evidencia
+evidence | n. | evidencia, pruebas | facts or signs that show something is true | There is little *evidence* that the treatment works.
+assume | v. | suponer | to believe something without proof | We *assumed* that the library would be open on Sunday.
+claim | v./n. | afirmar; afirmación | to say something is true, often without proving it | The company *claims* that its product saves energy.
+sample | n. | muestra | a small part studied to learn about the whole | The *sample* included only forty students.
+reliable | adj. | confiable | that can be trusted to work or be correct | We need a more *reliable* way to measure rainfall.
+finding | n. | hallazgo | something learned from research | The main *finding* surprised even the researchers.
+hypothesis | n. | hipótesis | an idea to be tested | The experiment did not support the original *hypothesis*.
+estimate | v./n. | calcular; estimación | to guess an amount using information | Scientists *estimate* that the tree is 900 years old.
+accurate | adj. | exacto, preciso | correct in every detail | The map is not *accurate* enough for hikers.
+predict | v. | predecir | to say what will happen | It is difficult to *predict* how the market will react.
+survey | n./v. | encuesta | a set of questions asked to many people | According to the *survey*, most residents support the plan.
+flaw | n. | defecto, fallo | a mistake or weakness | There is a serious *flaw* in the design of the study.
+conclude | v. | concluir | to decide after considering the facts | The authors *concluded* that sleep improves memory.
+imply | v. | insinuar, dar a entender | to suggest without saying directly | Her tone *implied* that she was not happy.
+infer | v. | inferir, deducir | to form an opinion from clues | From the empty shelves, we can *infer* that sales were high.
+thorough | adj. | minucioso | careful and complete | The police carried out a *thorough* search.
+bias | n. | sesgo, prejuicio | an unfair preference that affects judgment | Asking only your friends introduces *bias*.
+outcome | n. | resultado | the final result of something | Nobody could have guessed the *outcome* of the election.
+approach | n./v. | enfoque; acercarse | a way of dealing with something | The new *approach* reduced costs by half.
+measure | v./n. | medir; medida | to find the size or amount of something | How do you *measure* happiness?
+compile | v. | recopilar | to collect information into one place | She *compiled* a list of every known example.
+likelihood | n. | probabilidad | the chance that something will happen | Exercise reduces the *likelihood* of heart disease.
+consistent | adj. | constante; coherente | always the same; in agreement | The results were *consistent* with earlier studies.
+underlying | adj. | subyacente | real but not immediately obvious | We must address the *underlying* cause of the problem.
+@ cambio | Cambio y causa
+increase | v./n. | aumentar; aumento | to become larger in number or amount | The population has *increased* by ten percent.
+decline | v./n. | disminuir; descenso | to become smaller or weaker | Newspaper sales have *declined* since 2005.
+shift | v./n. | cambiar; cambio, turno | to move or change from one position to another | Public opinion has *shifted* in recent years.
+trigger | v. | desencadenar | to cause something to start | A sudden noise can *trigger* an avalanche.
+lead to | v. | llevar a, provocar | to have something as a result | Poor planning can *lead to* expensive mistakes.
+result in | v. | dar como resultado | to cause a particular effect | The storm *resulted in* the loss of electricity.
+due to | prep. | debido a | because of | The flight was delayed *due to* heavy fog.
+rapidly | adv. | rápidamente | very quickly | Cities grew *rapidly* during this period.
+gradual | adj. | gradual | happening slowly, step by step | There was a *gradual* improvement in his health.
+remain | v. | permanecer, seguir siendo | to stay the same or in the same place | The cause of the fire *remains* unknown.
+alter | v. | alterar, modificar | to change something slightly | Heat can *alter* the flavor of the oil.
+enhance | v. | mejorar, realzar | to improve the quality of something | A little salt *enhances* the taste of chocolate.
+reduce | v. | reducir | to make smaller | Trees help to *reduce* noise from the road.
+prevent | v. | impedir, prevenir | to stop something from happening | The fence *prevents* animals from entering the garden.
+emerge | v. | surgir | to appear or become known | A new problem *emerged* during the trial.
+replace | v. | reemplazar | to take the place of something | Email has largely *replaced* letters.
+spread | v. | propagarse, extender | to move across a larger area | The news *spread* quickly through the village.
+expand | v. | expandir | to become or make larger | The company plans to *expand* into Asia.
+vanish | v. | desaparecer | to disappear suddenly or completely | The ancient city *vanished* beneath the sand.
+persist | v. | persistir | to continue to exist | If the pain *persists*, see a doctor.
+adapt | v. | adaptarse | to change to suit new conditions | Some birds have *adapted* well to city life.
+eventually | adv. | al final, con el tiempo | after a long time (not "eventualmente") | We got lost, but *eventually* we found the hotel.
+consequence | n. | consecuencia | a result of an action | The decision had serious *consequences*.
+overcome | v. | superar | to succeed in dealing with a problem | She *overcame* her fear of speaking in public.
+@ argumentar | Argumentar y matizar
+however | adv. | sin embargo | used to introduce a contrast | The plan is cheap. *However*, it may not work.
+although | conj. | aunque | despite the fact that | *Although* it was raining, we went for a walk.
+despite | prep. | a pesar de | without being affected by something | *Despite* the cold, the market was full.
+whereas | conj. | mientras que | used to compare two different facts | My sister loves crowds, *whereas* I avoid them.
+therefore | adv. | por lo tanto | for that reason | The road is closed; *therefore*, we must take the train.
+nevertheless | adv. | no obstante | in spite of that | The task was hard. *Nevertheless*, they finished on time.
+furthermore | adv. | además | in addition | The room is small. *Furthermore*, it has no windows.
+instead of | prep. | en lugar de | in place of | I drank water *instead of* coffee.
+unless | conj. | a menos que | except if | You won't improve *unless* you practice.
+provided that | conj. | siempre que, a condición de que | only if | You can borrow it *provided that* you return it tomorrow.
+argue | v. | sostener, argumentar | to give reasons for an opinion | Some experts *argue* that homework is unnecessary.
+support | v./n. | respaldar; apoyo | to help show that something is true | These figures *support* her theory.
+deny | v. | negar | to say that something is not true | He *denied* that he had copied the essay.
+acknowledge | v. | reconocer, admitir | to accept that something is true | The author *acknowledges* the limits of the study.
+emphasize | v. | hacer hincapié en | to give special importance to something | The professor *emphasized* the need for more data.
+reluctant | adj. | reacio | not willing | She was *reluctant* to sign the contract.
+convincing | adj. | convincente | able to make you believe something | He gave a *convincing* explanation.
+drawback | n. | desventaja, inconveniente | a negative part of something | The main *drawback* of the job is the salary.
+benefit | n./v. | beneficio; beneficiar | an advantage or good effect | One *benefit* of cycling is that it is cheap.
+worthwhile | adj. | que vale la pena | worth the time or effort | Learning to cook is a *worthwhile* investment.
+controversial | adj. | polémico | causing public disagreement | The new law is highly *controversial*.
+widespread | adj. | extendido, generalizado | existing among many people or places | There is *widespread* support for the idea.
+somewhat | adv. | algo, un tanto | to some degree | The second exam was *somewhat* easier.
+likely | adj. | probable | expected to happen | It is *likely* to rain this afternoon.
+@ campus | Vida universitaria
+assignment | n. | tarea, trabajo | work given by a teacher | The *assignment* is due on Friday.
+deadline | n. | fecha límite | the latest time to finish something | We missed the *deadline* by one day.
+syllabus | n. | programa del curso | a plan of what a course covers | The reading list is in the *syllabus*.
+due | adj. | que vence, que se entrega | expected at a certain time | When is the essay *due*?
+enroll | v. | inscribirse | to officially join a course or school | She *enrolled* in an evening class.
+major | n./v. | carrera, especialidad | the main subject of study | He changed his *major* to physics.
+tuition | n. | colegiatura, matrícula | money paid for teaching | The scholarship covers *tuition* and books.
+scholarship | n. | beca | money given to help a student | He won a *scholarship* to study abroad.
+faculty | n. | profesorado (no "facultad") | the teachers of a university | The *faculty* voted to change the exam rules.
+semester | n. | semestre | half of a school year | I am taking five courses this *semester*.
+attend | v. | asistir a | to be present at an event or class | More than two hundred people *attended* the lecture.
+drop | v. | darse de baja de; dejar caer | to stop taking a class | I had to *drop* chemistry because of my job.
+extension | n. | prórroga | extra time to finish something | The professor gave me a two-day *extension*.
+grade | n./v. | calificación; calificar | a mark for schoolwork | Her *grades* improved after she joined a study group.
+advisor | n. | asesor académico | a person who guides students | Talk to your *advisor* before you register.
+requirement | n. | requisito | something you must have or do | Statistics is a *requirement* for this degree.
+available | adj. | disponible | able to be used or found | No rooms are *available* this weekend.
+schedule | n./v. | horario; programar | a plan of times and activities | My *schedule* is full on Mondays.
+hand in | v. | entregar | to give work to a teacher | Please *hand in* your reports before you leave.
+sign up | v. | apuntarse | to add your name to join something | You can *sign up* for the trip online.
+office hours | n. | horario de atención a alumnos | time when a professor meets students | I went to her *office hours* to ask about the project.
+dorm | n. | residencia estudiantil | a building where students live | The *dorm* is five minutes from the lab.
+résumé | n. | currículum | a summary of your work and education | Send your *résumé* with the application.
+internship | n. | prácticas profesionales | temporary work to gain experience | The *internship* lasts three months.
+@ naturaleza | Ciencias naturales
+species | n. | especie | a group of similar living things | Over a hundred *species* of birds live here.
+habitat | n. | hábitat | the natural home of a plant or animal | The road divides the animals' *habitat*.
+predator | n. | depredador | an animal that hunts others | The owl is a silent *predator*.
+prey | n. | presa | an animal that is hunted | The snake waits for its *prey* to come close.
+soil | n. | suelo, tierra | the top layer of earth where plants grow | The *soil* near the river is very rich.
+crop | n. | cultivo | a plant grown for food | Corn is the main *crop* in the region.
+drought | n. | sequía | a long time without rain | The *drought* lasted for three years.
+layer | n. | capa | a level of material on top of another | A thick *layer* of ice covers the lake.
+surface | n. | superficie | the outside or top part | Only a small part is visible above the *surface*.
+source | n. | fuente, origen | where something comes from | The sun is our main *source* of energy.
+absorb | v. | absorber | to take in liquid, heat or light | Dark colors *absorb* more heat.
+release | v. | liberar, emitir | to let something go | Burning wood *releases* carbon dioxide.
+decay | v./n. | descomponerse; deterioro | to be slowly destroyed by nature | Fallen leaves *decay* and feed the soil.
+survive | v. | sobrevivir | to continue to live | Few plants can *survive* without light.
+evolve | v. | evolucionar | to develop gradually | Whales *evolved* from animals that lived on land.
+offspring | n. | cría, descendencia | the young of an animal or person | The female protects her *offspring* for a year.
+shelter | n./v. | refugio; refugiarse | a place that protects | The cave gave them *shelter* from the wind.
+scarce | adj. | escaso | not enough; hard to find | Water is *scarce* in this part of the country.
+abundant | adj. | abundante | existing in large amounts | Fish were once *abundant* in these waters.
+extinct | adj. | extinto | no longer existing | The bird has been *extinct* since 1681.
+erosion | n. | erosión | the slow wearing away of land | Roots protect the hillside from *erosion*.
+harsh | adj. | duro, inclemente | severe and difficult to live in | Few animals live in such a *harsh* climate.
+shrink | v. | encogerse | to become smaller | The glacier *shrinks* a little more every summer.
+thrive | v. | prosperar | to grow or develop very well | Mushrooms *thrive* in dark, wet places.
+@ historia | Historia y sociedad
+ancient | adj. | antiguo | from a very long time ago | The *ancient* road is still in use.
+settle | v. | establecerse | to begin to live in a place | The first families *settled* near the river.
+trade | n./v. | comercio; comerciar | buying and selling goods | *Trade* between the two cities increased.
+wealth | n. | riqueza | a large amount of money or property | The port brought great *wealth* to the region.
+labor | n. | mano de obra, trabajo | physical work; workers | Cheap *labor* attracted the factories.
+empire | n. | imperio | several countries ruled by one power | The *empire* lasted for six centuries.
+rural | adj. | rural | of the countryside | Many *rural* schools have closed.
+dwelling | n. | vivienda | a place where people live | These stone *dwellings* were built into the cliff.
+craft | n. | oficio, artesanía | skilled work done by hand | He learned the *craft* from his father.
+tool | n. | herramienta | an object used to do a job | Stone *tools* were found near the lake.
+custom | n. | costumbre | a traditional way of behaving | It is a local *custom* to bring bread as a gift.
+heritage | n. | patrimonio, herencia cultural | traditions and buildings from the past | The old theater is part of the city's *heritage*.
+rule | v./n. | gobernar; norma | to have power over a country | The queen *ruled* for forty years.
+law | n. | ley | an official rule | The new *law* protects old buildings.
+citizen | n. | ciudadano | a person who belongs to a country | Every *citizen* has the right to vote.
+struggle | v./n. | luchar, tener dificultades | to try hard to do something difficult | Many farmers *struggled* to pay their debts.
+wage | n. | salario | money paid for work by the hour or week | Workers demanded higher *wages*.
+demand | n./v. | demanda; exigir | the need or desire for something | *Demand* for electric cars is growing.
+supply | n./v. | suministro; abastecer | an amount available for use | The city's water *supply* comes from the mountains.
+afford | v. | permitirse, costear | to have enough money for something | I can't *afford* a new computer.
+policy | n. | política (norma, plan) | a plan of action by a government or group | The school has a strict *policy* on plagiarism.
+former | adj. | anterior, ex- | having been something in the past | The *former* mayor opened the museum.
+decade | n. | década | ten years | Little changed during the next *decade*.
+inherit | v. | heredar | to receive from someone who has died | She *inherited* the house from her aunt.
+@ mente | Mente y conducta
+behavior | n. | conducta | the way a person or animal acts | The study looked at the *behavior* of drivers.
+attitude | n. | actitud | the way you think or feel about something | His *attitude* toward work has changed.
+aware | adj. | consciente | knowing that something exists | Most users are not *aware* of the risk.
+perceive | v. | percibir | to notice or understand in a certain way | People *perceive* time differently as they age.
+recall | v. | recordar | to remember something | I can't *recall* the name of the hotel.
+skill | n. | habilidad | the ability to do something well | Listening is a *skill* that you can train.
+improve | v. | mejorar | to become or make better | My accent *improved* after a year.
+encourage | v. | animar, fomentar | to give support or confidence | My parents *encouraged* me to apply.
+avoid | v. | evitar | to stay away from | Try to *avoid* studying in bed.
+tend to | v. | tender a, soler | to usually do something | People *tend to* remember bad news.
+expect | v. | esperar (prever) | to think something will happen | I didn't *expect* so many people.
+regret | v./n. | arrepentirse; remordimiento | to feel sorry about something you did | She *regrets* leaving school early.
+trust | v./n. | confiar; confianza | to believe someone is honest | Never *trust* a map without a date.
+reward | n./v. | recompensa; recompensar | something good received for work | The *reward* made them work faster.
+effort | n. | esfuerzo | the energy used to do something | It takes *effort* to break a habit.
+failure | n. | fracaso | lack of success | *Failure* taught him to plan better.
+curious | adj. | curioso | wanting to know | Children are naturally *curious* about animals.
+anxious | adj. | ansioso, preocupado | worried and nervous | He felt *anxious* before the interview.
+overwhelmed | adj. | abrumado | having too much to deal with | I feel *overwhelmed* by all this reading.
+distract | v. | distraer | to take attention away | The noise *distracted* the students.
+judgment | n. | juicio, criterio | the ability to make good decisions | I trust your *judgment*.
+motivation | n. | motivación | the reason or desire to do something | Clear goals increase *motivation*.
+bargain | n. | ganga | something bought cheaply | At ten dollars, the coat was a *bargain*.
+wonder | v. | preguntarse | to want to know something | I *wonder* why she left so soon.
+@ tecnologia | Tecnología y espacio
+device | n. | dispositivo | a machine made for a purpose | The *device* measures your heart rate.
+develop | v. | desarrollar | to create or grow over time | Engineers *developed* a lighter battery.
+design | n./v. | diseño; diseñar | to plan how something will look or work | The bridge was *designed* to bend in the wind.
+efficient | adj. | eficiente | working well without waste | LED lights are far more *efficient*.
+feature | n. | característica | an important part of something | The best *feature* of the phone is its camera.
+equipment | n. | equipo (incontable) | tools or machines for an activity | The laboratory needs new *equipment*.
+fuel | n. | combustible | material burned for energy | The rocket carries enough *fuel* for three days.
+store | v. | almacenar | to keep for later use | Plants *store* energy in their roots.
+gather | v. | reunir, recopilar | to collect | The satellite *gathers* data about the oceans.
+detect | v. | detectar | to discover something hard to notice | Dogs can *detect* very faint smells.
+orbit | n./v. | órbita; orbitar | the path around a planet or star | The telescope is in *orbit* around the Earth.
+launch | v./n. | lanzar; lanzamiento | to send into the air, or to start | They *launched* the project in March.
+obtain | v. | obtener | to get something | You must *obtain* permission first.
+require | v. | requerir | to need | The job *requires* a lot of patience.
+enable | v. | permitir, hacer posible | to make something possible | The bridge *enabled* trade between the islands.
+complex | adj. | complejo | having many parts; difficult | The brain is a *complex* organ.
+breakthrough | n. | avance decisivo | an important discovery | The vaccine was a medical *breakthrough*.
+outdated | adj. | anticuado | old and no longer useful | The office still uses *outdated* software.
+manufacture | v. | fabricar | to make things in a factory | The parts are *manufactured* in Poland.
+fragile | adj. | frágil | easily broken | Pack the glasses well; they are *fragile*.
+waste | v./n. | desperdiciar; residuos | to use badly; unwanted material | Don't *waste* water when you brush your teeth.
+renewable | adj. | renovable | that can be replaced naturally | Wind is a *renewable* source of energy.
+@ descripcion | Cantidad y descripción
+several | det. | varios | more than two but not many | *Several* people asked the same question.
+few | det. | pocos | not many (countable) | *Few* visitors reach the top floor.
+amount | n. | cantidad (incontable) | how much there is | A small *amount* of salt is enough.
+nearly | adv. | casi | almost | *Nearly* half of the seats were empty.
+roughly | adv. | aproximadamente | about, not exactly | The trip takes *roughly* two hours.
+entire | adj. | entero | whole | She read the *entire* book in one night.
+slight | adj. | leve, ligero | small and not important | There is a *slight* difference in color.
+vast | adj. | inmenso | extremely large | A *vast* desert separates the two countries.
+tiny | adj. | diminuto | very small | The seeds are *tiny* and black.
+steep | adj. | empinado | rising or falling sharply | The path is too *steep* for bicycles.
+narrow | adj. | estrecho | not wide | The street is too *narrow* for buses.
+rough | adj. | áspero; aproximado | not smooth; not exact | This is only a *rough* draft.
+hardly | adv. | apenas (no "duramente") | almost not | I could *hardly* hear the speaker.
+mostly | adv. | en su mayor parte | mainly | The audience was *mostly* students.
+rarely | adv. | rara vez | not often | It *rarely* snows in this city.
+currently | adv. | actualmente | at the present time | She is *currently* working in Peru.
+recently | adv. | recientemente | not long ago | They *recently* moved to a larger office.
+equal | adj. | igual | the same in amount or value | Cut the cake into eight *equal* pieces.
+whole | adj. | todo, completo | all of something | We waited the *whole* afternoon.
+average | n./adj. | promedio | the usual amount or level | The *average* temperature is 18 degrees.
+increasingly | adv. | cada vez más | more and more | Housing is *increasingly* expensive.
+approximately | adv. | aproximadamente | close to a number | The wall is *approximately* two meters high.
+crucial | adj. | crucial | extremely important | The first two minutes are *crucial*.
+@ hablado | Inglés hablado y phrasal verbs
+figure out | v. | averiguar, entender | to find the answer to something | I can't *figure out* how to open this.
+run out of | v. | quedarse sin | to have none left | We've *run out of* milk.
+put off | v. | posponer | to delay | Stop *putting off* your homework.
+look into | v. | investigar | to try to find information | The manager promised to *look into* it.
+come up with | v. | ocurrírsele, idear | to think of an idea | She *came up with* a brilliant title.
+turn down | v. | rechazar; bajar (volumen) | to refuse; to make quieter | He *turned down* the job offer.
+get along with | v. | llevarse bien con | to be friendly with someone | I *get along with* all my neighbors.
+catch up | v. | ponerse al día | to reach the level you should be at | I need the weekend to *catch up* on my reading.
+bring up | v. | sacar un tema | to mention a subject | Nobody wanted to *bring up* the money.
+drop by | v. | pasar por (visitar) | to visit briefly | *Drop by* my office after lunch.
+work out | v. | salir bien; resolver | to end well; to solve | Don't worry, it'll *work out*.
+show up | v. | presentarse, aparecer | to arrive | Only six people *showed up*.
+be about to | expr. | estar a punto de | to be going to do something very soon | I *was about to* call you.
+be supposed to | expr. | se supone que | to be expected to | You *were supposed to* bring the drinks.
+used to | expr. | antes solía | did regularly in the past | I *used to* live near the station.
+would rather | expr. | preferir | to prefer | I *would rather* walk than drive.
+be used to | expr. | estar acostumbrado a | to be familiar with something | She *is used to* getting up early.
+make sense | expr. | tener sentido | to be logical or clear | Your explanation doesn't *make sense*.
+keep in mind | expr. | tener en cuenta | to remember something important | *Keep in mind* that the shop closes at five.
+on purpose | expr. | a propósito | intentionally | He didn't break it *on purpose*.
+fall behind | v. | atrasarse | to fail to keep up | I *fell behind* when I was sick.
+take turns | expr. | turnarse | to do something one after another | We *take turns* cooking dinner.
+pull an all-nighter | expr. | pasar la noche en vela estudiando | to stay up all night working | I *pulled an all-nighter* before the final.
+no wonder | expr. | con razón | it is not surprising | You didn't eat? *No wonder* you're hungry.
+@ falsos | Falsos amigos
+actually | adv. | en realidad (no "actualmente") | in fact | I thought he was Italian, but *actually* he's Greek.
+assist | v. | ayudar (no "asistir") | to help | A nurse *assisted* the doctor.
+realize | v. | darse cuenta (no "realizar") | to become aware of | I didn't *realize* that it was so late.
+library | n. | biblioteca (no "librería") | a place to borrow books | I returned the novel to the *library*.
+sensible | adj. | sensato (no "sensible") | having good judgment | Wear *sensible* shoes for the hike.
+sensitive | adj. | sensible, delicado | easily affected or hurt | He is *sensitive* to criticism.
+embarrassed | adj. | avergonzado (no "embarazada") | feeling ashamed or shy | I was *embarrassed* when my phone rang.
+success | n. | éxito (no "suceso") | the achievement of a goal | The concert was a great *success*.
+event | n. | suceso, evento | something that happens | The war was the main *event* of the century.
+argument | n. | discusión; argumento | a disagreement, or a reason | They had an *argument* about money.
+career | n. | trayectoria profesional (no "carrera universitaria") | the jobs you do during your life | She had a long *career* in medicine.
+lecture | n. | conferencia, clase (no "lectura") | a talk to teach something | The *lecture* begins at ten.
+fabric | n. | tela (no "fábrica") | cloth | The curtains are made of a heavy *fabric*.
+factory | n. | fábrica | a building where things are made | The *factory* closed in 1998.
+exit | n. | salida (no "éxito") | a way out | The *exit* is behind the stage.
+large | adj. | grande (no "largo") | big | They live in a *large* house.
+carpet | n. | alfombra (no "carpeta") | a floor covering | The dog slept on the *carpet*.
+folder | n. | carpeta | a cover for keeping papers | Save the file in the shared *folder*.
+pretend | v. | fingir (no "pretender") | to act as if something were true | He *pretended* to be asleep.
+intend | v. | tener la intención de, pretender | to plan to do something | I *intend* to finish it tonight.
+stand | v. | soportar; estar de pie | to tolerate; to be on your feet | I can't *stand* that noise.
+grocery | n. | tienda de alimentos (no "grosería") | a shop that sells food | There is a small *grocery* on the corner.
+advise | v. | aconsejar (no "avisar") | to tell someone what you think they should do | The doctor *advised* me to rest.
+notice | v./n. | notar; aviso (no "noticia") | to see or become aware of | Did you *notice* the change in his voice?
+eventual | adj. | final (no "eventual" = ocasional) | happening at the end of a process | The *eventual* winner was a complete surprise.
+compromise | n. | acuerdo con concesiones (no "compromiso") | an agreement where both sides give up something | After hours of talks, they reached a *compromise*.
+commitment | n. | compromiso | a promise to do something | Learning a language is a long *commitment*.
+ultimately | adv. | en última instancia (no "últimamente") | finally, in the end | *Ultimately*, the choice is yours.
+lately | adv. | últimamente | in the recent past | Have you seen any good movies *lately*?
+@ altura | Vocabulario para el 6
+nuance | n. | matiz | a small but important difference | The translation loses the *nuance* of the original.
+ambivalent | adj. | ambivalente | having mixed feelings | She felt *ambivalent* about the promotion.
+inadvertently | adv. | sin querer | without intending to | He *inadvertently* deleted the only copy.
+undermine | v. | socavar, minar | to make something gradually weaker | Constant criticism can *undermine* a student's confidence.
+corroborate | v. | corroborar | to support with further evidence | Two witnesses *corroborated* her account.
+pervasive | adj. | omnipresente, generalizado | present everywhere | The influence of advertising is *pervasive*.
+tenuous | adj. | endeble, tenue | very weak or uncertain | The link between the two events is *tenuous*.
+plausible | adj. | verosímil | seeming reasonable or likely | It is a *plausible* theory, but nobody has tested it.
+reconcile | v. | conciliar | to make two opposing things agree | It is hard to *reconcile* these results with the theory.
+scrutiny | n. | escrutinio | careful examination | The claim does not survive close *scrutiny*.
+discrepancy | n. | discrepancia | a difference that should not exist | There is a *discrepancy* between the two reports.
+mitigate | v. | atenuar | to make less harmful | Trees *mitigate* the effects of extreme heat.
+exacerbate | v. | agravar | to make a problem worse | The new road only *exacerbated* the traffic.
+contingent on | adj. | supeditado a | depending on | Funding is *contingent on* the results.
+unwieldy | adj. | aparatoso, difícil de manejar | too large or complex to handle | The committee had grown *unwieldy*.
+concede | v. | admitir, conceder | to accept, often unwillingly, that something is true | He *conceded* that the plan had been a mistake.
+refute | v. | refutar | to prove that something is wrong | The new evidence *refutes* the older theory.
+presuppose | v. | presuponer | to assume in advance | The question *presupposes* that everyone owns a car.
+conversely | adv. | a la inversa | in the opposite way | Heat expands metal; *conversely*, cold makes it shrink.
+albeit | conj. | si bien, aunque | although | It was a useful, *albeit* expensive, lesson.
+hitherto | adv. | hasta ahora | until this time | The letters reveal a *hitherto* unknown friendship.
+notwithstanding | prep. | pese a | in spite of | *Notwithstanding* the delays, the bridge opened in May.
+arguably | adv. | posiblemente, cabe sostener que | as can be supported with reasons | It is *arguably* the finest novel of the decade.
+ostensibly | adv. | en apariencia | apparently, but perhaps not really | He came *ostensibly* to help, but he only watched.
+spurious | adj. | espurio, falso | false, though it may seem true | The correlation turned out to be *spurious*.
+salient | adj. | destacado | most noticeable or important | Let me repeat the *salient* points.
+ubiquitous | adj. | ubicuo | found everywhere | Phones have become *ubiquitous*.
+meticulous | adj. | meticuloso | extremely careful | She kept *meticulous* records.
+elusive | adj. | escurridizo, esquivo | difficult to find or achieve | A cure has proved *elusive*.
+resilient | adj. | resistente, que se recupera | able to recover quickly | Mangroves are remarkably *resilient*.
+precarious | adj. | precario | not safe or certain | Many artists lead a *precarious* existence.
+intrinsic | adj. | intrínseco | belonging to the nature of something | Gold has little *intrinsic* use.
+arbitrary | adj. | arbitrario | not based on reason | The limit of ten pages seems *arbitrary*.
+coherent | adj. | coherente | logical and well connected | He couldn't give a *coherent* explanation.
+rigorous | adj. | riguroso | thorough and strict | The drug underwent *rigorous* testing.
+subsequent | adj. | posterior, subsiguiente | coming after | *Subsequent* studies confirmed the finding.
+prevail | v. | imponerse, prevalecer | to win or be most common | In the end, common sense *prevailed*.
+discern | v. | distinguir, percibir | to notice with some effort | It is difficult to *discern* a clear pattern.
+convey | v. | transmitir | to communicate an idea or feeling | The painting *conveys* a sense of loneliness.
+hinder | v. | entorpecer | to make progress difficult | Poor lighting *hindered* the search.
+foster | v. | fomentar | to encourage development | Small classes *foster* discussion.
+prone to | adj. | propenso a | likely to suffer or do something | The coast is *prone to* flooding.
+at stake | expr. | en juego | that could be won or lost | There is a great deal *at stake* in this election.
+take for granted | expr. | dar por sentado | to fail to appreciate or question | We *take for granted* that water is safe to drink.
+play down | v. | restar importancia a | to make something seem less important | The company tried to *play down* the accident.
+account for | v. | explicar; representar | to explain; to form a part of | Bad weather does not *account for* the delay.
+stem from | v. | provenir de | to be caused by | Most of the errors *stem from* a lack of time.
+boil down to | v. | reducirse a | to have as its main point | It all *boils down to* trust.

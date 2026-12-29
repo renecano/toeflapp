@@ -1,0 +1,172 @@
+# ser | base | Ser y estar caben en un verbo: be | 1 | 7
+Donde el español tiene ser y estar, el inglés usa uno solo: be. Es el verbo más frecuente del idioma y cambia según la persona.
+## Las tres formas
+I am, you are, he is, she is, it is, we are, they are. Al hablar se encogen: I'm, you're, he's, she's, it's, we're, they're.
+> I am a student. = Soy estudiante.
+> She is tired. = Está cansada.
+> We are in the library. = Estamos en la biblioteca.
+## Para negar, not
+> He is not here. He isn't here. = No está aquí.
+> They are not ready. They aren't ready. = No están listos.
+## Para preguntar, cambia el orden
+> Are you hungry? = ¿Tienes hambre?
+> Is the store open? = ¿Está abierta la tienda?
+## Lo que en español es "tener"
+La edad, el hambre, el frío y el miedo van con be, no con have.
+x I have 25 years. -> I am 25 years old.
+x She has cold. -> She is cold.
+? My brothers ___ at home. | are | is | am | be :: "My brothers" equivale a they: are.
+? ___ your teacher from Canada? | Is | Are | Does | Am :: "Your teacher" es he o she: is.
+? I ___ 30 years old. | am | have | is | has :: La edad va con be.
+? The books ___ expensive. (negativo) | aren't | isn't | don't | not :: Plural: are not = aren't.
+? ¿Cómo dices "Tenemos hambre"? | We are hungry. | We have hungry. | We are hunger. | We has hunger. :: Be + hungry.
+
+# pronombres | base | Quién hace qué: I, me, my | 1 | 7
+Estas palabras cortas aparecen en casi todas las oraciones. En Complete the Words te las vas a encontrar una y otra vez.
+## Quien hace la acción
+I, you, he, she, it, we, they. It es para cosas, animales e ideas.
+## Quien la recibe
+Me, you, him, her, it, us, them. Van después del verbo o de una preposición.
+> She called me. = Me llamó.
+> I work with them. = Trabajo con ellos.
+x I saw he yesterday. -> I saw him yesterday.
+## De quién es
+My, your, his, her, its, our, their. No cambian con el plural.
+> my friend, my friends = mi amigo, mis amigos
+> His sister is a doctor. = Su hermana (de él) es doctora.
+> Her sister is a doctor. = Su hermana (de ella) es doctora.
+"Su" en español es ambiguo. En inglés tienes que elegir: his, her, its, their o your.
+## La posesión con 's
+> Ana's car = el coche de Ana
+x the car of Ana -> Ana's car
+? I know Pedro. I work with ___. | him | he | his | her :: Después de una preposición: him.
+? Laura lost ___ keys. | her | his | she | hers :: Las llaves son de Laura: her.
+? My parents sold ___ house. | their | they | them | his :: De ellos: their.
+? ¿Cómo dices "la casa de Tom"? | Tom's house | the house of the Tom | Tom house | house's Tom :: Nombre + 's.
+? The teacher helped ___. | us | we | our | ours :: Recibe la acción: us.
+
+# simple | base | El presente de todos los días | 1 | 8
+Se usa para costumbres, gustos y hechos. Es fácil, con una excepción que se castiga en el examen: la s.
+## La s de he, she, it
+> I work. You work. She works. They work. = Trabajo, trabajas, trabaja, trabajan.
+Algunos verbos llevan -es (goes, watches, does) y have se convierte en has.
+x My mother work here. -> My mother works here.
+## Negar con don't y doesn't
+> I don't eat meat. = No como carne.
+> He doesn't eat meat. = Él no come carne.
+Doesn't ya se quedó con la s. El verbo vuelve a su forma normal.
+x He doesn't eats meat. -> He doesn't eat meat.
+x I no like coffee. -> I don't like coffee.
+## Preguntar con do y does
+> Do you live here? = ¿Vives aquí?
+> Does she speak English? = ¿Habla inglés?
+? My sister ___ in a hospital. | works | work | working | is work :: She: lleva -s.
+? He ___ like fish. | doesn't | don't | isn't | no :: He: doesn't.
+? ___ they live near the park? | Do | Does | Are | Is :: They: do.
+? She doesn't ___ television. | watch | watches | watching | to watch :: Tras doesn't, forma base.
+? Tom ___ two dogs. | has | have | haves | is having :: He: has.
+
+# ahora | base | Lo que pasa ahora: be + -ing | 1 | 6
+"Como" y "estoy comiendo" también son distintos en inglés, y aquí la frontera es más estricta.
+## Forma
+Am, is o are, más el verbo con -ing.
+> I am studying. = Estoy estudiando.
+> They are waiting for the bus. = Están esperando el autobús.
+x She studying now. -> She is studying now.
+## Costumbre o momento
+> I drink coffee every day. = Tomo café todos los días.
+> I am drinking coffee now. = Estoy tomando café ahora.
+## Verbos que no llevan -ing
+Know, want, need, like, understand, believe y have (cuando es poseer) se quedan en presente simple.
+x I am needing help. -> I need help.
+## También es futuro
+> I am leaving tomorrow. = Me voy mañana.
+? Look! It ___. | is raining | rains | raining | rain :: Ocurre en este momento.
+? She ___ to work by bus every day. | goes | is going | go | going :: Es una costumbre.
+? I ___ the answer. | know | am knowing | knowing | knows :: Know no lleva -ing.
+? What ___ doing? | are you | do you | you are | is you :: Pregunta: be antes del sujeto.
+? We ___ dinner right now. | are having | have | having | has :: "Right now" pide be + -ing.
+
+# pasado | base | Lo que ya pasó: did y los irregulares | 1.5 | 8
+Una buena noticia: en pasado casi no hay conjugación. La misma forma sirve para todas las personas.
+## Regulares: -ed
+> I worked. She worked. They worked. = Trabajé, trabajó, trabajaron.
+## Irregulares: de memoria
+Los que más aparecen: go, went. Have, had. See, saw. Take, took. Come, came. Get, got. Make, made. Give, gave. Find, found. Think, thought. Write, wrote. Buy, bought.
+## Was y were
+> I was tired. They were tired. = Estaba cansado. Estaban cansados.
+## Negar y preguntar con did
+Did ya marca el pasado, así que el verbo vuelve a su forma base.
+> I didn't see him. = No lo vi.
+> Did you buy bread? = ¿Compraste pan?
+x I didn't went. -> I didn't go.
+x Did you saw it? -> Did you see it?
+? Yesterday we ___ to the beach. | went | go | goed | gone :: Go es irregular: went.
+? She didn't ___ me. | call | called | calls | calling :: Tras didn't, forma base.
+? ___ you finish the book? | Did | Do | Were | Was :: Pregunta en pasado.
+? The children ___ happy. | were | was | did | are be :: Plural: were.
+? He ___ a new car last month. | bought | buyed | buys | buy :: Buy, bought.
+
+# preguntas | base | Hacer preguntas | 1.5 | 7
+En español basta con cambiar el tono. En inglés cambia el orden, y entender ese orden es la mitad de Listen and Choose a Response.
+## La fórmula
+Palabra interrogativa + auxiliar + sujeto + verbo.
+> Where do you live? = ¿Dónde vives?
+> What did she say? = ¿Qué dijo?
+> When are they coming? = ¿Cuándo vienen?
+x Where you live? -> Where do you live?
+x What means this? -> What does this mean?
+## Las palabras
+What qué, who quién, where dónde, when cuándo, why por qué, how cómo, which cuál, whose de quién, how much cuánto, how many cuántos, how long cuánto tiempo, how often cada cuándo.
+## Cuando who o what son el sujeto
+Entonces no hace falta do.
+> Who called? = ¿Quién llamó?
+? Where ___ work? | does he | he | do he | is he :: Auxiliar + sujeto + verbo.
+? ___ do you go to the gym? Twice a week. | How often | How long | How much | When :: La respuesta indica frecuencia.
+? "¿Qué significa esta palabra?" | What does this word mean? | What means this word? | What this word means? | What is mean this word? :: What + does + sujeto + mean.
+? ___ is this bag? It's Maria's. | Whose | Who | Who's | Which :: Pregunta por el dueño.
+? ___ brothers do you have? | How many | How much | How long | What many :: Brothers se puede contar.
+
+# futuro | base | Will, going to y los modales | 2 | 7
+Can, should, must y will tienen algo en común: nunca cambian y el verbo que sigue va sin "to".
+## Futuro
+Going to para planes. Will para decisiones del momento, promesas y predicciones.
+> I am going to study medicine. = Voy a estudiar medicina.
+> Don't worry, I will help you. = No te preocupes, yo te ayudo.
+## Modales
+Can poder, could podría o pudo, should debería, must tener que, may quizá.
+> She can swim. = Sabe nadar.
+> You should rest. = Deberías descansar.
+x She can to swim. -> She can swim.
+x He cans drive. -> He can drive.
+## Have to
+Se comporta como un verbo normal, con do y does.
+> I have to work. She has to work. = Tengo que trabajar. Tiene que trabajar.
+> You don't have to come. = No es necesario que vengas.
+> You must not come. = No debes venir.
+? You should ___ more water. | drink | to drink | drinking | drinks :: Modal + forma base.
+? Look at those clouds. It ___ rain. | is going to | goes to | will to | going to :: Predicción con evidencia.
+? He ___ speak three languages. | can | cans | can to | is can :: Can no cambia.
+? She ___ to leave early today. | has | have | must | should :: Has to: must y should no llevan to.
+? "No es necesario que pagues." | You don't have to pay. | You must not pay. | You haven't to pay. | You not have to pay. :: Must not sería una prohibición.
+
+# plurales | base | Cosas: plurales, this y there is | 1 | 6
+Los adjetivos en inglés no cambian y van delante. Con eso ya evitas uno de los errores más comunes.
+## Plurales
+-s en general, -es tras s, x, ch, sh (boxes, buses). City, cities. Irregulares: people, children, men, women, feet, teeth.
+x two childs, three persons -> two children, three people
+## El adjetivo va antes y no cambia
+> a red car, two red cars = un coche rojo, dos coches rojos
+x a car red, reds cars -> a red car, red cars
+## This, that, these, those
+This esto de aquí, that eso de allá. En plural: these y those.
+> These shoes are new. = Estos zapatos son nuevos.
+## Hay
+> There is a bank on this street. = Hay un banco en esta calle.
+> There are two banks. = Hay dos bancos.
+> There was a problem. = Hubo un problema.
+? There ___ three chairs in the room. | are | is | have | has :: Plural: there are.
+? I like ___ shoes. | these | this | that | thats :: Shoes es plural.
+? She has two ___. | children | childs | childrens | child :: Plural irregular.
+? ¿Cómo dices "una casa grande"? | a big house | a house big | a bigs house | an house big :: El adjetivo va delante.
+? ___ a pharmacy near here? | Is there | There is | Has | Are there :: Pregunta en singular: is there.

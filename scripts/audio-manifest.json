@@ -1,0 +1,7407 @@
+[
+ {
+  "f": "lcr-k2s4sr",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Where did you put the car keys?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-1bgnmlm",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "How long does the bus take to get downtown?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-937t5a",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "Would you like some help with those boxes?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-vlfbdo",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "When is the assignment due?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-v3ppaf",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "Do you mind if I open the window?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-1fdldbg",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "Who's going to pick up the pizza?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-11ecu8v",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "Why was the class canceled?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-t1te2g",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Have you eaten lunch yet?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-gwnca0",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Whose jacket is this?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-bvowkk",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Which bus goes to the airport?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-1eebka7",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Let's take a break before the next chapter.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-tln16v",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "How was your trip to the coast?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-f52y8d",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Can you turn the music down a little?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-1duhfll",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "What did you think of the guest speaker?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "lcr-1st1dpp",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Did you ever hear back from the housing office?",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-wbyev",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "I thought the lab closed at eight.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-y9lj7g",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "You don't happen to have a spare charger, do you?",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-1gb3t87",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Isn't Professor Ito's seminar supposed to be full?",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-p9mlro",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "I can't believe the semester's almost over.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-1r4xdri",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Should we print the slides or just email them?",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-r58s61",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "How come you weren't at practice yesterday?",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-wnz94t",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "The elevator's out of order again.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-4sjs80",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Would it be possible to reschedule our meeting?",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-1jobu29",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Did you manage to get tickets?",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-1uhutnp",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "I could really use a hand with this report.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-1iqa3wo",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "What time does the reading room close on Sundays?",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-1k9oz5x",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "Has anyone turned in a blue notebook?",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-afxtb9",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "Aren't you going to the concert tonight?",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-16kn7sy",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "You've been to this restaurant before, haven't you?",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-17vb2ko",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Mind if I sit here?",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-1vs27d3",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "I still haven't gotten my grade for the midterm.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-1ugq83a",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "How do you like your new roommate?",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "lcr-1uddpp1",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "If I'd known the line would be this long, I'd have eaten first.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "lcr-7ngfwg",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "I wouldn't leave that laptop unattended if I were you.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "lcr-1ckq5aw",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "You'd think they'd have fixed the heating by now.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "lcr-1dtbzea",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Any chance you could look over my essay before Friday?",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "lcr-a41ojp",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "I hear the new cafeteria leaves a lot to be desired.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "lcr-1tso0pm",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Weren't we supposed to hand these in online?",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "lcr-assfi9",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "I'd just as soon walk, if it's all the same to you.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "lcr-d32wk7",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Dr. Reyes doesn't usually give extensions, does she?",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "lcr-1n8aab1",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "So much for our picnic.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "lcr-1ihb67o",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "I was wondering whether the position had been filled.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "lcr-1925dsi",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "It's not like Hannah to miss a deadline.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "lcr-19d6rag",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "Do you want to be the one to tell him, or should I?",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "conv-147x9ga",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Hi, I bought this textbook on Monday, but I need to return it.",
+    "s": 0.92
+   },
+   {
+    "v": "am_puck",
+    "t": "Is there anything wrong with it?",
+    "s": 0.92
+   },
+   {
+    "v": "af_sarah",
+    "t": "No, I just dropped the class.",
+    "s": 0.92
+   },
+   {
+    "v": "am_puck",
+    "t": "That's fine. Do you have your receipt?",
+    "s": 0.92
+   },
+   {
+    "v": "af_sarah",
+    "t": "I think I threw it away. I paid with my student card, though.",
+    "s": 0.92
+   },
+   {
+    "v": "am_puck",
+    "t": "Then I can look it up on the computer. Just give me the card.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "conv-16d9tkl",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "Excuse me, did anyone find a green umbrella? I was here for the ten o'clock lecture.",
+    "s": 0.92
+   },
+   {
+    "v": "af_bella",
+    "t": "Let me see. We have a black one and a red one.",
+    "s": 0.92
+   },
+   {
+    "v": "am_fenrir",
+    "t": "Hmm. Mine has a wooden handle.",
+    "s": 0.92
+   },
+   {
+    "v": "af_bella",
+    "t": "Sorry, no. But the cleaning staff bring things over around five. You could stop by again then.",
+    "s": 0.92
+   },
+   {
+    "v": "am_fenrir",
+    "t": "I have work at five. Could I leave you my number?",
+    "s": 0.92
+   },
+   {
+    "v": "af_bella",
+    "t": "Of course. Write it here.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "conv-tscl1f",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Are we still doing dinner for Leo on Saturday?",
+    "s": 0.92
+   },
+   {
+    "v": "am_puck",
+    "t": "Yes, but the Thai place is fully booked.",
+    "s": 0.92
+   },
+   {
+    "v": "af_sarah",
+    "t": "Oh no. What about cooking at my apartment? I've got a big table.",
+    "s": 0.92
+   },
+   {
+    "v": "am_puck",
+    "t": "That could work. I'll make the noodles if you take care of the cake.",
+    "s": 0.92
+   },
+   {
+    "v": "af_sarah",
+    "t": "I'm terrible at baking. I'll buy one from the bakery on Elm Street.",
+    "s": 0.92
+   },
+   {
+    "v": "am_puck",
+    "t": "Even better.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "conv-5b98",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "You look tired. Were you up late?",
+    "s": 0.98
+   },
+   {
+    "v": "af_heart",
+    "t": "I was going over the requirements for the biology major. I'm thinking of switching.",
+    "s": 0.98
+   },
+   {
+    "v": "am_michael",
+    "t": "From chemistry? You're already in your third year.",
+    "s": 0.98
+   },
+   {
+    "v": "af_heart",
+    "t": "That's what worries me. If I switch now, I'd have to stay an extra semester.",
+    "s": 0.98
+   },
+   {
+    "v": "am_michael",
+    "t": "Have you talked to an advisor? My sister was in the same boat, and it turned out that most of her credits counted for both.",
+    "s": 0.98
+   },
+   {
+    "v": "af_heart",
+    "t": "Really? Maybe I'm worrying over nothing. I'll make an appointment.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "conv-rh2194",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The projector in room 210 won't turn on, and my presentation's in twenty minutes.",
+    "s": 0.98
+   },
+   {
+    "v": "am_michael",
+    "t": "Did you try the switch on the wall? It controls the power for the whole front of the room.",
+    "s": 0.98
+   },
+   {
+    "v": "af_heart",
+    "t": "Twice. The light on it doesn't even come on.",
+    "s": 0.98
+   },
+   {
+    "v": "am_michael",
+    "t": "Then it's probably the bulb, and I won't have a new one until tomorrow. Tell you what, room 214 is empty until noon.",
+    "s": 0.98
+   },
+   {
+    "v": "af_heart",
+    "t": "Would that be okay? There are only fifteen of us.",
+    "s": 0.98
+   },
+   {
+    "v": "am_michael",
+    "t": "I'll unlock it. You might put a note on the door of 210, though.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "conv-iryhad",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "I heard you drive in from Lakeview every day. So do I, and gas is killing me.",
+    "s": 0.98
+   },
+   {
+    "v": "af_bella",
+    "t": "Tell me about it. Are you suggesting we share a ride?",
+    "s": 0.98
+   },
+   {
+    "v": "am_fenrir",
+    "t": "If our schedules match. I'm done by three most days.",
+    "s": 0.98
+   },
+   {
+    "v": "af_bella",
+    "t": "I've got a lab on Thursdays that goes until six. The rest of the week I'm finished by two thirty.",
+    "s": 0.98
+   },
+   {
+    "v": "am_fenrir",
+    "t": "Thursdays I could take the train. So, four days a week, and we take turns driving?",
+    "s": 0.98
+   },
+   {
+    "v": "af_bella",
+    "t": "Deal. Let's start Monday.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "conv-1tt3hpy",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "So how did the interview at the café go?",
+    "s": 0.98
+   },
+   {
+    "v": "am_fenrir",
+    "t": "Not bad, I think. They seemed more interested in when I could work than in whether I could make coffee.",
+    "s": 0.98
+   },
+   {
+    "v": "af_bella",
+    "t": "That's typical. Did you tell them about your weekend trips with the hiking club?",
+    "s": 0.98
+   },
+   {
+    "v": "am_fenrir",
+    "t": "I did, and the manager's face sort of fell. Saturdays are their busiest day.",
+    "s": 0.98
+   },
+   {
+    "v": "af_bella",
+    "t": "Couldn't you do every other Saturday?",
+    "s": 0.98
+   },
+   {
+    "v": "am_fenrir",
+    "t": "That's a thought. I'll call and offer that before they give it to someone else.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "conv-2hwkmt",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "Did you get to the photography exhibit yet?",
+    "s": 0.98
+   },
+   {
+    "v": "af_sarah",
+    "t": "I went on Sunday. I'd set aside an hour, and I ended up staying for three.",
+    "s": 0.98
+   },
+   {
+    "v": "am_puck",
+    "t": "That good? The review in the student paper was pretty lukewarm.",
+    "s": 0.98
+   },
+   {
+    "v": "af_sarah",
+    "t": "I wonder if they even went upstairs. The best part is on the second floor, and there's hardly a sign for it.",
+    "s": 0.98
+   },
+   {
+    "v": "am_puck",
+    "t": "I'll keep that in mind. Is it still free?",
+    "s": 0.98
+   },
+   {
+    "v": "af_sarah",
+    "t": "For students, until the end of the month.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "conv-136gjkw",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Professor Adler, do you have a second? It's about the term paper.",
+    "s": 1.03
+   },
+   {
+    "v": "am_puck",
+    "t": "Sure. How's it coming along?",
+    "s": 1.03
+   },
+   {
+    "v": "af_sarah",
+    "t": "Well, the archive I need closed for repairs, and it won't reopen until the week after the deadline.",
+    "s": 1.03
+   },
+   {
+    "v": "am_puck",
+    "t": "I see. I'm reluctant to move the date, because then I'd have to do it for everyone. Is the archive essential?",
+    "s": 1.03
+   },
+   {
+    "v": "af_sarah",
+    "t": "Two of my main sources are there.",
+    "s": 1.03
+   },
+   {
+    "v": "am_puck",
+    "t": "What if you wrote it with what you have and described, in a paragraph, what those sources would have added? Frankly, knowing the limits of your evidence is half of what I'm looking for.",
+    "s": 1.03
+   },
+   {
+    "v": "af_sarah",
+    "t": "I hadn't thought of it that way. Thank you.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "conv-o69e2f",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "Can I be blunt about the draft?",
+    "s": 1.03
+   },
+   {
+    "v": "af_bella",
+    "t": "Please. That's why I sent it.",
+    "s": 1.03
+   },
+   {
+    "v": "am_fenrir",
+    "t": "The data's solid. But the introduction reads as though we're apologizing for the topic.",
+    "s": 1.03
+   },
+   {
+    "v": "af_bella",
+    "t": "That was sort of deliberate. I figured the committee would find it narrow.",
+    "s": 1.03
+   },
+   {
+    "v": "am_fenrir",
+    "t": "Then let's say why narrow is good. We're the only ones who've looked at a single street over ten years.",
+    "s": 1.03
+   },
+   {
+    "v": "af_bella",
+    "t": "So lead with that. And the apology?",
+    "s": 1.03
+   },
+   {
+    "v": "am_fenrir",
+    "t": "Lose it.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "conv-1s4m4wr",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "This is awkward. You know the book you lent me? My dog got to it.",
+    "s": 1.03
+   },
+   {
+    "v": "bm_george",
+    "t": "The poetry one? How bad is it?",
+    "s": 1.03
+   },
+   {
+    "v": "bf_emma",
+    "t": "Let's just say the last chapter is a matter of imagination now. I've ordered you another copy.",
+    "s": 1.03
+   },
+   {
+    "v": "bm_george",
+    "t": "You didn't have to do that. It cost me a dollar at a yard sale.",
+    "s": 1.03
+   },
+   {
+    "v": "bf_emma",
+    "t": "Oh! I'd been dreading this conversation all week.",
+    "s": 1.03
+   },
+   {
+    "v": "bm_george",
+    "t": "Honestly, I'm more impressed that your dog likes sonnets.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "conv-1ms68d4",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "I saw the notice about the research assistant job. Is it still open?",
+    "s": 1.03
+   },
+   {
+    "v": "af_sarah",
+    "t": "Technically, yes, though I should warn you that most of it is typing up handwritten letters from the 1890s.",
+    "s": 1.03
+   },
+   {
+    "v": "am_puck",
+    "t": "That actually sounds fascinating.",
+    "s": 1.03
+   },
+   {
+    "v": "af_sarah",
+    "t": "You say that now. The last assistant lasted three weeks. Can you read cursive?",
+    "s": 1.03
+   },
+   {
+    "v": "am_puck",
+    "t": "My grandmother refused to text, so I've had plenty of practice.",
+    "s": 1.03
+   },
+   {
+    "v": "af_sarah",
+    "t": "Ha! Then you're ahead of most applicants. Bring me a writing sample and we'll talk.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "ann-1itkals",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Good morning, everyone. A quick reminder about Thursday's trip to the science museum. The bus leaves from the north parking lot at eight thirty, not from the main entrance as I said last week. Please bring a lunch, because the museum café is closed this month. You don't need to bring money for tickets. The department has already paid.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "ann-1aeuswa",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "Attention, please. The swimming pool will close today at four o'clock instead of seven so that the staff can prepare for tomorrow's competition. The gym and the running track will stay open as usual. If you had a swimming lesson this evening, your teacher will contact you with a new time. We're sorry for the short notice.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "ann-t198dk",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "Before we start, a word about the syllabus. We're running about a week behind, mostly because our discussion of chapter four was so lively, which I don't regret at all. So I'm dropping chapter nine. It won't be on the final. The essay date, however, stays where it is, November third. Some of you have asked whether you can write about chapter nine anyway. You can, but come and see me first, because the library has only one copy of the main source.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "ann-y6moci",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "This is a message for all second-year students. Course registration opens on Monday at seven a.m. As many of you will remember, last spring the website crashed within minutes. This time, you've each been given a two-hour window based on the first letter of your last name. You'll find yours in the email we sent yesterday. If you miss your window, don't panic. You can still register, but only after six in the evening.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "ann-bm1ow7",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "I've got some good news. Doctor Naomi Field, whose book we've been reading, will be on campus next Tuesday. She's giving a public lecture at seven, and that one will be packed, so go early. But she has also agreed to spend forty minutes with our class beforehand. I'd like each of you to prepare one question. Please don't ask her how she became interested in volcanoes. It's on page one.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "ann-1swb6au",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Good afternoon. Campus Security would like to remind you that all bicycles parked on university property must be registered by the end of the month. Registration is free and takes five minutes at the security office, or two if you do it online. Last year we recovered thirty-one stolen bicycles, and we could return only nine, because we had no idea who the others belonged to. Bicycles without a sticker will not be removed, but we won't be able to help you if yours disappears.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "ann-11c48ic",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "One more thing before you put on your gloves. Yesterday's group left a burner on for the better part of an hour. Nobody was hurt, but I'd rather not rely on luck. From now on, the last pair to leave signs this sheet, and by signing you're telling me that you've checked every station, not just your own. I know it's tedious. So is filling out an accident report, and that runs to eleven pages.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "ann-dt5c2e",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Auditions for the spring play are this Wednesday and Thursday in the studio theater. Now, I know what some of you are thinking: they always pick the drama majors. Three of last year's five leads had never been on a stage. What we need is people who can commit to rehearsals four nights a week, and that, frankly, is where most people fall short. No need to memorize anything. We'll hand you a page when you walk in. If you'd rather not act, we're desperate for people who can sew.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "ann-1k4u6fp",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "Hi everyone, it's Dana from the residence office. We surveyed all four floors about quiet hours, and the results were, well, creative. Two thirds of you want them to begin earlier during exams. About the same number don't want them enforced. We've settled on this: ten p.m. instead of midnight, starting Sunday, and only for two weeks. The first complaint gets a friendly knock. The second gets me, and I'm considerably less friendly after ten.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "talk-12t4cbs",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Have you ever wondered why leaves turn yellow and red in autumn? Let's start with what makes them green. Leaves contain a chemical called chlorophyll, which uses sunlight to make food for the tree. It's so strong that it hides every other color. When the days get shorter, the tree stops making chlorophyll, because there isn't enough light to make it worthwhile. As the green disappears, we begin to see yellow and orange. Here's the interesting part. Those colors were there all summer. We just couldn't see them. Red is different. In many trees, red is actually produced in autumn, from sugar that's trapped in the leaf. That's why the reds are brightest when days are sunny and nights are cool. The sun helps make sugar, and the cold keeps it in the leaf.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "talk-1ut7l32",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Today, a short story about a very ordinary food: the sandwich. You may have heard that it was invented by an English nobleman, the Earl of Sandwich, in the seventeen hundreds. The story says he loved playing cards so much that he didn't want to stop for dinner. So he asked for meat between two pieces of bread, and he could eat with one hand. Did he invent it? Not really. People around the world had been putting food inside bread for a very long time. What the Earl gave the sandwich was its name. And names matter. Once something has a name, you can order it, sell it, and print it on a menu. Later, when factories opened, workers needed a cheap lunch that they could carry. The sandwich was perfect. So a rich man's snack became a worker's lunch.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "talk-1kpuugu",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "Let me tell you about one of the oldest findings in psychology, and one of the most ignored. In the eighteen eighties, a German researcher named Hermann Ebbinghaus memorized long lists of meaningless syllables and tested himself over and over. He found that we forget very quickly at first, and then more slowly. That's the famous forgetting curve. But he noticed something else. If he spread his practice over several days, he needed far fewer repetitions than if he did it all at once. We call this the spacing effect. Now, why does it work? One idea is that when you've begun to forget something, bringing it back takes effort, and that effort is what strengthens the memory. So a little forgetting is useful. The trouble is that spacing feels worse. Students who cram feel confident, and students who space their study feel uncertain. A week later, the uncertain ones do better.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "talk-1d4px3w",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "Okay, so here's a puzzle. Modern concrete that sits in seawater usually starts to fall apart within about fifty years. Roman concrete, in harbors built two thousand years ago, is still there. In some places it's actually harder than when it was made. How? For a long time, people credited one ingredient, volcanic ash. And ash certainly matters. When seawater passes through it, new minerals grow inside the concrete and lock it together. But researchers also noticed small white lumps in the Roman material. They'd assumed these were a sign of careless mixing. It turns out the lumps contain calcium, and when a crack forms and water gets in, that calcium dissolves, hardens again, and fills the crack. So what looked like a mistake may have been the secret. Should we build everything this way? Probably not. Roman concrete gains strength slowly, and builders today can't wait months for a wall.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "talk-zfml1m",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "If you record a great tit, a small European songbird, in a forest and then in the middle of a city, you'll notice something odd. The city bird sings higher. Why would that be? Think about what a city sounds like. Traffic produces mostly low sounds, a kind of constant rumble. A low song would simply disappear into it. By singing at a higher pitch, the bird can be heard. Now, there's a debate about how this happens. Maybe individual birds adjust, the way you raise your voice at a party. Or maybe young birds in the city hear only the high notes clearly, and so those are the ones they learn. There's evidence for both. Either way, there may be a cost. In some species, females prefer males with low songs. So the city male faces a choice: be attractive, or be heard.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "talk-12dt2bl",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Imagine you're buying popcorn at the movies. A small is three dollars and a large is seven. Most people take the small. Now the theater adds a medium for six fifty. Nobody really wants the medium. It's almost as expensive as the large, and you get a lot less. But that's the point. Suddenly the large looks like a bargain, and more people buy it. The medium is what we call a decoy. It isn't there to be chosen. It's there to change how you see the other options. What does this tell us? It tells us that we're not very good at judging what something is worth on its own. We judge by comparison. And once you know this, you'll see it everywhere: phone plans, magazine subscriptions, even apartments. A good agent may show you a slightly worse version of the place she wants you to take.",
+    "s": 0.98
+   }
+  ]
+ },
+ {
+  "f": "talk-s59k9n",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "During the Second World War, military planners studied bombers returning from missions, and they recorded where the planes had been hit. The wings and the body were full of holes. The engines had hardly any. So the obvious plan was to add armor to the wings and body. A statistician named Abraham Wald pointed out that this was exactly backward. The planes they were looking at were the ones that had made it home. The holes showed where a plane could be hit and still fly. The planes that had been hit in the engine weren't in the sample, because they were at the bottom of the sea. We call this survivorship bias: drawing conclusions from the cases that are left, without asking what happened to the rest. You'll run into it constantly. Someone tells you that three famous founders dropped out of college. Fine. How many people dropped out and didn't become famous? Nobody writes books about them. So whenever the evidence looks unusually neat, ask yourself what's missing from the room.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "talk-hct8n3",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "When people who share no common language have to work together, on a plantation, say, or in a port, they improvise. They develop what linguists call a pidgin: a small vocabulary, very little grammar, and lots of pointing. A pidgin is nobody's first language. It does a job, and that's all. But then something remarkable can happen. Children grow up hearing the pidgin, and what they end up speaking is not a pidgin anymore. It has tenses, it has rules for building complex sentences, it can be used for jokes and poetry. We call that a creole. Where did the extra grammar come from? One famous view holds that it came from the children themselves, from an inborn capacity for language. Others aren't convinced. They point out that adults contributed more than we used to think, and that many features can be traced to the languages those adults spoke at home. What nobody disputes is this: a creole is a full language. To call it \"broken\" anything is simply bad linguistics.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "talk-x0eh94",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Acoustics is a funny science, because the instrument it studies most closely is the human ear. Take concert halls. For decades, engineers measured one thing above all: reverberation time, that is, how long a sound takes to fade. The older halls that musicians love, in Vienna, in Boston, had times of around two seconds. So new halls were designed to match. And some of them were awful. What had gone wrong? The number was right, but it left something out. Those older halls are narrow, shaped rather like a shoebox, and in a narrow room the first echoes reach you from the sides. Your two ears receive slightly different versions of the sound, and that gives the feeling of being wrapped in the music. In a wide, fan-shaped hall, the early echoes come from the ceiling, so both ears hear the same thing. The seats, though, are cheaper to fill, since a fan shape brings more people close to the stage. And there you have the history of the modern concert hall: a quarrel between the ear and the ticket office.",
+    "s": 1.03
+   }
+  ]
+ },
+ {
+  "f": "lcr-1ka7pvf",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "I'd hardly call that a resounding success, would you?",
+    "s": 1.08
+   }
+  ]
+ },
+ {
+  "f": "lcr-ecqgqh",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "Far be it from me to interfere, but shouldn't someone tell her?",
+    "s": 1.08
+   }
+  ]
+ },
+ {
+  "f": "lcr-b1k50z",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Had I realized you were vegetarian, I'd have booked somewhere else.",
+    "s": 1.08
+   }
+  ]
+ },
+ {
+  "f": "lcr-1x0k9hb",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "You wouldn't by any chance be heading toward the station?",
+    "s": 1.08
+   }
+  ]
+ },
+ {
+  "f": "lcr-1qcaop7",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "I'm not sure the committee will be able to see past the budget.",
+    "s": 1.08
+   }
+  ]
+ },
+ {
+  "f": "lcr-53e5na",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "It's a wonder this place hasn't been shut down.",
+    "s": 1.08
+   }
+  ]
+ },
+ {
+  "f": "lcr-1tb27sp",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "She's nothing if not persistent.",
+    "s": 1.08
+   }
+  ]
+ },
+ {
+  "f": "lcr-p3ntyq",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "Let's cross that bridge when we come to it.",
+    "s": 1.08
+   }
+  ]
+ },
+ {
+  "f": "conv-1b7f9ik",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "I hate to be a nuisance, Professor, but the fellowship deadline's been brought forward, and I was wondering how the letter was coming along.",
+    "s": 1.08
+   },
+   {
+    "v": "am_puck",
+    "t": "Ah. In the sense that I've thought about it a good deal, it's coming along beautifully.",
+    "s": 1.08
+   },
+   {
+    "v": "af_sarah",
+    "t": "And in the sense of there being a letter?",
+    "s": 1.08
+   },
+   {
+    "v": "am_puck",
+    "t": "There, we've some ground to cover. When do they want it?",
+    "s": 1.08
+   },
+   {
+    "v": "af_sarah",
+    "t": "Thursday. I realize that's asking a lot.",
+    "s": 1.08
+   },
+   {
+    "v": "am_puck",
+    "t": "No, no, I said I'd do it. What would help is a page from you on the archive project. I remember that it impressed me; I'm hazier on exactly why.",
+    "s": 1.08
+   },
+   {
+    "v": "af_sarah",
+    "t": "I'll send you one tonight. With bullet points.",
+    "s": 1.08
+   }
+  ]
+ },
+ {
+  "f": "conv-1gyq4y2",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "So? You've gone suspiciously quiet.",
+    "s": 1.08
+   },
+   {
+    "v": "af_sarah",
+    "t": "It's a lovely kitchen. The light's gorgeous.",
+    "s": 1.08
+   },
+   {
+    "v": "am_puck",
+    "t": "But.",
+    "s": 1.08
+   },
+   {
+    "v": "af_sarah",
+    "t": "But she mentioned the neighbors three times without anybody asking.",
+    "s": 1.08
+   },
+   {
+    "v": "am_puck",
+    "t": "I took that as her being friendly.",
+    "s": 1.08
+   },
+   {
+    "v": "af_sarah",
+    "t": "Nobody volunteers that a wall is \"really quite thick\" unless someone's complained that it isn't.",
+    "s": 1.08
+   },
+   {
+    "v": "am_puck",
+    "t": "We could always come back at eleven at night and stand in the stairwell like burglars.",
+    "s": 1.08
+   },
+   {
+    "v": "af_sarah",
+    "t": "You're joking, but I'd sooner feel ridiculous for ten minutes than sorry for a year.",
+    "s": 1.08
+   }
+  ]
+ },
+ {
+  "f": "talk-1l1ao7r",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Here's a puzzle that's been irritating people for about two thousand years. A wooden ship is kept in a harbor as a monument. Whenever a plank rots, it's replaced. Eventually, not one of the original planks is left. Is it the same ship? Most of you, I suspect, want to say yes, since the change was gradual, and nobody could name the day on which it stopped being that ship. Fine. But suppose somebody's been quietly collecting the old planks, and one day reassembles them. Now there are two ships with a decent claim to be the original, and they can't both be, because they're in different places. So which intuition do we give up? One response is that we've been asking a bad question. \"Same\" does different work in different settings. A museum cares about material, so it'll want the old planks. An insurance company cares about continuity, so it'll want the one in the harbor. Neither is confused. Now, I find that tempting, but notice what it costs. If sameness depends on our purposes, then, presumably, so does yours. And very few people are content to be told that whether they'll wake up tomorrow is a matter of convention.",
+    "s": 1.08
+   }
+  ]
+ },
+ {
+  "f": "talk-mupeaa",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "A flight instructor once told a psychologist that praise doesn't work. \"When I compliment a cadet on a superb landing,\" he said, \"the next one's usually worse. When I scream at one for a terrible landing, the next one's better. So don't tell me about encouragement.\" It's a beautiful piece of reasoning, and it's completely wrong. Any landing is partly skill and partly luck. A superb landing generally had luck on its side, and luck, by definition, doesn't hang around. So the next one is likely to be closer to that cadet's average, whatever the instructor says or doesn't say. The same goes, in the other direction, for the terrible one. We call this regression to the mean, and the cruel part is what it does to the teacher. He's been rewarded, statistically, for punishing people, and punished for being kind. Once you've seen it, you'll find it all over the place. The athlete who slumps after appearing on a magazine cover. The town that installs a speed camera after its worst year for accidents and then congratulates itself. I'm not saying that the camera did nothing. I'm saying that the numbers alone can't tell you, not without a comparable town where nobody lifted a finger.",
+    "s": 1.08
+   }
+  ]
+ },
+ {
+  "f": "ann-1xe5lxe",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "Before you go, a word about the second half of the term. Several of you were kind enough to tell me, in the anonymous survey, that the discussions are dominated by the same four people. I'd go further. I counted, and it's three. So from next week you'll each get two cards. When you speak, you hand one in, and when they're gone, you listen, which, I might add, is a skill some of us could stand to brush up on, myself included. Nobody's obliged to use both. But I do keep the leftovers, and I'll be asking for a short written comment for each one, due by the following Monday.",
+    "s": 1.08
+   }
+  ]
+ },
+ {
+  "f": "rep-1fx7gi-0",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Welcome to the library.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1fx7gi-1",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Please keep your bag with you.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1fx7gi-2",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "The computers are on the second floor.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1fx7gi-3",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "You can borrow up to ten books at a time.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1fx7gi-4",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "If you need a quiet room, ask at the front desk.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1fx7gi-5",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Most of the staff will be wearing a green name tag.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1fx7gi-6",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Remember that food is only allowed in the area near the main entrance.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1di3cn1-0",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Put on your gloves first.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1di3cn1-1",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Your station is by the window.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1di3cn1-2",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Never work alone in this room.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1di3cn1-3",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Wash your hands before you leave the lab.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1di3cn1-4",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "The glass containers go on the bottom shelf.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1di3cn1-5",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Tell the assistant right away if something breaks.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1di3cn1-6",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "When you have finished, write your results on the sheet beside the door.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1bs0tgu-0",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "The tour begins in ten minutes.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1bs0tgu-1",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Please don't touch the paintings.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1bs0tgu-2",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "This building used to be a train station.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1bs0tgu-3",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "The oldest objects are kept in the basement.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1bs0tgu-4",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Flash photography isn't permitted in any of the galleries.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1bs0tgu-5",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "The artist spent more than six years working on this single piece.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1bs0tgu-6",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Before we go upstairs, does anyone have a question about what we've just seen?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-bxxg16-0",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "These tools belong in the shed.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-bxxg16-1",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "Water the plants early in the day.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-bxxg16-2",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "The tomatoes need more sun than the lettuce.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-bxxg16-3",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "We pull the weeds by hand instead of using chemicals.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-bxxg16-4",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "Anything you harvest should be weighed and written down.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-bxxg16-5",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "Last summer we gave away nearly half of what we had grown.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-bxxg16-6",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "If the forecast calls for frost, someone has to cover the beds before sunset.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1vwk1y8-0",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "We're on the air in five.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1vwk1y8-1",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "Keep your mouth close to the microphone.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1vwk1y8-2",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The red light means that everyone can hear you.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1vwk1y8-3",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "Try to finish the story before the music starts.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1vwk1y8-4",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "She's been hosting the morning show since last September.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1vwk1y8-5",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "Listeners usually call in when they disagree with something we've said.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-1vwk1y8-6",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "Whatever happens during the interview, don't leave more than two seconds of silence.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "rep-sft5cg-0",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "This rock was once a riverbed.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-sft5cg-1",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Notice how the layers change color.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-sft5cg-2",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Each of them represents thousands of years.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-sft5cg-3",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "The darker band was left behind by a volcanic eruption.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-sft5cg-4",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "What we don't know is how quickly the water disappeared.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-sft5cg-5",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Had the climate been any wetter, these fossils wouldn't have survived.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-sft5cg-6",
+  "segs": [
+   {
+    "v": "af_sarah",
+    "t": "Researchers have been arguing about the age of the lowest layer for the better part of a century.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-2voct8-0",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Your passport must be valid.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-2voct8-1",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "The deadline has been moved to Friday.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-2voct8-2",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Most of the courses are taught in English.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-2voct8-3",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "You'll be assigned an advisor once you've been accepted.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-2voct8-4",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Students who apply early are more likely to get housing.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-2voct8-5",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "It's worth checking whether your credits can be transferred before you enroll.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-2voct8-6",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Although the program covers tuition, you'll be expected to pay for your own travel and insurance.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "int-1dzdbdy-0",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "Tell me about your morning. What do you usually do before you leave home?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1dzdbdy-1",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "Is there a habit that you would like to change? Why?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1dzdbdy-2",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "Some people like to have the same routine every day, and others prefer variety. Which is better, in your opinion?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1dzdbdy-3",
+  "segs": [
+   {
+    "v": "am_puck",
+    "t": "Do you believe that technology has improved people's daily habits? Why or why not?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-8ocix2-0",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "What did you like to eat when you were a child?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-8ocix2-1",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "How often do you cook, and what do you usually prepare?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-8ocix2-2",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Do you think that schools should teach children how to cook?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-8ocix2-3",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Some people say that families who eat together are closer. Do you agree?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1ahzjz7-0",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Describe the neighborhood where you live now.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1ahzjz7-1",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "What change would most improve your neighborhood?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1ahzjz7-2",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Do you think that it's better for young people to live in a big city or in a small town?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1ahzjz7-3",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Some cities limit the number of tourists. Is this a good policy?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1lu20js-0",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "What is something that you have learned to do on your own?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1lu20js-1",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "What do you do when you find something difficult to learn?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1lu20js-2",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Is it better to learn from a teacher or from your own mistakes?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1lu20js-3",
+  "segs": [
+   {
+    "v": "bm_george",
+    "t": "Should companies pay for their employees to learn new skills?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1bf7w6w-0",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "Tell me about a job that you have had or would like to have.",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1bf7w6w-1",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "What qualities make someone a good boss?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1bf7w6w-2",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "Would you rather have a job that you love or a job that pays well?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1bf7w6w-3",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "Do you think that people will work fewer hours in the future?",
+    "s": 0.93
+   }
+  ]
+ },
+ {
+  "f": "int-1ndtsqa-0",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "When was the last time you saw a performance or visited an exhibit?",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "int-1ndtsqa-1",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "How important is art in your everyday life?",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "int-1ndtsqa-2",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "Should governments spend public money on the arts when there are other needs, such as hospitals?",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "int-1ndtsqa-3",
+  "segs": [
+   {
+    "v": "am_fenrir",
+    "t": "Some people believe that art should always have a message. What is your view?",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "int-ntcurw-0",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "Describe a decision that you made recently.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "int-ntcurw-1",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "Do you usually make decisions quickly, or do you take your time?",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "int-ntcurw-2",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "Is it wise to ask other people for advice before an important decision?",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "int-ntcurw-3",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "Some people say that having too many choices makes us less happy. What do you think?",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "rep-dvprtj-0",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "The figures speak for themselves.",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "rep-dvprtj-1",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Nobody had thought to ask the residents.",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "rep-dvprtj-2",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "What struck me most was how little it had cost.",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "rep-dvprtj-3",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "The proposal was sound, but the timing couldn't have been worse.",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "rep-dvprtj-4",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Had they consulted an engineer, the whole problem might've been avoided.",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "rep-dvprtj-5",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "It's one thing to pass a law and quite another to persuade people to follow it.",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "rep-dvprtj-6",
+  "segs": [
+   {
+    "v": "af_bella",
+    "t": "Not until the third year did the committee concede that its original estimates had been wildly optimistic.",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "int-1em45d1-0",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Tell me about a time when technology let you down.",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "int-1em45d1-1",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Is there a technology that you deliberately avoid using? Why?",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "int-1em45d1-2",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "When an automated system makes a harmful mistake, who should be held responsible?",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "int-1em45d1-3",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Some people argue that technological progress can't really be stopped, only delayed. To what extent do you agree?",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "w-vvv65p",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "need",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I need a new phone.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-12m5gkv",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "want",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "They want to buy a house.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-ji60fe",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "know",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I don't know his name.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-ymeafv",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "think",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I think it is a good idea.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1gp93yy",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "find",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I can't find my keys.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-16j8vmk",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "give",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Please give me your address.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-7c6olu",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "ask",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "She wants to ask you something.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-10ricbj",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "answer",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "He didn't answer my message.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-zcokr9",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "learn",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Children learn very quickly.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-swvkou",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "begin",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The class begins at nine.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1uu0z2j",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "bring",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Can you bring some water?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-nfkhj4",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "leave",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "We leave the house at eight.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-jp6mgw",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "choose",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "You can choose two colors.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1r1bja3",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "because",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I'm tired because I worked all night.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-qv8tqk",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "but",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The room is small but comfortable.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-smyztw",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "always",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "She always arrives early.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-2zqpvt",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "never",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I never drink coffee at night.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-16u4po7",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "often",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "We often eat together.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-zip4ll",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "enough",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "We don't have enough time.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1939c8f",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "together",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "They work together.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-eradng",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "early",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The train arrived early.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-10b39cx",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "late",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Sorry, I'm late.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1h7863",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "easy",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The first question was easy.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-xsjcbt",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "difficult",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "This exercise is difficult.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-3pcbky",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "different",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The two brothers are very different.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1908hlx",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "important",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Sleep is important for your health.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-15ob10u",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "people",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Many people live in the city.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1jq3o58",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "place",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "This is a quiet place to study.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-80j78k",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "way",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "There is another way to do it.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1w9ohx",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "question",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I have a question about the exam.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-tkrr3x",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "word",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "What does this word mean?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-wulzcu",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "street",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The bank is on this street.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1qim4b3",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "money",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "He doesn't have much money.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1nbcgnx",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "week",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I go to the gym twice a week.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-19rfre7",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "between",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The café is between the bank and the school.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1pasc21",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "behind",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The cat is behind the door.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1ycr8my",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "through",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "We walked through the park.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1dpda9q",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "about",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The book is about space.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1hv0y78",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "evidence",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "There is little evidence that the treatment works.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1mxyt3j",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "assume",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "We assumed that the library would be open on Sunday.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1ghamb3",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "claim",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The company claims that its product saves energy.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-15v6o4n",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "sample",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The sample included only forty students.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-oy5dk3",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "reliable",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "We need a more reliable way to measure rainfall.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-t5pezq",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "finding",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The main finding surprised even the researchers.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-wa0kub",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "hypothesis",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The experiment did not support the original hypothesis.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-16un03b",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "estimate",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Scientists estimate that the tree is 900 years old.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-nevsan",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "accurate",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The map is not accurate enough for hikers.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-7upm3u",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "predict",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "It is difficult to predict how the market will react.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-pua6g7",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "survey",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "According to the survey, most residents support the plan.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1l4uio7",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "flaw",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "There is a serious flaw in the design of the study.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-14nwhpk",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "conclude",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The authors concluded that sleep improves memory.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1ovqgqy",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "imply",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Her tone implied that she was not happy.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-d61kgv",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "infer",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "From the empty shelves, we can infer that sales were high.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-sfbawn",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "thorough",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The police carried out a thorough search.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1fonhz8",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "bias",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Asking only your friends introduces bias.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-ixkchf",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "outcome",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Nobody could have guessed the outcome of the election.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1jb5d4p",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "approach",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The new approach reduced costs by half.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-4na31b",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "measure",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "How do you measure happiness?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-gjj5i6",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "compile",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "She compiled a list of every known example.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1sn1gj7",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "likelihood",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Exercise reduces the likelihood of heart disease.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-9he0e9",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "consistent",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The results were consistent with earlier studies.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1y7bnde",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "underlying",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "We must address the underlying cause of the problem.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1ytatd9",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "increase",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The population has increased by ten percent.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1mcitnd",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "decline",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Newspaper sales have declined since 2005.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-nb43t3",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "shift",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Public opinion has shifted in recent years.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-wj82kj",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "trigger",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "A sudden noise can trigger an avalanche.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1mrt06k",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "lead to",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Poor planning can lead to expensive mistakes.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-3lovb7",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "result in",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The storm resulted in the loss of electricity.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1je30wa",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "due to",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The flight was delayed due to heavy fog.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1lbuuia",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "rapidly",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Cities grew rapidly during this period.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-ti3n8p",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "gradual",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "There was a gradual improvement in his health.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1x8x4rh",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "remain",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The cause of the fire remains unknown.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-9no60b",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "alter",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Heat can alter the flavor of the oil.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1p1tvah",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "enhance",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "A little salt enhances the taste of chocolate.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-x3ygh3",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "reduce",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Trees help to reduce noise from the road.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1204yv9",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "prevent",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The fence prevents animals from entering the garden.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-drdjto",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "emerge",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "A new problem emerged during the trial.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-18qe0n7",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "replace",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Email has largely replaced letters.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-kc2b4e",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "spread",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The news spread quickly through the village.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1wszu1t",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "expand",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The company plans to expand into Asia.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1wfqoyy",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "vanish",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The ancient city vanished beneath the sand.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1ss4p6r",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "persist",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "If the pain persists, see a doctor.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1m59ain",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "adapt",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Some birds have adapted well to city life.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1m23qrg",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "eventually",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "We got lost, but eventually we found the hotel.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1akr20a",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "consequence",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The decision had serious consequences.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1s5feub",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "overcome",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "She overcame her fear of speaking in public.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-wgi10d",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "however",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The plan is cheap. However, it may not work.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1vg4rrn",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "although",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Although it was raining, we went for a walk.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-zrm04b",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "despite",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Despite the cold, the market was full.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-seytw8",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "whereas",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "My sister loves crowds, whereas I avoid them.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1y2kcjb",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "therefore",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The road is closed; therefore, we must take the train.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-ap0fvl",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "nevertheless",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The task was hard. Nevertheless, they finished on time.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-yw8lq4",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "furthermore",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The room is small. Furthermore, it has no windows.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1cd3x3a",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "instead of",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I drank water instead of coffee.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1arpt4z",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "unless",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "You won't improve unless you practice.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-106d2bv",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "provided that",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "You can borrow it provided that you return it tomorrow.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-10u1c09",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "argue",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Some experts argue that homework is unnecessary.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-gfr9pk",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "support",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "These figures support her theory.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-18nt4kn",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "deny",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "He denied that he had copied the essay.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-wmjucz",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "acknowledge",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The author acknowledges the limits of the study.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-12fd0jv",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "emphasize",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The professor emphasized the need for more data.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-68irb1",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "reluctant",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "She was reluctant to sign the contract.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1b7cx2b",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "convincing",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "He gave a convincing explanation.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-4df1r0",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "drawback",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The main drawback of the job is the salary.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-ktcd50",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "benefit",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "One benefit of cycling is that it is cheap.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-d1evdc",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "worthwhile",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Learning to cook is a worthwhile investment.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-bh1fle",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "controversial",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The new law is highly controversial.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1og94i9",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "widespread",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "There is widespread support for the idea.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-msmjbf",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "somewhat",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The second exam was somewhat easier.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-z4k0ol",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "likely",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "It is likely to rain this afternoon.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-2z1b74",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "assignment",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The assignment is due on Friday.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-jrjir9",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "deadline",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "We missed the deadline by one day.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-182nsj2",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "syllabus",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The reading list is in the syllabus.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1sfaqet",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "due",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "When is the essay due?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1f26d7p",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "enroll",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "She enrolled in an evening class.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-jrnco2",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "major",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "He changed his major to physics.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-nbrkkb",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "tuition",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The scholarship covers tuition and books.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-lhx4ez",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "scholarship",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "He won a scholarship to study abroad.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-8mjmin",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "faculty",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The faculty voted to change the exam rules.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1lw4xov",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "semester",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I am taking five courses this semester.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1b9k1hl",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "attend",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "More than two hundred people attended the lecture.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1b2jxcc",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "drop",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I had to drop chemistry because of my job.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1fulqca",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "extension",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The professor gave me a two-day extension.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1g8mlh0",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "grade",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Her grades improved after she joined a study group.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-eb8so3",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "advisor",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Talk to your advisor before you register.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1lr09bc",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "requirement",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Statistics is a requirement for this degree.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-skramw",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "available",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "No rooms are available this weekend.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1b7lhos",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "schedule",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "My schedule is full on Mondays.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-yiuedb",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "hand in",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Please hand in your reports before you leave.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-8nnb4h",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "sign up",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "You can sign up for the trip online.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1250vnu",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "office hours",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I went to her office hours to ask about the project.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-hevdrh",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "dorm",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The dorm is five minutes from the lab.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1muvi0a",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "résumé",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Send your résumé with the application.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-r138ov",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "internship",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The internship lasts three months.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1hc0a61",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "species",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Over a hundred species of birds live here.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1x10eq8",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "habitat",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The road divides the animals' habitat.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1foflk2",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "predator",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The owl is a silent predator.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1pnbyod",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "prey",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The snake waits for its prey to come close.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-2w15oi",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "soil",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The soil near the river is very rich.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-15q68t3",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "crop",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Corn is the main crop in the region.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1nhp8xk",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "drought",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The drought lasted for three years.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-24eos6",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "layer",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "A thick layer of ice covers the lake.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-717zzw",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "surface",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Only a small part is visible above the surface.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-7ps15k",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "source",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The sun is our main source of energy.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1ellvnc",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "absorb",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Dark colors absorb more heat.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-4hyb9a",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "release",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Burning wood releases carbon dioxide.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1mkh2zh",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "decay",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Fallen leaves decay and feed the soil.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1iv6vvp",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "survive",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Few plants can survive without light.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1jweac0",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "evolve",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Whales evolved from animals that lived on land.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1r7kw93",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "offspring",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The female protects her offspring for a year.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-j08v2q",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "shelter",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The cave gave them shelter from the wind.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-p1k57s",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "scarce",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Water is scarce in this part of the country.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-15u6mlc",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "abundant",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Fish were once abundant in these waters.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-bs2l50",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "extinct",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The bird has been extinct since 1681.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-12w9ata",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "erosion",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Roots protect the hillside from erosion.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1kzfmxv",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "harsh",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Few animals live in such a harsh climate.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1g36228",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "shrink",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The glacier shrinks a little more every summer.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-165rgid",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "thrive",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Mushrooms thrive in dark, wet places.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-rlka2n",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "ancient",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The ancient road is still in use.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1oaiyd6",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "settle",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The first families settled near the river.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-mj7kgp",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "trade",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Trade between the two cities increased.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-106zlbk",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "wealth",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The port brought great wealth to the region.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1x03i89",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "labor",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Cheap labor attracted the factories.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-cb80o5",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "empire",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The empire lasted for six centuries.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-jdzgl7",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "rural",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Many rural schools have closed.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-7ccp4d",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "dwelling",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "These stone dwellings were built into the cliff.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-gsdeip",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "craft",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "He learned the craft from his father.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-mlnjd3",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "tool",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Stone tools were found near the lake.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-8z1h7y",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "custom",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "It is a local custom to bring bread as a gift.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-pxqwwg",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "heritage",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The old theater is part of the city's heritage.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1xyyndf",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "rule",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The queen ruled for forty years.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-m0vevf",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "law",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The new law protects old buildings.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1kf2ysr",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "citizen",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Every citizen has the right to vote.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1dp3rm",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "struggle",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Many farmers struggled to pay their debts.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-17v1421",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "wage",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Workers demanded higher wages.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1502bb2",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "demand",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Demand for electric cars is growing.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-15i427i",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "supply",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The city's water supply comes from the mountains.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1fkk64j",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "afford",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I can't afford a new computer.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1ld7fcv",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "policy",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The school has a strict policy on plagiarism.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1g1oqos",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "former",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The former mayor opened the museum.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-x5nkzt",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "decade",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Little changed during the next decade.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1k1wwyo",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "inherit",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "She inherited the house from her aunt.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1losa3r",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "behavior",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The study looked at the behavior of drivers.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-131oqcv",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "attitude",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "His attitude toward work has changed.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1osu5op",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "aware",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Most users are not aware of the risk.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1a5un1i",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "perceive",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "People perceive time differently as they age.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-p41p68",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "recall",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I can't recall the name of the hotel.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1k2kmd2",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "skill",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Listening is a skill that you can train.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-jy6vrf",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "improve",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "My accent improved after a year.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1tzb2nu",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "encourage",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "My parents encouraged me to apply.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-d4scke",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "avoid",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Try to avoid studying in bed.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1tsj9a1",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "tend to",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "People tend to remember bad news.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-15utwew",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "expect",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I didn't expect so many people.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-6odjvg",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "regret",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "She regrets leaving school early.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1rdm3qt",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "trust",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Never trust a map without a date.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-w2nboa",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "reward",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The reward made them work faster.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1mfq46n",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "effort",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "It takes effort to break a habit.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-ietnox",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "failure",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Failure taught him to plan better.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-gw5jfh",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "curious",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Children are naturally curious about animals.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-pakpdu",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "anxious",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "He felt anxious before the interview.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-d1whx9",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "overwhelmed",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I feel overwhelmed by all this reading.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-svgwtz",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "distract",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The noise distracted the students.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-zn06j5",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "judgment",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I trust your judgment.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-wflh9x",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "motivation",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Clear goals increase motivation.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1mphp99",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "bargain",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "At ten dollars, the coat was a bargain.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-10jkfqi",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "wonder",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I wonder why she left so soon.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1lu1ipf",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "device",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The device measures your heart rate.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1aypd7e",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "develop",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Engineers developed a lighter battery.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1xp3zyn",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "design",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The bridge was designed to bend in the wind.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-lzeodw",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "efficient",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "LED lights are far more efficient.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1rgpbnh",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "feature",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The best feature of the phone is its camera.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1la4po7",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "equipment",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The laboratory needs new equipment.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1i0ost",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "fuel",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The rocket carries enough fuel for three days.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1jgspim",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "store",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Plants store energy in their roots.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1pgpksq",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "gather",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The satellite gathers data about the oceans.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-5af82",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "detect",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Dogs can detect very faint smells.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1t9pqhb",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "orbit",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The telescope is in orbit around the Earth.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1v2gwva",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "launch",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "They launched the project in March.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-n211q8",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "obtain",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "You must obtain permission first.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1undzpg",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "require",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The job requires a lot of patience.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1cph7f2",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "enable",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The bridge enabled trade between the islands.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-12c6chj",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "complex",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The brain is a complex organ.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-cf0cv5",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "breakthrough",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The vaccine was a medical breakthrough.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1clntu5",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "outdated",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The office still uses outdated software.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1oc10iq",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "manufacture",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The parts are manufactured in Poland.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-fe7ppz",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "fragile",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Pack the glasses well; they are fragile.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-zbbph1",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "waste",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Don't waste water when you brush your teeth.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1l6atvm",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "renewable",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Wind is a renewable source of energy.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1eb8pn3",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "several",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Several people asked the same question.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1de3cvt",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "few",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Few visitors reach the top floor.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1wofnt5",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "amount",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "A small amount of salt is enough.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1wlgpuo",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "nearly",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Nearly half of the seats were empty.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-b6a5al",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "roughly",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The trip takes roughly two hours.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1dq8dak",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "entire",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "She read the entire book in one night.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1od1g3q",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "slight",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "There is a slight difference in color.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-ds8jlr",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "vast",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "A vast desert separates the two countries.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-qz0bqj",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "tiny",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The seeds are tiny and black.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-4pvfww",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "steep",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The path is too steep for bicycles.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1rzz9iy",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "narrow",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The street is too narrow for buses.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-j4u04u",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "rough",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "This is only a rough draft.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-8dnhvv",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "hardly",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I could hardly hear the speaker.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-vu0189",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "mostly",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The audience was mostly students.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-qc9kby",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "rarely",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "It rarely snows in this city.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-16wbuox",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "currently",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "She is currently working in Peru.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-17i1lr1",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "recently",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "They recently moved to a larger office.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-d61b73",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "equal",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Cut the cake into eight equal pieces.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1rmzo8k",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "whole",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "We waited the whole afternoon.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-6hfodk",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "average",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The average temperature is 18 degrees.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1ggzocl",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "increasingly",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Housing is increasingly expensive.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1fktika",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "approximately",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The wall is approximately two meters high.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1s9upgq",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "crucial",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The first two minutes are crucial.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-pss325",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "figure out",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I can't figure out how to open this.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-q28tpz",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "run out of",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "We've run out of milk.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-bvaimf",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "put off",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Stop putting off your homework.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-y61eik",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "look into",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The manager promised to look into it.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-7ilz0e",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "come up with",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "She came up with a brilliant title.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-98byuu",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "turn down",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "He turned down the job offer.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-efkmh6",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "get along with",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I get along with all my neighbors.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1wnajc9",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "catch up",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I need the weekend to catch up on my reading.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-10ygyt0",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "bring up",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Nobody wanted to bring up the money.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1k9q75d",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "drop by",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Drop by my office after lunch.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-174mwzo",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "work out",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Don't worry, it'll work out.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-jpta0p",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "show up",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Only six people showed up.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1krmap6",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "be about to",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I was about to call you.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-sswst0",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "be supposed to",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "You were supposed to bring the drinks.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1t8yf6h",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "used to",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I used to live near the station.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-t86cpc",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "would rather",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I would rather walk than drive.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-v66ebe",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "be used to",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "She is used to getting up early.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-132nsmp",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "make sense",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Your explanation doesn't make sense.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-nqpeah",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "keep in mind",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Keep in mind that the shop closes at five.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-on8na",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "on purpose",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "He didn't break it on purpose.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-ft8xbw",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "fall behind",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I fell behind when I was sick.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-jmwow6",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "take turns",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "We take turns cooking dinner.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-2oy3le",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "pull an all-nighter",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I pulled an all-nighter before the final.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-nuljkx",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "no wonder",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "You didn't eat? No wonder you're hungry.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1bdgi20",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "actually",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I thought he was Italian, but actually he's Greek.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-12tx0pa",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "assist",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "A nurse assisted the doctor.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-9oxwgl",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "realize",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I didn't realize that it was so late.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1480gk0",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "library",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I returned the novel to the library.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-sf519e",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "sensible",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Wear sensible shoes for the hike.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-195jyof",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "sensitive",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "He is sensitive to criticism.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-2f9bne",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "embarrassed",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I was embarrassed when my phone rang.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-g72xw0",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "success",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The concert was a great success.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1yj1fof",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "event",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The war was the main event of the century.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1suceuu",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "argument",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "They had an argument about money.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-r98q63",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "career",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "She had a long career in medicine.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-issoep",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "lecture",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The lecture begins at ten.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-strd4s",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "fabric",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The curtains are made of a heavy fabric.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-15ifwgd",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "factory",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The factory closed in 1998.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1l4xtad",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "exit",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The exit is behind the stage.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-l19yus",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "large",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "They live in a large house.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1pljjgy",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "carpet",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The dog slept on the carpet.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1obvefx",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "folder",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Save the file in the shared folder.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-k4n1n7",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "pretend",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "He pretended to be asleep.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-4onse3",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "intend",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "I intend to finish it tonight.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-wjjbc3",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "stand",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "I can't stand that noise.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-ssc84w",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "grocery",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "There is a small grocery on the corner.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-qkjytd",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "advise",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The doctor advised me to rest.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-16a21f5",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "notice",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Did you notice the change in his voice?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-vpu98z",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "eventual",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The eventual winner was a complete surprise.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1ftkbm7",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "compromise",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "After hours of talks, they reached a compromise.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-qw8pz4",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "commitment",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Learning a language is a long commitment.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-35i5wl",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "ultimately",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Ultimately, the choice is yours.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-lr05hm",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "lately",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Have you seen any good movies lately?",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1igibiv",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "nuance",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The translation loses the nuance of the original.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1m84oga",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "ambivalent",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "She felt ambivalent about the promotion.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1lc2djy",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "inadvertently",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "He inadvertently deleted the only copy.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-g7vuoe",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "undermine",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Constant criticism can undermine a student's confidence.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-jujr95",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "corroborate",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Two witnesses corroborated her account.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-15kz4a8",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "pervasive",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The influence of advertising is pervasive.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-t71ups",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "tenuous",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The link between the two events is tenuous.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-bix4rw",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "plausible",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "It is a plausible theory, but nobody has tested it.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-7d11yv",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "reconcile",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "It is hard to reconcile these results with the theory.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-17ahxf0",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "scrutiny",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The claim does not survive close scrutiny.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-v2w5l0",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "discrepancy",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "There is a discrepancy between the two reports.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-g9t27n",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "mitigate",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Trees mitigate the effects of extreme heat.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-284ied",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "exacerbate",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The new road only exacerbated the traffic.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-uxyrdl",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "contingent on",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Funding is contingent on the results.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1wbfwhw",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "unwieldy",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The committee had grown unwieldy.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1hu2syc",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "concede",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "He conceded that the plan had been a mistake.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-nrp3c2",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "refute",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The new evidence refutes the older theory.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1sj7p3j",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "presuppose",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The question presupposes that everyone owns a car.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-mskmof",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "conversely",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Heat expands metal; conversely, cold makes it shrink.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-d8ahkc",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "albeit",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "It was a useful, albeit expensive, lesson.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-186h8vk",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "hitherto",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The letters reveal a hitherto unknown friendship.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-y1td2e",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "notwithstanding",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Notwithstanding the delays, the bridge opened in May.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-qik2p2",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "arguably",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "It is arguably the finest novel of the decade.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-wn4hnj",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "ostensibly",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "He came ostensibly to help, but he only watched.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1jimfmh",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "spurious",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The correlation turned out to be spurious.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-grlb3j",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "salient",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Let me repeat the salient points.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1czuwnn",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "ubiquitous",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Phones have become ubiquitous.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-xv3yq1",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "meticulous",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "She kept meticulous records.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-9272ae",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "elusive",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "A cure has proved elusive.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1vpu6x0",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "resilient",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Mangroves are remarkably resilient.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-141j7zk",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "precarious",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Many artists lead a precarious existence.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-5fk4w0",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "intrinsic",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Gold has little intrinsic use.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1q2jppl",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "arbitrary",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The limit of ten pages seems arbitrary.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-j8y43f",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "coherent",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "He couldn't give a coherent explanation.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-jrhxf5",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "rigorous",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The drug underwent rigorous testing.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-z5pu9k",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "subsequent",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Subsequent studies confirmed the finding.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1tpejp2",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "prevail",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "In the end, common sense prevailed.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-dvdcgf",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "discern",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "It is difficult to discern a clear pattern.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1qktoa5",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "convey",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "The painting conveys a sense of loneliness.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1j49ppb",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "hinder",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Poor lighting hindered the search.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-cp4mzq",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "foster",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Small classes foster discussion.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-qr8zcq",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "prone to",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The coast is prone to flooding.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-bbwhci",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "at stake",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "There is a great deal at stake in this election.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-5u0tl6",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "take for granted",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "We take for granted that water is safe to drink.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-7lnm5l",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "play down",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "The company tried to play down the accident.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-2otjqj",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "account for",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "Bad weather does not account for the delay.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1hul0u0",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "stem from",
+    "s": 0.85
+   },
+   {
+    "v": "af_heart",
+    "t": "Most of the errors stem from a lack of time.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "w-1pmqbvy",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "boil down to",
+    "s": 0.85
+   },
+   {
+    "v": "am_michael",
+    "t": "It all boils down to trust.",
+    "s": 0.92
+   }
+  ]
+ }
+]

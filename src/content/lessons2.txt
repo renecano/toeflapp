@@ -1,0 +1,283 @@
+# r-palabras | reading | Complete the Words: leer con media palabra | 2 | 8
+Te dan un párrafo en el que falta la segunda mitad de una palabra sí y otra no: diez huecos por párrafo. Son treinta puntos de los cincuenta de Reading, así que aquí se gana la sección.
+## Lee antes de escribir
+La primera oración viene completa por una razón: te da el tema. Lee el párrafo entero sin rellenar nada y pregúntate de qué trata.
+## Cuenta las letras
+Falta la mitad de la palabra: si ves "th" y faltan dos letras, puede ser "that", "this", "they" o "them". La gramática decide cuál.
+## Primero las palabritas
+Más o menos la mitad de los huecos son palabras de función: of, and, that, with, from, their, have, been. Rellénalas primero y el resto cae solo.
+## Pregunta qué categoría cabe
+Tras "the" va un sustantivo o adjetivo. Tras "to", un verbo base. Tras "have", un participio. Tras un sustantivo plural, un verbo sin -s.
+> The new mat____ was li___ and cheap. = material, light: después de "new" un sustantivo; después de "was" un adjetivo.
+## Terminaciones que pagan
+Sustantivos: -tion, -ment, -ness, -ity. Adjetivos: -ful, -less, -ous, -able, -al. Adverbios: -ly. Revisa siempre plurales y pasados: es donde se pierden puntos regalados.
+? The results we__ surprising. | were | went | well | west :: Verbo en pasado plural tras "results".
+? She made an impor____ decision. | important | importance | importing | imported :: Entre "an" y un sustantivo va un adjetivo.
+? People have us__ this road for centuries. | used | uses | user | usual :: "Have" pide participio.
+? It is a sign o_ trust. | of | on | or | oh :: "A sign of".
+? The birds build th____ nests in spring. | their | there | these | those :: Posesivo antes de "nests"; faltan tres letras tras "th".
+
+# r-diaria | reading | Read in Daily Life: encontrar el dato | 1 | 6
+Avisos, menús, correos, mensajes. El texto es corto y el inglés, sencillo; la dificultad está en no contestar de memoria.
+## Pregunta primero, texto después
+Lee la pregunta, decide qué buscas (una hora, un motivo, una condición) y ve por ello.
+## Los números engañan
+Si aparecen dos horas o dos precios, uno es la respuesta y el otro, la trampa. Subraya mentalmente a qué se refiere cada uno.
+## Palabras que mueven el significado
+Only, unless, except, until, instead, no longer. En un aviso de cuarenta palabras, una de ellas suele contener la respuesta.
+> The pool is open to residents only until 6 p.m. = Hasta las seis solo entran residentes; después, puede entrar más gente.
+## ¿Para qué se escribió?
+Las preguntas de propósito se resuelven con el asunto del correo y la primera oración que pide o anuncia algo, no con el saludo.
+? "Tickets are free unless you book by phone." Who pays? | People who call | People who book online | Nobody | Everyone :: Unless marca la excepción.
+? "The office will be closed until Monday." When can you go? | On Monday | On Sunday | Before Monday | Any day but Monday :: Until = hasta; el lunes ya abre.
+? "Staff may no longer park here." What changed? | Staff could park here before | Staff can park here now | Parking takes less time | Nobody ever parked here :: No longer = ya no.
+? "Bring your ID instead of your receipt." What do you need? | The ID | The receipt | Both | Neither :: Instead of = en lugar de.
+
+# r-ideas | reading | Pasaje académico: idea principal y detalles | 3 | 8
+Unas doscientas palabras y cinco preguntas. No necesitas saber del tema: todo está en el texto.
+## Un mapa en veinte segundos
+Lee con atención la primera oración de cada párrafo y la última del texto. Resume cada párrafo en tres palabras.
+## Idea principal
+La respuesta correcta cubre todo el texto. Descarta las que describen un solo párrafo (demasiado estrechas) y las que servirían para cualquier texto del tema (demasiado amplias).
+## Detalle
+Localiza la oración exacta. La correcta dice lo mismo con otras palabras; la que copia palabras del texto suele ser trampa.
+> Text: "Growth slows in late summer." Answer: "The tree grows less at the end of the season." = misma idea, palabras distintas.
+## Tres trampas habituales
+Lo contrario de lo que dice el texto. Algo cierto pero que no contesta la pregunta. Palabras absolutas: always, only, never, all.
+? A text describes the origin, spread and decline of a trade route. Which is the best main idea? | The history of a trade route | The decline of a trade route | The importance of trade | The origin of the route :: Cubre los tres momentos.
+? The text says "few survived". Which option matches? | Most of them died | Some people survived easily | None survived | A few more survived :: Few = casi ninguno.
+? Which answer is most suspicious? | All ancient cities were built near rivers | Some cities grew near rivers | Rivers often helped cities grow | Cities could benefit from rivers :: Los absolutos rara vez son correctos.
+? The question asks "why". What should the answer contain? | A cause or purpose | A date | A definition | A list of examples :: Un detalle verdadero que no explica el porqué no sirve.
+
+# r-inferencia | reading | Inferencia, propósito y vocabulario | 4 | 9
+Aquí se separa el 4 del 5. No preguntan qué dice el texto, sino qué se deduce o para qué sirve una parte.
+## Inferir es dar un solo paso
+La respuesta no está escrita, pero el texto la obliga. Si necesitas imaginar algo más, te pasaste.
+> "Unlike earlier models, it could be used indoors." = Los modelos anteriores no servían en interiores.
+## Pistas de inferencia
+Unlike, until then, for the first time, still, even, no longer: cada una afirma algo en silencio.
+## ¿Por qué menciona el autor...?
+Mira la oración anterior al ejemplo. El ejemplo existe para apoyarla. Empieza por el verbo de las opciones: to illustrate, to contrast, to question, to introduce.
+## Vocabulario en contexto
+Tapa la palabra, pon una tuya que encaje y busca la opción más parecida. No elijas por el sentido más común: "sound evidence" es evidencia sólida, no sonora.
+## Tono
+Los autores académicos son moderados. "Skeptical", "cautious" u "optimistic" son probables; "furious" no.
+? "For the first time, students could vote." What is implied? | Students could not vote before | Students did not want to vote | Students voted twice | Only students could vote :: For the first time.
+? "The theory is elegant, but few accept it." The author suggests the theory | has not convinced many people | is widely taught | is easy to prove | was written elegantly by few people :: But few accept it.
+? "The plan drew sharp criticism." Sharp means | severe | pointed like a knife | intelligent | sudden :: Por el contexto: crítica dura.
+? An example appears after "Appearances can mislead." Its purpose is to | illustrate how something can be deceptive | prove that appearances matter | introduce a new topic | define appearance :: El ejemplo apoya la oración anterior.
+
+# l-responder | listening | Choose a Response: contestar a lo que quieren decir | 3 | 8
+Oyes una frase una sola vez y eliges la réplica. La frase no aparece escrita. Son de 15 a 19 preguntas: el bloque más grande de Listening.
+## Las dos primeras palabras
+Where, when, who, how long, why, would you, do you mind. Si se te escapan, el resto no ayuda. Escucha sobre todo el inicio.
+## Desconfía del eco
+Si una opción repite una palabra que acabas de oír, sospecha. "Did you hear back?" y "It's at the back" comparten sonido, no sentido.
+## La respuesta indirecta
+En la vida real casi nadie contesta "No, I didn't". Dice "I had to work".
+> A: Are you coming tonight? B: I've got an exam tomorrow. = No, no voy.
+## Funciones frecuentes
+Do you mind if...? pide permiso: "Not at all" lo concede. How come...? pregunta por qué. You'd think... se queja. Why don't we...? propone.
+## Preguntas negativas
+"Didn't you see it?" se contesta igual que "Did you see it?": Yes si lo viste, No si no.
+? "Do you mind if I sit here?" You agree. | Not at all. | Yes, I do. | I mind it. | Yes, please mind. :: Literalmente: "no me molesta en absoluto".
+? "Aren't you hungry?" You haven't eaten all day. | Yes, I'm starving. | No, I'm starving. | Yes, I'm not. | No, I am. :: Yes confirma que tienes hambre.
+? "How come you're so late?" | The bus broke down. | By bus. | At nine. | I'm coming now. :: How come = why.
+? "Could you give me a hand?" | Sure, what do you need? | Here's my hand. | It's in my hand. | Yes, two hands. :: Pide ayuda.
+
+# l-oido | listening | Por qué "no se les entiende" | 3 | 8
+El problema rara vez es la velocidad. Es que las palabras cambian de forma cuando van juntas.
+## Las palabras débiles se encogen
+To, of, and, for, can, have, them casi desaparecen. Suenan con una vocal neutra, como un gruñido breve.
+> a cup of tea → "a cuppa tea"
+> I should have gone → "I should've gone", casi "shoulda"
+## Can y can't
+En la oración, can es débil ("kn") y can't lleva la vocal completa. Muchas veces la t no se oye: guíate por la vocal.
+## Enlaces
+La consonante final salta a la vocal siguiente.
+> turn it off → "tur-ni-toff"
+> an apple → "a-napple"
+## T americana
+Entre vocales suena como la r suave de "cara": water, better, a lot of.
+## Informales que vas a oír
+Going to: gonna. Want to: wanna. Got to: gotta. Entiéndelas, pero no las escribas en el examen.
+## Cómo entrenarlo
+Escucha una oración, escríbela, compárala y repítela imitando el ritmo. Cinco oraciones al día rinden más que una hora de fondo.
+? You hear "I kn do it tomorrow." It means | I can do it | I can't do it | I couldn't do it | I came to do it :: Can sin acento es afirmativo.
+? "Shoulda" stands for | should have | should to | should of course | shoulder :: Should have.
+? In fast speech, "pick it up" sounds like | "pi-ki-tup" | "pick, it, up" | "pick up" | "picky top" :: Enlace consonante + vocal.
+? Which words are usually stressed? | Nouns and main verbs | Articles | Prepositions | Auxiliaries :: Las de contenido.
+
+# l-conversacion | listening | Conversaciones y anuncios: leer entre líneas | 3 | 7
+Son breves, de dos preguntas cada una. Una suele preguntar qué pasa; la otra, qué se implica o qué ocurrirá después.
+## Tres preguntas en tu cabeza
+¿Quiénes son? ¿Cuál es el problema? ¿Qué van a hacer?
+## El giro
+But, actually, though, well, the thing is... Lo que sigue pesa más que lo anterior.
+> I'd love to, but I'm working on Saturday. = La información útil es la segunda mitad.
+## Idiomático, no literal
+Tell me about it (ni me digas), You can say that again (totalmente de acuerdo), I'm in the same boat (estoy igual), It slipped my mind (se me olvidó).
+## Anuncios
+El patrón es estable: qué cambió, por qué, qué debes hacer. Si dicen "not X, but Y", preguntarán por ello.
+## El siguiente paso
+Para "What will the man probably do next?", la respuesta está en la última intervención.
+? "Tell me about it" means | I agree completely | Give me details | I don't understand | Don't tell anyone :: Expresa acuerdo.
+? "It slipped my mind." The speaker | forgot | fell | changed opinion | was confused :: Se le olvidó.
+? "I would, but my car's in the shop." The speaker will probably | not go | drive | buy a car | go shopping :: La excusa indica un no.
+? In "not Tuesday, but Thursday", you should note | Thursday | Tuesday | both equally | neither :: Vale lo corregido.
+
+# l-charla | listening | La charla académica: tomar notas | 4 | 9
+De cien a doscientas cincuenta palabras y cuatro preguntas. Suena una vez. Tus notas no son un dictado: son un esqueleto.
+## Qué anotar
+El tema, los puntos principales, un ejemplo por punto, y las relaciones: causa, contraste, cambio.
+## Símbolos
+→ causa, ≠ contraste, ↑ ↓ cambia, ex ejemplo, ? pregunta del profesor. Quita vocales: "bldg", "gvt", "exp".
+> bridge: iron → rust / Roman concrete ≠ : cracks fill (Ca) = esqueleto de una charla completa.
+## Señales del hablante
+"So here's a puzzle" abre el problema. "It turns out" da la respuesta. "The trouble is" introduce el límite. "Now" cambia de tema.
+## Las cuatro preguntas típicas
+Idea principal, un detalle, por qué menciona X, y qué quiere decir con una frase. Las dos últimas dependen de la función: ejemplo, contraste, advertencia, broma.
+## Si te pierdes
+No persigas la oración perdida. Agárrate a la siguiente señal.
+? "It turns out the lumps were useful." This phrase introduces | a discovery that corrects an earlier belief | a new speaker | a doubt | a definition :: It turns out = resulta que.
+? The best note for "Traffic forces birds to sing higher" is | traffic → birds ↑ pitch | the birds sing in the traffic every day | birds | traffic is bad for the birds that live in cities :: Conserva la relación con el mínimo de tinta.
+? A professor says "Think of a party." Why? | To make an idea familiar by comparison | To invite students | To change the topic | To give a date :: Analogía.
+? You miss a sentence. You should | focus on the next signal | try to remember it | stop taking notes | guess the topic again :: Seguir adelante.
+
+# w-email | writing | Write an Email: siete minutos | 3 | 9
+Te dan una situación y tres puntos que debes cubrir. Se califica de 0 a 5 según el desarrollo, el tono y la corrección.
+## Reparto del tiempo
+Un minuto para leer y decidir los detalles, cinco para escribir, uno para revisar. Apunta a unas 100 o 130 palabras.
+## La estructura que no falla
+Saludo. Una oración que diga por qué escribes. Un párrafo por cada punto, o dos si caben juntos. Cierre con lo que esperas. Despedida.
+> I am writing about our presentation on November 12. = Directo y cortés.
+## Inventa detalles
+"I have a problem with my schedule" es pobre. "I will be competing in Denver on the 12th" es concreto. Nadie va a comprobarlo.
+## Registro
+Con profesores y oficinas: Dear Professor..., I would appreciate, Would it be possible...? Con compañeros: Hi, Thanks for, Would you mind?
+x I want that you give me more time. -> Would it be possible to have two more days?
+x Hello teacher! -> Dear Professor Whitfield,
+## La revisión de un minuto
+¿Están los tres puntos? ¿Cada verbo tiene sujeto? ¿Tercera persona con s? ¿Mayúscula en días, meses e idiomas?
+? Best opening for an email to a professor | I am writing to ask about Friday's deadline. | Hey, what's up with Friday? | I hope you are very well and that your family is well too. | You need to change Friday's deadline. :: Dice el propósito con cortesía y sin rodeos.
+? Most polite request | Would it be possible to meet on Monday? | I want to meet on Monday. | Meet me on Monday. | We must meet on Monday. :: Would it be possible.
+? Which detail helps the score most? | My train was delayed for two hours near Albany. | I had a problem. | Something happened. | It was bad. :: Lo específico cuenta como desarrollo.
+? Correct closing | I look forward to hearing from you. | I look forward to hear from you. | I look forward hearing you. | I am looking to hear from you. :: Look forward to + -ing.
+
+# w-discusion | writing | Academic Discussion: diez minutos, una idea | 4 | 10
+Una profesora plantea una pregunta y dos estudiantes ya opinaron. Tú aportas algo nuevo en al menos cien palabras.
+## Una idea bien desarrollada
+La nota mejora con profundidad, no con cantidad. Una razón con ejemplo y consecuencia supera a tres razones en fila.
+## La escalera
+Posición. Razón. Porqué de esa razón. Ejemplo concreto. Qué demuestra. Respuesta a la otra postura.
+> I find Jonas's position more convincing. People choose a way to travel on the basis of time. In my hometown, the fare was cut in half, yet the avenues are as crowded as ever. = Posición, razón, ejemplo.
+## Usa a los compañeros sin copiarlos
+Menciona a uno por su nombre y añade algo: "Claire is right that..., but she overlooks...". Repetir su argumento no suma.
+## Concede algo
+> Although it would be expensive, ... = Aunque sería caro...
+Reconocer un límite demuestra dominio y te regala una oración compleja.
+## Tiempo
+Dos minutos para pensar, siete para escribir, uno para revisar. Una respuesta de 120 o 150 palabras cuidadas es un buen objetivo.
+? Best development of "Jobs teach responsibility" | My roommate stopped leaving essays to the last night once she had shifts. | Jobs are very important for responsibility. | Also, jobs give money and friends. | Everyone knows this is true. :: Un ejemplo que muestra la idea.
+? Best way to use a classmate's post | Paul's concern is realistic, but only for long shifts. | I agree with Paul. | Paul said that our time is short. | Paul is wrong. :: Reconoce y matiza.
+? Which adds a concession? | Admittedly, the cost would be high. | For example, the cost is high. | Therefore, the cost is high. | The cost is high, too. :: Admittedly = es cierto que.
+? You have one minute left. You should | check verbs and subjects | add a new reason | rewrite the introduction | count every word :: Corregir rinde más que añadir.
+
+# w-errores | writing | Quince errores que delatan al español | 3 | 8
+Si solo estudias una lección de Writing, que sea esta.
+## De estructura
+x Is important to sleep. -> It is important to sleep.
+x I am agree. -> I agree.
+x I have 20 years. -> I am 20 years old.
+x Depends of the person. -> It depends on the person.
+x I like very much the city. -> I like the city very much.
+## De palabra
+x make a question -> ask a question
+x do a mistake -> make a mistake
+x take a decision -> make a decision
+x assist to class -> attend class
+x know new people -> meet new people
+## De forma
+x The people is... -> People are...
+x He can to swim. -> He can swim.
+x She explained me. -> She explained it to me.
+x I didn't went. -> I didn't go.
+x spanish, monday -> Spanish, Monday
+## Comas y puntos
+El español tolera oraciones larguísimas unidas por comas. En inglés, dos oraciones completas no se unen con una coma sola.
+x I was tired, I went home. -> I was tired, so I went home.
+? ___ with this idea. | I agree | I am agree | I'm agreed | I am agreeing :: Agree es un verbo.
+? We need to ___ a decision. | make | take | do | have :: En inglés americano, make a decision.
+? She explained ___. | the rule to me | me the rule | to me the rule | me about the rule :: Explain something to someone.
+? Choose the correct punctuation. | It was late, so we left. | It was late, we left. | It was late we left. | It was late, so, we left :: Coma + conjunción.
+? I ___ many interesting people last year. | met | knew | have known | meet :: Conocer por primera vez = meet.
+
+# s-repetir | speaking | Listen and Repeat: memoria y ritmo | 3 | 8
+Siete oraciones, cada vez más largas, con 8 a 12 segundos para repetir cada una. No miden tu acento: miden si se te entiende y si repites con exactitud.
+## Guarda ideas, no palabras
+Agrupa en trozos con sentido. Tres trozos caben en la memoria; catorce palabras sueltas, no.
+> If you need a quiet room / ask / at the front desk. = Tres trozos.
+## Imita la música
+Repite con la misma melodía que oíste. El ritmo te ayuda a recordar las palabras pequeñas, que es donde se pierde la exactitud.
+## No te detengas
+Si olvidas una palabra, sigue con una que conserve el sentido. Un cambio menor puede quedarse en 4; una frase a medias baja más.
+## Entrena el "shadowing"
+Pon un audio y habla encima, medio segundo detrás. Cinco minutos diarios se notan en dos semanas.
+? How would you group: "Most of the staff will be wearing a green name tag"? | Most of the staff / will be wearing / a green name tag | Most of / the staff will / be wearing a / green name tag | Most / of / the / staff / will / be | Most of the staff will be wearing a / green / name tag :: Grupos con sentido propio.
+? You forget one adjective. Best option | Finish the sentence without stopping | Start again from the beginning | Stay silent | Say "sorry" :: La fluidez protege el puntaje.
+? Which words get lost most often? | Articles and prepositions | Nouns | Names | Numbers :: Son débiles; el ritmo ayuda a recuperarlas.
+
+# s-sonidos | speaking | Sonidos que confunden al que te escucha | 2 | 8
+No hace falta perder el acento. Sí conviene separar los pares que cambian el significado.
+## Vocales larga y corta
+Ship y sheep, live y leave, fill y feel. La corta es relajada, entre la i y la e españolas; la larga se estira y sonríe.
+> I live here / I leave here = Vivo aquí / Me voy de aquí
+## La s inicial, sin e
+x "eschool", "estudent" -> school, student
+Alarga la s como una serpiente y entra directo en la consonante: ssstudent.
+## B y v, sh y ch
+Para la v, los dientes tocan el labio: very, berry. Sh es suave (she); ch explota (cheap).
+## Finales
+El español tiene pocas consonantes finales. Pronúncialas: worked, asked, months. Si dices "work" por "worked", cambiaste el tiempo verbal.
+## La -ed tiene tres sonidos
+/t/ tras sonido sordo: worked, stopped. /d/ tras sonoro: lived, played. /id/ solo tras t o d: wanted, needed.
+x "work-ed" en dos sílabas -> "workt" en una
+? In which verb is -ed a separate syllable? | needed | worked | lived | stopped :: Solo después de t o d.
+? "Leave" rhymes with | sleeve | live (verb) | give | love :: Vocal larga.
+? How many syllables in "asked"? | one | two | three | zero :: /askt/.
+? Which begins with the sound sh? | sugar | cheap | church | chair :: Sugar se pronuncia con sh.
+
+# s-entrevista | speaking | Take an Interview: 45 segundos | 4 | 9
+Cuatro preguntas sin tiempo de preparación. Las primeras piden hechos y experiencia; las últimas, opiniones.
+## Una forma para cada tipo
+Experiencia: qué, cuándo, un detalle sensorial, qué sentiste. Opinión: postura, razón, ejemplo, matiz.
+> I'd say yes, mainly because... For instance... That said... = Esqueleto para una opinión.
+## Empieza de inmediato
+Los primeros segundos en silencio cuestan. Arranca parafraseando.
+> Q: What makes a good boss? A: For me, the most important quality is clarity. = Contesta en la primera frase.
+## Un ejemplo pequeño
+"My cousin Laura" vale más que "many people". Lo concreto te da vocabulario y te quita la necesidad de pensar argumentos.
+## Rellenar con dignidad
+En vez de "ehh": Well, let me think. That's a good question. What I mean is...
+## El ritmo de 45 segundos
+Son unas 90 a 110 palabras. Si acabas en 25, añade un ejemplo; si no terminas, abre con una idea menos.
+? Best first sentence for "Do you prefer cities or towns?" | I definitely prefer smaller towns, mostly because of the pace. | This is a very interesting question about cities. | There are many cities and towns. | Cities are places with many people. :: Contesta y adelanta la razón.
+? You've answered in 20 seconds. You should | add a specific example | repeat the same idea | stay silent | say "that's all" :: El ejemplo suma desarrollo.
+? Best filler | Let me think for a second. | Ehhh... | How do you say... | (silence) :: Natural en inglés.
+? "That said, ..." introduces | a limitation or contrast | an example | a cause | a conclusion :: Dicho eso...
+
+# dia | estrategia | La semana y el día del examen | 1 | 6
+Lo que sabes ya lo sabes. Aquí se trata de no regalar puntos.
+## Cómo es la prueba
+Unas dos horas en total. Reading (unos 30 minutos) y Listening (unos 29) son adaptativas: el primer módulo decide la dificultad del segundo. Después Writing (unos 23) y Speaking (unos 8).
+## Qué significa adaptativa
+No puedes volver a un módulo cerrado. Si el segundo te parece difícil, es buena señal: el camino superior permite llegar a las notas altas. Empieza concentrado, porque el primer módulo pesa.
+## La escala
+De 1 a 6, en pasos de medio punto, por sección y en total. Hasta principios de 2028 los reportes incluyen también un equivalente de 0 a 120. Muchas universidades piden entre 4 y 5, pero confírmalo siempre en su página.
+## No dejes nada en blanco
+Ninguna sección resta por errores. Si dudas, descarta y elige.
+## La última semana
+Un simulacro completo cinco días antes. Después, repasos cortos y sueño. La noche anterior no se estudia: se prepara la identificación, el lugar y el micrófono si es en casa.
+? The second module feels very hard. This probably means | you did well in the first one | you are failing | there is an error | the test is over :: El módulo superior es más difícil.
+? You don't know an answer. You should | eliminate and choose | leave it blank | go back later in the next module | skip the section :: No hay penalización.
+? The night before the test it is best to | prepare your ID and sleep | do a full mock test | learn 100 words | stay up reviewing :: El descanso rinde más.

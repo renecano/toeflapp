@@ -1,0 +1,159 @@
+@rep 1 | Primer día en la biblioteca
+Welcome to the library.
+Please keep your bag with you.
+The computers are on the second floor.
+You can borrow up to ten books at a time.
+If you need a quiet room, ask at the front desk.
+Most of the staff will be wearing a green name tag.
+Remember that food is only allowed in the area near the main entrance.
+
+@rep 1 | En el laboratorio
+Put on your gloves first.
+Your station is by the window.
+Never work alone in this room.
+Wash your hands before you leave the lab.
+The glass containers go on the bottom shelf.
+Tell the assistant right away if something breaks.
+When you have finished, write your results on the sheet beside the door.
+
+@rep 2 | Visita guiada al museo
+The tour begins in ten minutes.
+Please don't touch the paintings.
+This building used to be a train station.
+The oldest objects are kept in the basement.
+Flash photography isn't permitted in any of the galleries.
+The artist spent more than six years working on this single piece.
+Before we go upstairs, does anyone have a question about what we've just seen?
+
+@rep 2 | Orientación para el huerto
+These tools belong in the shed.
+Water the plants early in the day.
+The tomatoes need more sun than the lettuce.
+We pull the weeds by hand instead of using chemicals.
+Anything you harvest should be weighed and written down.
+Last summer we gave away nearly half of what we had grown.
+If the forecast calls for frost, someone has to cover the beds before sunset.
+
+@rep 2 | La estación de radio universitaria
+We're on the air in five.
+Keep your mouth close to the microphone.
+The red light means that everyone can hear you.
+Try to finish the story before the music starts.
+She's been hosting the morning show since last September.
+Listeners usually call in when they disagree with something we've said.
+Whatever happens during the interview, don't leave more than two seconds of silence.
+
+@rep 3 | Conferencia de geología
+This rock was once a riverbed.
+Notice how the layers change color.
+Each of them represents thousands of years.
+The darker band was left behind by a volcanic eruption.
+What we don't know is how quickly the water disappeared.
+Had the climate been any wetter, these fossils wouldn't have survived.
+Researchers have been arguing about the age of the lowest layer for the better part of a century.
+
+@rep 3 | Oficina de intercambio
+Your passport must be valid.
+The deadline has been moved to Friday.
+Most of the courses are taught in English.
+You'll be assigned an advisor once you've been accepted.
+Students who apply early are more likely to get housing.
+It's worth checking whether your credits can be transferred before you enroll.
+Although the program covers tuition, you'll be expected to pay for your own travel and insurance.
+
+@int 1 | Hábitos diarios
+We are doing a short study about daily habits. Thank you for taking part.
+Q Tell me about your morning. What do you usually do before you leave home?
+= On a normal weekday I get up at around six thirty, because I need some time before I can talk to anyone. I make coffee, and while it's brewing I water the plants on the balcony. Then I check my calendar and pack my bag. I usually have breakfast with my sister, and that's probably the best part, since we hardly see each other in the evening. I leave at about seven forty to catch the bus.
+Q Is there a habit that you would like to change? Why?
+= Yes, definitely. I'd like to stop looking at my phone in bed. I tell myself it'll be five minutes, and suddenly it's one in the morning. The next day I'm tired, and I notice it most in my first class, because I have to read everything twice. I've started leaving the phone in the kitchen, and it works, but only when I remember to do it before I lie down.
+Q Some people like to have the same routine every day, and others prefer variety. Which is better, in your opinion?
+= I think a fixed routine is better, at least for the basic things. If I always study at the same time, I don't waste energy deciding when to start. That said, too much routine can get boring, so I try to leave my weekends open. Last Saturday, for example, I took a train to a town I'd never visited, just because I had nothing planned. So, structure during the week and freedom on the weekend.
+Q Do you believe that technology has improved people's daily habits? Why or why not?
+= On the whole, I'd say yes, though it depends on how we use it. My father, for instance, started walking every day because an app counts his steps, and he's competitive, so it really motivated him. On the other hand, the same phone interrupts us constantly. The difference, I think, is whether we choose the tool for a purpose or just react to it. When we choose it, technology can support good habits instead of replacing them.
+
+@int 1 | Comida
+I'm collecting information about food and eating habits. I'd like to ask you some questions.
+Q What did you like to eat when you were a child?
+= When I was a child, my favorite dish was my grandmother's chicken soup. She made it with rice, lime, and a lot of cilantro, and the whole house smelled of it. We had it nearly every Sunday, when all my cousins came over. I've tried to cook it myself several times, but it never tastes quite the same. I suspect that she left out an ingredient when she gave me the recipe.
+Q How often do you cook, and what do you usually prepare?
+= I cook about four times a week. Usually it's something simple, like pasta with vegetables or eggs with beans, because I get home late. On Sundays I spend more time on it, and I prepare enough food for two or three days. It saves money, and it means that I don't have to order something when I'm tired. I'm not a great cook, but I'm certainly better than I was a year ago.
+Q Do you think that schools should teach children how to cook?
+= Yes, I do. First of all, it's a skill that everybody needs, unlike some of the things we learn in school. Second, children who cook tend to be more willing to try vegetables, because they're proud of what they've made. My nephew refused to eat spinach until he put it in a pie himself. It wouldn't have to be a full course. A couple of hours a month would be enough to learn the basics.
+Q Some people say that families who eat together are closer. Do you agree?
+= I agree to a large extent. Dinner is often the only moment when everyone is in the same room, and small conversations add up over the years. In my family, that's when we find out about problems at work or at school. However, I don't think that the food itself is what matters. A family that takes a walk together every evening probably gets the same benefit. What counts is having a regular time without distractions.
+
+@int 2 | Vida en la ciudad
+I'm interested in how people feel about the places where they live.
+Q Describe the neighborhood where you live now.
+= I live in a fairly old neighborhood, about twenty minutes from downtown. The streets are narrow and lined with trees, and there's a market where the same families have been selling fruit for decades. It's noisy in the morning because of the delivery trucks, but it gets surprisingly quiet after nine. What I like most is that people greet each other. The only real drawback is parking, which is practically impossible.
+Q What change would most improve your neighborhood?
+= I'd say a safe place to ride a bicycle. Right now, cyclists have to share a narrow avenue with buses, and I've seen a couple of accidents. If there were a protected lane, even on a single street, a lot of people would leave their cars at home. I know I would, since my office is only four kilometers away. It would also reduce the noise, which is something that everyone complains about.
+Q Do you think that it's better for young people to live in a big city or in a small town?
+= For young adults, I believe that a big city is generally better, mainly because of the opportunities. You can find internships, evening classes, and people who share your interests, however unusual they are. A friend of mine plays the harp, and she'd never have found an orchestra in our hometown. Of course, cities are expensive, and it's easy to feel lonely in them. But at that age, I think it's worth the trade.
+Q Some cities limit the number of tourists. Is this a good policy?
+= I think it can be, provided that it's done carefully. In some historic centers, so many apartments have become vacation rentals that ordinary people can't afford to stay, and then the place loses exactly what visitors came to see. On the other hand, plenty of families depend on tourism. So rather than a strict limit, I'd prefer rules about rentals, along with incentives to visit during quieter months. That would spread the benefits without closing the door.
+
+@int 2 | Aprender algo nuevo
+Today I'd like to talk with you about learning outside of school.
+Q What is something that you have learned to do on your own?
+= I taught myself to play the guitar when I was sixteen. My uncle had left an old one at our house, and I started following lessons online. At first it was awful. My fingers hurt, and my brother begged me to stop. But after about three months, I could play a whole song. I'm still not very good, but I play almost every evening, and it helps me to calm down after a long day.
+Q What do you do when you find something difficult to learn?
+= I usually break it into smaller parts. For instance, when I was struggling with statistics, I stopped trying to understand whole chapters and worked on one type of problem at a time. If I'm still stuck after an hour, I ask someone, because I've noticed that explaining my confusion out loud sometimes solves it. And if nothing works, I sleep on it. It sounds like an excuse, but quite often the answer seems obvious the next morning.
+Q Is it better to learn from a teacher or from your own mistakes?
+= I don't think that you can really separate them, but if I had to choose, I'd say a teacher. Mistakes only help if you notice them, and beginners often don't. When I was learning to swim, I'd been breathing the wrong way for weeks, and an instructor corrected it in five minutes. After you know the basics, though, your own mistakes become more valuable, because that's when you can recognize them.
+Q Should companies pay for their employees to learn new skills?
+= Yes, I think they should, because both sides benefit. Employees feel that they have a future there, and the company doesn't need to hire a new person every time technology changes. Some managers worry that people will take the training and leave. That does happen, but keeping workers whose skills are out of date is a bigger risk. A reasonable compromise would be to ask them to stay for a year after an expensive course.
+
+@int 2 | Trabajo
+We're conducting interviews about people's experiences and attitudes toward work.
+Q Tell me about a job that you have had or would like to have.
+= Last year I worked as an assistant in a veterinary clinic. I answered the phone, prepared the rooms, and sometimes held the animals while the doctor examined them. The pay wasn't great, but I learned a lot, especially about staying calm. People arrive frightened when their pet is ill, and the way you speak to them makes a real difference. It convinced me that I want to work in health care, although perhaps with patients who don't bite.
+Q What qualities make someone a good boss?
+= For me, the most important quality is clarity. A good boss tells you what the goal is and then lets you work. My supervisor at the clinic was like that. She explained things once, properly, and she didn't watch over our shoulders. I'd also mention fairness. If somebody makes a mistake, they should be corrected in private. When people feel respected, they're much more likely to admit problems early, before they become serious.
+Q Would you rather have a job that you love or a job that pays well?
+= I'd rather have a job that I enjoy, as long as it covers my basic needs. We spend about a third of our lives at work, so being miserable there affects everything else. I have a cousin who earns a lot in finance, and he counts the days until Friday. Having said that, I don't think that loving your job is enough. If you're constantly worried about rent, you'll stop enjoying it fairly soon.
+Q Do you think that people will work fewer hours in the future?
+= I'd like to think so, but I'm not entirely convinced. Technology has been making us more productive for a century, and yet many people work as much as their grandparents did. What usually changes is how much we're expected to produce. On the other hand, some companies have tried a four-day week, and the results seem encouraging. So I think it's possible, but it'll depend more on laws and habits than on machines.
+
+@int 3 | Arte y dinero público
+I'm researching public opinion on the arts, and I appreciate your time.
+Q When was the last time you saw a performance or visited an exhibit?
+= It was about a month ago. A friend had an extra ticket to a small theater, so I went without knowing anything about the play. There were only two actors and a table, and I remember thinking that it was going to be a long evening. In fact, I was completely absorbed. It was about two brothers dividing up their father's belongings, and it made me call my own brother as soon as I got home.
+Q How important is art in your everyday life?
+= More important than I would have said a few years ago. I don't go to galleries very often, but I listen to music from the moment I wake up, and I choose it depending on what I have to do. I also draw a little, badly, when I'm on the phone. If all of that disappeared, I'd still be able to work and eat, obviously, but the days would feel strangely flat.
+Q Should governments spend public money on the arts when there are other needs, such as hospitals?
+= I think they should, although the amount has to be reasonable. The comparison with hospitals is a bit misleading, because arts funding is usually a tiny part of a national budget, so cutting it wouldn't build many clinics. What it would do is make culture a privilege. The youth orchestra in my city, for example, is free, and most of those kids could never pay for lessons. Admittedly, it's hard to decide which projects deserve support, and that process should be transparent.
+Q Some people believe that art should always have a message. What is your view?
+= I don't share that view. Some of the works that have affected me most don't argue for anything; they simply make you look at something carefully. When artists begin with a message, there's a risk that the audience feels lectured, and people stop listening. That's not to say that political art can't be powerful. It obviously can. But I'd leave it to the artist, and I'd judge the result by whether it stays with me, not by whether I agree with it.
+
+@int 3 | Decisiones y tiempo
+This interview is about how people make decisions. There are no right or wrong answers.
+Q Describe a decision that you made recently.
+= A couple of months ago I decided to turn down a trip with my friends. They were going to the coast for a week, and I'd been looking forward to it. But I had an important exam right after, and I knew that I wouldn't study if I went. I felt bad for a few days, especially when they sent photos. In the end I passed comfortably, and we went away together for a weekend in July.
+Q Do you usually make decisions quickly, or do you take your time?
+= It depends on what's at stake. With small things, such as what to eat or what to wear, I'm quick, because I honestly don't care very much. With bigger ones, I'm painfully slow. When I had to choose a university, I made a table with colors, and I drove my family crazy. I've noticed, though, that I often end up doing what I wanted to do at the beginning. The table just makes me feel responsible.
+Q Is it wise to ask other people for advice before an important decision?
+= Generally, yes, as long as you ask the right people. Someone who has been through the same situation can point out things that you'd never think of. Before I moved out, for instance, my neighbor told me to visit the apartment at night, and that's how I discovered the bar downstairs. The danger is asking so many people that you stop hearing your own opinion. Two or three is probably the ideal number.
+Q Some people say that having too many choices makes us less happy. What do you think?
+= I think there's a lot of truth in that. When there are only two options, I choose one and forget about it. When there are fifty, I keep wondering whether another would have been better. You can see it with streaming services: people spend half an hour looking for a film and then go to bed. Still, I wouldn't want somebody else to limit my choices. The solution, for me, is to set my own limits, like picking from the first five.
+
+@rep 4 | Seminario de política pública
+The figures speak for themselves.
+Nobody had thought to ask the residents.
+What struck me most was how little it had cost.
+The proposal was sound, but the timing couldn't have been worse.
+Had they consulted an engineer, the whole problem might've been avoided.
+It's one thing to pass a law and quite another to persuade people to follow it.
+Not until the third year did the committee concede that its original estimates had been wildly optimistic.
+
+@int 4 | Ética y tecnología
+I'm conducting a study on how people think about technology and responsibility.
+Q Tell me about a time when technology let you down.
+= That would have to be the morning of my thesis defense. I'd stored the presentation online, on the theory that nothing could possibly go wrong with it, and then the building lost its connection. So I ended up drawing my main graph on a whiteboard, with my hand shaking. Oddly enough, it went better than I'd rehearsed, because I was forced to explain things rather than read them. I now travel with two copies, and a marker.
+Q Is there a technology that you deliberately avoid using? Why?
+= I don't use anything that tracks my sleep. I tried it for a month, and I found myself waking up perfectly rested, checking the score, and deciding that I must be exhausted. It had begun to overrule my own judgment, which struck me as a bad bargain. I don't doubt that it helps people with a genuine disorder. In my case, though, the measurement was creating the very anxiety that it claimed to be measuring.
+Q When an automated system makes a harmful mistake, who should be held responsible?
+= Primarily, I'd say, whoever chose to put it in charge. We tend to talk as though the system had acted by itself, and that's convenient, because it means that nobody has to answer for it. But somebody decided that it was accurate enough, and somebody profited from the decision. That's not to let the designers off the hook, particularly if they concealed its limitations. Still, if a hospital lets a program turn patients away, I'd expect the hospital, not the program, to explain why.
+Q Some people argue that technological progress can't really be stopped, only delayed. To what extent do you agree?
+= Only up to a point. It's true that once an idea is out in the world, it's remarkably hard to put back. But "can't be stopped" is often said by people who'd rather not be asked to. We've restricted all sorts of things quite successfully, from certain chemicals to human cloning, and nobody calls that a delay. What I would concede is that a single country can seldom do it alone. So I'd say that progress isn't inevitable; it's just very well funded, and slowing it down takes coordination.

@@ -1,0 +1,1097 @@
+@lcr 1
+Where did you put the car keys?
++ They're on the kitchen counter.
+- I drove it yesterday.
+- Yes, it's a new car.
+- At about six thirty.
+! "Where" pide un lugar. Las demás hablan del coche o de la hora.
+@lcr 1
+How long does the bus take to get downtown?
++ Around twenty minutes.
+- It's two dollars.
+- Every half hour.
+- From the main gate.
+! "How long" = duración. "Every half hour" responde a "How often".
+@lcr 1
+Would you like some help with those boxes?
++ That would be great, thanks.
+- I liked them very much.
+- They're not very helpful.
+- He's in the next room.
+! Es un ofrecimiento: se acepta o se rechaza con cortesía.
+@lcr 1
+When is the assignment due?
++ Next Wednesday at noon.
+- On page forty-two.
+- It was pretty difficult.
+- To Professor Lang.
+! "Due" = fecha de entrega. Pide un momento.
+@lcr 1
+Do you mind if I open the window?
++ Not at all, go ahead.
+- Yes, I have it in mind.
+- It's a large window.
+- No, it opens at nine.
+! "Do you mind...?" significa "¿te molesta?". Para decir que sí puede, se contesta "Not at all".
+@lcr 1
+Who's going to pick up the pizza?
++ I think Marco offered.
+- With extra cheese.
+- It's on Fifth Street.
+- In half an hour.
+! "Who" pide una persona.
+@lcr 1
+Why was the class canceled?
++ The professor is sick.
+- In room twelve.
+- Yes, I heard that too.
+- It starts at ten.
+! "Why" pide una causa, aunque la respuesta no lleve "because".
+@lcr 1
+Have you eaten lunch yet?
++ No, I was just about to.
+- It's in the cafeteria.
+- Yes, I'll eat it tomorrow.
+- A sandwich and some soup.
+! "I was just about to" = estaba a punto de hacerlo. "Yes, I'll eat it tomorrow" se contradice.
+@lcr 1
+Whose jacket is this?
++ It looks like Anna's.
+- It's quite warm.
+- She's over there.
+- I bought it in June.
+! "Whose" (de quién) suena igual que "who's". Aquí sigue un sustantivo: jacket.
+@lcr 1
+Which bus goes to the airport?
++ The number nine, I believe.
+- By bus, usually.
+- It leaves from gate four.
+- About an hour ago.
+! "Which" pide elegir uno entre varios.
+@lcr 1
+Let's take a break before the next chapter.
++ Good idea. I need some coffee.
+- It broke last week.
+- The chapter is very long ago.
+- I'll take it back.
+! "Take a break" = descansar. No tiene que ver con romper.
+@lcr 1
+How was your trip to the coast?
++ Relaxing, but it rained a lot.
+- We went by train.
+- For three days.
+- It's not far from here.
+! "How was" pide una opinión, no el medio de transporte.
+@lcr 1
+Can you turn the music down a little?
++ Sorry, I didn't realize it was so loud.
+- I turned left at the corner.
+- Yes, I like this song.
+- It's down the hall.
+! "Turn down" = bajar el volumen. La respuesta acepta la petición de forma indirecta.
+@lcr 1
+What did you think of the guest speaker?
++ She was hard to follow, honestly.
+- She's the woman in the blue coat.
+- I thought it was on Tuesday.
+- About a hundred people.
+! "What did you think of" pide una valoración.
+@lcr 2
+Did you ever hear back from the housing office?
++ They said it would be another week.
+- Yes, I can hear you fine.
+- It's at the back of the building.
+- I've lived there since August.
+! "Hear back from" = recibir respuesta de alguien. "Hear" y "back" aparecen como trampas sonoras.
+@lcr 2
+I thought the lab closed at eight.
++ They extended the hours for finals.
+- It's close to the library.
+- I'll be there at eight.
+- You should close the door.
+! "I thought..." expresa sorpresa: lo que creía no coincide con lo que ve. La respuesta explica el cambio.
+@lcr 2
+You don't happen to have a spare charger, do you?
++ There's one in my bag, help yourself.
+- It happened this morning.
+- They charged me twice.
+- No, I don't mind.
+! "You don't happen to have...?" es una petición muy cortés: "¿no tendrás...?".
+@lcr 2
+Isn't Professor Ito's seminar supposed to be full?
++ A couple of people dropped it.
+- Yes, I'm completely full.
+- She's supposed to be nice.
+- It's a two-hour seminar.
+! "Drop a class" = darse de baja. Así se explica que haya lugar.
+@lcr 2
+I can't believe the semester's almost over.
++ I know, it went by so fast.
+- Believe me, it's true.
+- It's over there, by the door.
+- No, I'm taking four classes.
+! Es un comentario, no una pregunta. Se responde con empatía.
+@lcr 2
+Should we print the slides or just email them?
++ Email's fine. Nobody uses paper anymore.
+- Yes, we definitely should.
+- The printer is on the second floor.
+- I got your email yesterday.
+! Ante una pregunta con "or", responder "Yes" no tiene sentido.
+@lcr 2
+How come you weren't at practice yesterday?
++ I had to cover someone's shift.
+- I came by bike.
+- It was at five o'clock.
+- Practice makes perfect.
+! "How come" = "why" en registro informal. No pregunta cómo llegó.
+@lcr 2
+The elevator's out of order again.
++ I guess we're taking the stairs.
+- I'd like to order the soup.
+- They're in alphabetical order.
+- It goes up to the tenth floor.
+! "Out of order" = descompuesto. La consecuencia lógica es subir por la escalera.
+@lcr 2
+Would it be possible to reschedule our meeting?
++ Sure, what day works for you?
+- It was a very long meeting.
+- The schedule is on the wall.
+- Yes, it was possible.
+! Petición formal. Aceptar implica proponer otra fecha.
+@lcr 2
+Did you manage to get tickets?
++ They'd sold out by the time I called.
+- The manager wasn't there.
+- I'd rather sit in the front.
+- Yes, tickets are expensive.
+! "Manage to" = lograr. La respuesta es un "no" indirecto: ya se habían agotado.
+@lcr 2
+I could really use a hand with this report.
++ I'm free after three, if that helps.
+- It's in my left hand.
+- You can use mine, it's new.
+- I read it last night.
+! "Could use a hand" = me vendría bien ayuda. Es una petición disfrazada de afirmación.
+@lcr 2
+What time does the reading room close on Sundays?
++ I'm not sure it's even open.
+- I read every Sunday.
+- It's quite close, actually.
+- Usually in the morning.
+! Buena parte de las respuestas correctas no dan el dato pedido; dicen que no lo saben o cuestionan la pregunta.
+@lcr 2
+Has anyone turned in a blue notebook?
++ Let me check the lost-and-found box.
+- Turn right at the end of the hall.
+- Yes, it's my favorite color.
+- I turned it on this morning.
+! "Turn in" = entregar algo encontrado.
+@lcr 2
+Aren't you going to the concert tonight?
++ I wish. I've got an exam tomorrow.
+- It was wonderful, thanks.
+- Yes, I went last year.
+- They're playing at nine.
+! "I wish" = ojalá, pero no. Fíjate en el tiempo verbal: "tonight" descarta los pasados.
+@lcr 2
+You've been to this restaurant before, haven't you?
++ A few times. Try the dumplings.
+- No, it hasn't opened before.
+- I'll be there at seven.
+- We've been waiting for an hour.
+! La "question tag" busca confirmar una suposición.
+@lcr 2
+Mind if I sit here?
++ Actually, I'm saving it for a friend.
+- I sat there yesterday.
+- Yes, I changed my mind.
+- It's a comfortable chair.
+! "Actually" introduce una negativa cortés. No significa "actualmente".
+@lcr 2
+I still haven't gotten my grade for the midterm.
++ Neither have I. He must be behind.
+- It was in the middle of the term.
+- I got it at the bookstore.
+- Yes, it was a hard exam.
+! "Neither have I" = yo tampoco. "Behind" = atrasado con las correcciones.
+@lcr 2
+How do you like your new roommate?
++ We get along better than I expected.
+- She likes the room on the left.
+- I'd like one too, please.
+- She moved in last weekend.
+! "How do you like...?" pide tu opinión. "Get along" = llevarse bien.
+@lcr 3
+If I'd known the line would be this long, I'd have eaten first.
++ There's a snack machine around the corner.
+- Yes, the line is quite straight.
+- I didn't know you had eaten.
+- We'll be first in line tomorrow.
+! Condicional del pasado: no comió, y tiene hambre. La respuesta atiende lo que implica.
+@lcr 3
+I wouldn't leave that laptop unattended if I were you.
++ You're right, I'll take it with me.
+- I left early to attend a meeting.
+- Sorry, I didn't know it was yours.
+- It's lighter than my old one.
+! "If I were you" = consejo. "Unattended" = sin vigilancia.
+@lcr 3
+You'd think they'd have fixed the heating by now.
++ They keep saying the part's on its way.
+- I think it's a good price.
+- Yes, they fixed it by hand.
+- I'm too hot to think.
+! "You'd think..." expresa queja: lo lógico sería que ya estuviera, y no lo está.
+@lcr 3
+Any chance you could look over my essay before Friday?
++ Send it tonight and I'll do my best.
+- There's a good view if you look over there.
+- I wasn't given a chance to write it.
+- Friday is when it's due.
+! "Any chance you could...?" es una petición. "Look over" = revisar.
+@lcr 3
+I hear the new cafeteria leaves a lot to be desired.
++ I've had worse, to be honest.
+- They leave at noon, I think.
+- Yes, everyone wants to go there.
+- Great, let's have dinner there to celebrate.
+! "Leaves a lot to be desired" = deja mucho que desear. Es una crítica.
+@lcr 3
+Weren't we supposed to hand these in online?
++ She changed her mind at the last minute.
+- I'll give you a hand in a second.
+- Yes, we met online last year.
+- I suppose it's a good website.
+! "Weren't we supposed to" señala que las instrucciones parecían otras. La respuesta explica el cambio.
+@lcr 3
+I'd just as soon walk, if it's all the same to you.
++ Fine by me. It's a nice evening.
+- They don't look the same to me.
+- I'll be there as soon as I can.
+- No, I walked there yesterday.
+! "I'd just as soon" = preferiría. "If it's all the same to you" = si no te importa.
+@lcr 3
+Dr. Reyes doesn't usually give extensions, does she?
++ It depends how good your reason is.
+- Her extension is four-one-two.
+- Yes, she gave a long speech.
+- It usually takes about a week.
+! "Extension" es prórroga, aunque también signifique extensión telefónica: ahí está la trampa.
+@lcr 3
+So much for our picnic.
++ We could always eat in the lounge.
+- Yes, thank you so much.
+- I brought too much food last time.
+- It costs more than I thought.
+! "So much for..." = adiós a... El plan se arruinó y la respuesta propone una alternativa.
+@lcr 3
+I was wondering whether the position had been filled.
++ We're still interviewing, actually.
+- Yes, I wonder about that too.
+- Please fill in this form in pencil.
+- It's in a very good position.
+! Pregunta indirecta muy cortés. "Position" = puesto. "Fill" = cubrir la vacante.
+@lcr 3
+It's not like Hannah to miss a deadline.
++ I know. I hope everything's okay.
+- No, she doesn't like them at all.
+- She missed the bus this morning too.
+- They don't look alike to me.
+! "It's not like her to..." = no es propio de ella. Genera preocupación.
+@lcr 3
+Do you want to be the one to tell him, or should I?
++ I'd better do it. It was my idea.
+- Yes, he told me already.
+- I want one too, please.
+- He should be here by now.
+! Pregunta alternativa: hay que elegir quién.
+
+@conv 1 | At the bookstore
+W: Hi, I bought this textbook on Monday, but I need to return it.
+M: Is there anything wrong with it?
+W: No, I just dropped the class.
+M: That's fine. Do you have your receipt?
+W: I think I threw it away. I paid with my student card, though.
+M: Then I can look it up on the computer. Just give me the card.
+Q Why is the woman returning the book?
++ She is no longer taking the course.
+- The book has missing pages.
+- She found a cheaper copy.
+- She bought the wrong edition.
+! "I just dropped the class" = se dio de baja.
+Q What will the woman probably do next?
++ Hand over her student card
+- Look for her receipt at home
+- Buy a different textbook
+- Speak with her professor
+! Él dice "Just give me the card".
+
+@conv 1 | A lost umbrella
+M: Excuse me, did anyone find a green umbrella? I was here for the ten o'clock lecture.
+W: Let me see. We have a black one and a red one.
+M: Hmm. Mine has a wooden handle.
+W: Sorry, no. But the cleaning staff bring things over around five. You could stop by again then.
+M: I have work at five. Could I leave you my number?
+W: Of course. Write it here.
+Q What does the woman suggest at first?
++ Coming back later in the day
+- Asking the lecturer about it
+- Taking one of the other umbrellas
+- Calling the cleaning staff
+! "You could stop by again then" (a las cinco).
+Q Why does the man offer his phone number?
++ He is not free at the time she mentions.
+- He plans to buy a new umbrella.
+- He forgot to sign a form.
+- He wants her to call his workplace.
+! Trabaja a las cinco, así que no puede volver.
+
+@conv 1 | Planning a birthday
+W: Are we still doing dinner for Leo on Saturday?
+M: Yes, but the Thai place is fully booked.
+W: Oh no. What about cooking at my apartment? I've got a big table.
+M: That could work. I'll make the noodles if you take care of the cake.
+W: I'm terrible at baking. I'll buy one from the bakery on Elm Street.
+M: Even better.
+Q What problem do the speakers have?
++ The restaurant has no space for them.
+- Leo is busy on Saturday.
+- The woman's apartment is too small.
+- They cannot agree on a type of food.
+! "Fully booked" = lleno, sin reservas.
+Q What does the woman say she will do?
++ Get a cake from a shop
+- Bake a cake at home
+- Make noodles for everyone
+- Reserve a different restaurant
+! No sabe hornear ("terrible at baking"), así que lo compra.
+
+@conv 2 | Changing a major
+M: You look tired. Were you up late?
+W: I was going over the requirements for the biology major. I'm thinking of switching.
+M: From chemistry? You're already in your third year.
+W: That's what worries me. If I switch now, I'd have to stay an extra semester.
+M: Have you talked to an advisor? My sister was in the same boat, and it turned out that most of her credits counted for both.
+W: Really? Maybe I'm worrying over nothing. I'll make an appointment.
+Q What is the woman concerned about?
++ Taking longer to finish her degree
+- Failing a class in chemistry
+- Finding an advisor in biology
+- Paying for her third year
+! "I'd have to stay an extra semester".
+Q Why does the man mention his sister?
++ To suggest that the situation may not be so bad
+- To recommend her as an advisor
+- To explain why he chose his own major
+- To warn the woman against changing
+! La mayoría de los créditos de su hermana contaron. "In the same boat" = en la misma situación.
+
+@conv 2 | The broken projector
+W: The projector in room 210 won't turn on, and my presentation's in twenty minutes.
+M: Did you try the switch on the wall? It controls the power for the whole front of the room.
+W: Twice. The light on it doesn't even come on.
+M: Then it's probably the bulb, and I won't have a new one until tomorrow. Tell you what, room 214 is empty until noon.
+W: Would that be okay? There are only fifteen of us.
+M: I'll unlock it. You might put a note on the door of 210, though.
+Q What does the man offer to do?
++ Let the woman use another room
+- Replace the bulb before noon
+- Delay the presentation until tomorrow
+- Bring a projector from room 214
+! "Room 214 is empty... I'll unlock it".
+Q Why should the woman put a note on the door?
++ So that people know where to go
+- So that no one touches the projector
+- So that the staff can repair the light
+- So that the room stays unlocked
+! Quienes lleguen a la 210 deben saber que cambió el salón. Se infiere, no se dice.
+
+@conv 2 | Carpooling
+M: I heard you drive in from Lakeview every day. So do I, and gas is killing me.
+W: Tell me about it. Are you suggesting we share a ride?
+M: If our schedules match. I'm done by three most days.
+W: I've got a lab on Thursdays that goes until six. The rest of the week I'm finished by two thirty.
+M: Thursdays I could take the train. So, four days a week, and we take turns driving?
+W: Deal. Let's start Monday.
+Q What does the woman mean when she says "Tell me about it"?
++ She has the same complaint as the man.
+- She wants more information about the cost.
+- She does not believe what the man said.
+- She would like to hear about his route.
+! "Tell me about it" = ni me lo digas. Expresa acuerdo, no curiosidad.
+Q What will the man do on Thursdays?
++ Use public transportation
+- Wait for the woman until six
+- Drive his own car
+- Stay at home
+! "Thursdays I could take the train".
+
+@conv 2 | A job at the café
+W: So how did the interview at the café go?
+M: Not bad, I think. They seemed more interested in when I could work than in whether I could make coffee.
+W: That's typical. Did you tell them about your weekend trips with the hiking club?
+M: I did, and the manager's face sort of fell. Saturdays are their busiest day.
+W: Couldn't you do every other Saturday?
+M: That's a thought. I'll call and offer that before they give it to someone else.
+Q What seemed to disappoint the manager?
++ The man's limited availability on weekends
+- The man's lack of experience with coffee
+- The man's opinion of the café
+- The man's late arrival at the interview
+! "The manager's face sort of fell" = puso cara de decepción, al saber de los sábados.
+Q What will the man probably do next?
++ Propose a compromise to the café
+- Leave the hiking club
+- Apply for a different job
+- Ask the woman to speak to the manager
+! "Every other Saturday" = un sábado sí y otro no: un punto medio.
+
+@conv 2 | The photography exhibit
+M: Did you get to the photography exhibit yet?
+W: I went on Sunday. I'd set aside an hour, and I ended up staying for three.
+M: That good? The review in the student paper was pretty lukewarm.
+W: I wonder if they even went upstairs. The best part is on the second floor, and there's hardly a sign for it.
+M: I'll keep that in mind. Is it still free?
+W: For students, until the end of the month.
+Q What does the woman imply about the newspaper review?
++ The reviewer may have missed part of the exhibit.
+- The reviewer stayed for too long.
+- The review was published too late.
+- The review praised the wrong photographer.
+! "I wonder if they even went upstairs".
+Q What do we learn about the woman's visit?
++ It lasted longer than she had planned.
+- It cost more than she had expected.
+- She went with a group of students.
+- She got lost on the second floor.
+! Reservó una hora y se quedó tres.
+
+@conv 3 | An extension
+W: Professor Adler, do you have a second? It's about the term paper.
+M: Sure. How's it coming along?
+W: Well, the archive I need closed for repairs, and it won't reopen until the week after the deadline.
+M: I see. I'm reluctant to move the date, because then I'd have to do it for everyone. Is the archive essential?
+W: Two of my main sources are there.
+M: What if you wrote it with what you have and described, in a paragraph, what those sources would have added? Frankly, knowing the limits of your evidence is half of what I'm looking for.
+W: I hadn't thought of it that way. Thank you.
+Q Why does the professor not want to change the deadline?
++ He would need to treat all students equally.
+- He will be away the following week.
+- He believes the archive is not important.
+- He has already moved it once.
+! "Then I'd have to do it for everyone".
+Q What does the professor advise the woman to do?
++ Discuss the missing sources in her paper
+- Choose a topic with more evidence
+- Visit a different archive
+- Ask her classmates for their notes
+! Escribir con lo que tiene y explicar en un párrafo qué habrían aportado.
+
+@conv 3 | The group project
+M: Can I be blunt about the draft?
+W: Please. That's why I sent it.
+M: The data's solid. But the introduction reads as though we're apologizing for the topic.
+W: That was sort of deliberate. I figured the committee would find it narrow.
+M: Then let's say why narrow is good. We're the only ones who've looked at a single street over ten years.
+W: So lead with that. And the apology?
+M: Lose it.
+Q What is the man's opinion of the introduction?
++ It is not confident enough.
+- It contains errors in the data.
+- It is too long for the committee.
+- It covers too many years.
+! "Reads as though we're apologizing" = suena a disculpa.
+Q What does the man mean when he says "Lose it"?
++ They should remove that part.
+- They have misplaced the draft.
+- They may not win the committee's support.
+- They ought to become angry.
+! Aquí "lose it" = quítalo. En otros contextos significa perder los estribos.
+
+@conv 3 | A borrowed book
+W: This is awkward. You know the book you lent me? My dog got to it.
+M: The poetry one? How bad is it?
+W: Let's just say the last chapter is a matter of imagination now. I've ordered you another copy.
+M: You didn't have to do that. It cost me a dollar at a yard sale.
+W: Oh! I'd been dreading this conversation all week.
+M: Honestly, I'm more impressed that your dog likes sonnets.
+Q What does the woman imply about the last chapter?
++ It can no longer be read.
+- It was difficult to understand.
+- It was her favorite part.
+- It was missing when she received it.
+! Humor: "a matter of imagination now" porque el perro se lo comió.
+Q How does the man react to the news?
++ He is not upset about it.
+- He insists on being paid.
+- He is worried about the dog.
+- He pretends not to remember the book.
+! Le costó un dólar y hace una broma.
+
+@conv 3 | Research assistant position
+M: I saw the notice about the research assistant job. Is it still open?
+W: Technically, yes, though I should warn you that most of it is typing up handwritten letters from the 1890s.
+M: That actually sounds fascinating.
+W: You say that now. The last assistant lasted three weeks. Can you read cursive?
+M: My grandmother refused to text, so I've had plenty of practice.
+W: Ha! Then you're ahead of most applicants. Bring me a writing sample and we'll talk.
+Q What does the woman suggest about the work?
++ Many people would find it tedious.
+- It requires advanced knowledge of history.
+- It will be finished within three weeks.
+- It has already been given to someone.
+! "You say that now. The last assistant lasted three weeks": avisa de que es pesado.
+Q Why does the man mention his grandmother?
++ To explain why he can read old handwriting
+- To show that he knows about the 1890s
+- To describe how he learned to type
+- To explain why he prefers letters to messages
+! No mandaba mensajes de texto, le escribía a mano: tiene práctica con la letra cursiva.
+
+@ann 1 | Museum trip
+N: Good morning, everyone. A quick reminder about Thursday's trip to the science museum. The bus leaves from the north parking lot at eight thirty, not from the main entrance as I said last week. Please bring a lunch, because the museum café is closed this month. You don't need to bring money for tickets. The department has already paid.
+Q What information has changed since last week?
++ The place where the bus will leave from
+- The day of the trip
+- The price of the tickets
+- The name of the museum
+! "Not from the main entrance as I said last week".
+Q Why should students bring food?
++ They will not be able to buy any at the museum.
+- The trip will last until the evening.
+- The bus will not stop on the way.
+- The department has no money left for lunch.
+! "The museum café is closed this month".
+
+@ann 1 | Swimming pool hours
+N: Attention, please. The swimming pool will close today at four o'clock instead of seven so that the staff can prepare for tomorrow's competition. The gym and the running track will stay open as usual. If you had a swimming lesson this evening, your teacher will contact you with a new time. We're sorry for the short notice.
+Q Why is the pool closing early?
++ To get ready for an event
+- To repair the running track
+- To train new teachers
+- To clean the gym
+! "Prepare for tomorrow's competition".
+Q What will happen to this evening's swimming lessons?
++ They will take place at another time.
+- They will be moved to the gym.
+- They will begin at four o'clock.
+- They will be taught by a different teacher.
+! "Your teacher will contact you with a new time".
+
+@ann 2 | A change in the syllabus
+N: Before we start, a word about the syllabus. We're running about a week behind, mostly because our discussion of chapter four was so lively, which I don't regret at all. So I'm dropping chapter nine. It won't be on the final. The essay date, however, stays where it is, November third. Some of you have asked whether you can write about chapter nine anyway. You can, but come and see me first, because the library has only one copy of the main source.
+Q Why is the professor removing chapter nine?
++ The class has fallen behind schedule.
+- The library does not have the main source.
+- Students found the chapter too difficult.
+- It repeats material from chapter four.
+! "We're running about a week behind".
+Q What should students do if they want to write about chapter nine?
++ Speak with the professor beforehand
+- Submit the essay before November third
+- Buy a copy of the main source
+- Choose a partner from the class
+! "Come and see me first".
+
+@ann 2 | Registration system
+N: This is a message for all second-year students. Course registration opens on Monday at seven a.m. As many of you will remember, last spring the website crashed within minutes. This time, you've each been given a two-hour window based on the first letter of your last name. You'll find yours in the email we sent yesterday. If you miss your window, don't panic. You can still register, but only after six in the evening.
+Q Why was the new procedure introduced?
++ To avoid a technical problem that happened before
+- To give second-year students more choices
+- To reduce the number of courses offered
+- To encourage students to register by email
+! "Last spring the website crashed within minutes".
+Q What happens to students who miss their assigned time?
++ They have to wait until the evening.
+- They must send an email to the office.
+- They lose their place until next spring.
+- They register with third-year students.
+! "Only after six in the evening".
+
+@ann 2 | Guest lecture
+N: I've got some good news. Doctor Naomi Field, whose book we've been reading, will be on campus next Tuesday. She's giving a public lecture at seven, and that one will be packed, so go early. But she has also agreed to spend forty minutes with our class beforehand. I'd like each of you to prepare one question. Please don't ask her how she became interested in volcanoes. It's on page one.
+Q What will Dr. Field do before the public lecture?
++ Meet with the students in this class
+- Sign copies of her book
+- Prepare a question for the professor
+- Visit a volcano with students
+! "Agreed to spend forty minutes with our class beforehand".
+Q What does the professor imply by saying "It's on page one"?
++ Students should ask questions that the book does not answer.
+- Students have not finished reading the book.
+- The lecture will follow the order of the book.
+- The first page of the book is the most important.
+! La respuesta ya está en el libro; quiere preguntas más elaboradas.
+
+@ann 2 | Bicycle registration
+N: Good afternoon. Campus Security would like to remind you that all bicycles parked on university property must be registered by the end of the month. Registration is free and takes five minutes at the security office, or two if you do it online. Last year we recovered thirty-one stolen bicycles, and we could return only nine, because we had no idea who the others belonged to. Bicycles without a sticker will not be removed, but we won't be able to help you if yours disappears.
+Q What is the main reason given for registering a bicycle?
++ It makes it easier to return a stolen bicycle.
+- Unregistered bicycles will be taken away.
+- Registered bicycles can be parked for free.
+- It prevents bicycles from being stolen.
+! Solo pudieron devolver nueve de treinta y una. Las bicicletas sin registro "will not be removed".
+Q What does the speaker say about online registration?
++ It is faster than going to the office.
+- It is available only until tomorrow.
+- It requires a small payment.
+- It does not include a sticker.
+! Dos minutos frente a cinco.
+
+@ann 3 | Lab safety
+N: One more thing before you put on your gloves. Yesterday's group left a burner on for the better part of an hour. Nobody was hurt, but I'd rather not rely on luck. From now on, the last pair to leave signs this sheet, and by signing you're telling me that you've checked every station, not just your own. I know it's tedious. So is filling out an accident report, and that runs to eleven pages.
+Q What caused the professor to introduce a new rule?
++ Equipment was left running by mistake.
+- A student was injured in the laboratory.
+- Some students forgot to wear gloves.
+- An accident report was not completed.
+! "Left a burner on". Nadie salió herido: "Nobody was hurt".
+Q Why does the professor mention that the report has eleven pages?
++ To argue that the new task is a small inconvenience by comparison
+- To explain how to complete the report correctly
+- To complain about the rules of the university
+- To show how serious yesterday's accident was
+! Compara dos cosas tediosas para que firmar parezca poca cosa.
+
+@ann 3 | Theater auditions
+N: Auditions for the spring play are this Wednesday and Thursday in the studio theater. Now, I know what some of you are thinking: they always pick the drama majors. Three of last year's five leads had never been on a stage. What we need is people who can commit to rehearsals four nights a week, and that, frankly, is where most people fall short. No need to memorize anything. We'll hand you a page when you walk in. If you'd rather not act, we're desperate for people who can sew.
+Q Why does the speaker mention last year's leads?
++ To encourage people without experience to audition
+- To thank them for returning this year
+- To explain why drama majors are preferred
+- To describe the type of play being performed
+! Tres de cinco nunca habían actuado: rebate el "they always pick the drama majors".
+Q According to the speaker, what is the most common problem?
++ People do not have enough time for rehearsals.
+- People forget the lines they memorized.
+- People are too nervous to perform.
+- People arrive late to the auditions.
+! "Commit to rehearsals four nights a week... is where most people fall short".
+
+@ann 3 | Dormitory quiet hours
+N: Hi everyone, it's Dana from the residence office. We surveyed all four floors about quiet hours, and the results were, well, creative. Two thirds of you want them to begin earlier during exams. About the same number don't want them enforced. We've settled on this: ten p.m. instead of midnight, starting Sunday, and only for two weeks. The first complaint gets a friendly knock. The second gets me, and I'm considerably less friendly after ten.
+Q What does the speaker suggest about the survey results?
++ They were not entirely consistent.
+- They were received too late to be used.
+- They showed that most students are satisfied.
+- They came from only two of the floors.
+! Quieren el horario, pero no que se aplique: contradictorio. "Creative" es irónico.
+Q What will change on Sunday?
++ Quiet hours will start two hours earlier.
+- Exams will begin for all residents.
+- A new person will join the residence office.
+- Complaints will no longer be accepted.
+! De medianoche a las diez.
+
+@talk 1 | Why leaves change color
+N: Have you ever wondered why leaves turn yellow and red in autumn? Let's start with what makes them green. Leaves contain a chemical called chlorophyll, which uses sunlight to make food for the tree. It's so strong that it hides every other color. When the days get shorter, the tree stops making chlorophyll, because there isn't enough light to make it worthwhile. As the green disappears, we begin to see yellow and orange. Here's the interesting part. Those colors were there all summer. We just couldn't see them. Red is different. In many trees, red is actually produced in autumn, from sugar that's trapped in the leaf. That's why the reds are brightest when days are sunny and nights are cool. The sun helps make sugar, and the cold keeps it in the leaf.
+Q What is the talk mainly about?
++ The causes of leaf colors in autumn
+- The best places to see autumn leaves
+- The ways trees survive cold winters
+- The importance of sunlight for animals
+! La pregunta inicial anuncia el tema.
+Q According to the speaker, why does the tree stop making chlorophyll?
++ There is less daylight.
+- The leaves have fallen.
+- The tree has too much sugar.
+- The nights are too warm.
+! "When the days get shorter... there isn't enough light".
+Q What does the speaker say about yellow and orange?
++ They are present before autumn begins.
+- They are made from trapped sugar.
+- They are stronger than green.
+- They appear only on sunny days.
+! "Those colors were there all summer".
+Q When are red leaves brightest?
++ When sunny days are followed by cool nights
+- When it rains during the summer
+- When the days and nights are equally warm
+- When the tree is very young
+! Sol para producir azúcar y frío para retenerla.
+
+@talk 1 | The history of the sandwich
+N: Today, a short story about a very ordinary food: the sandwich. You may have heard that it was invented by an English nobleman, the Earl of Sandwich, in the seventeen hundreds. The story says he loved playing cards so much that he didn't want to stop for dinner. So he asked for meat between two pieces of bread, and he could eat with one hand. Did he invent it? Not really. People around the world had been putting food inside bread for a very long time. What the Earl gave the sandwich was its name. And names matter. Once something has a name, you can order it, sell it, and print it on a menu. Later, when factories opened, workers needed a cheap lunch that they could carry. The sandwich was perfect. So a rich man's snack became a worker's lunch.
+Q What is the speaker's main point about the Earl of Sandwich?
++ He gave a name to a food that already existed.
+- He was the first person to eat meat with bread.
+- He sold sandwiches to factory workers.
+- He wrote the first menu in England.
+! "Did he invent it? Not really... What the Earl gave the sandwich was its name".
+Q According to the story, why did the Earl ask for this food?
++ He wanted to continue his game.
+- He was too poor to buy dinner.
+- He was traveling to another country.
+- He did not like using plates.
+! No quería dejar las cartas para cenar.
+Q Why does the speaker say that "names matter"?
++ A name makes it possible to sell something easily.
+- A name shows who invented a product.
+- A name can change the taste of a food.
+- A name helps people remember history.
+! "You can order it, sell it, and print it on a menu".
+Q Why was the sandwich useful for factory workers?
++ It was inexpensive and easy to carry.
+- It was prepared by the factory.
+- It stayed warm for several hours.
+- It could be shared with others.
+! "A cheap lunch that they could carry".
+
+@talk 2 | The spacing effect
+N: Let me tell you about one of the oldest findings in psychology, and one of the most ignored. In the eighteen eighties, a German researcher named Hermann Ebbinghaus memorized long lists of meaningless syllables and tested himself over and over. He found that we forget very quickly at first, and then more slowly. That's the famous forgetting curve. But he noticed something else. If he spread his practice over several days, he needed far fewer repetitions than if he did it all at once. We call this the spacing effect. Now, why does it work? One idea is that when you've begun to forget something, bringing it back takes effort, and that effort is what strengthens the memory. So a little forgetting is useful. The trouble is that spacing feels worse. Students who cram feel confident, and students who space their study feel uncertain. A week later, the uncertain ones do better.
+Q What is the main topic of the talk?
++ The benefit of spreading study over time
+- The difficulty of memorizing meaningless words
+- The life of a famous German researcher
+- The reasons students dislike psychology
+! El "spacing effect" es el centro; Ebbinghaus es solo la puerta de entrada.
+Q What does the speaker say about forgetting?
++ It happens fastest soon after learning.
+- It can be completely prevented by practice.
+- It affects confident students more than others.
+- It was first studied in the last century.
+! "We forget very quickly at first, and then more slowly".
+Q According to the speaker, why might spacing work?
++ Recalling something with effort makes the memory stronger.
+- Resting for several days removes unimportant details.
+- Repeating syllables improves pronunciation.
+- Studying for short periods is more enjoyable.
+! "That effort is what strengthens the memory".
+Q Why does the speaker say that "spacing feels worse"?
++ To explain why students often avoid an effective method
+- To recommend that students stop spacing their study
+- To argue that confidence is necessary for learning
+- To suggest that the research was flawed
+! Explica por qué es "one of the most ignored" pese a funcionar.
+
+@talk 2 | Roman concrete
+N: Okay, so here's a puzzle. Modern concrete that sits in seawater usually starts to fall apart within about fifty years. Roman concrete, in harbors built two thousand years ago, is still there. In some places it's actually harder than when it was made. How? For a long time, people credited one ingredient, volcanic ash. And ash certainly matters. When seawater passes through it, new minerals grow inside the concrete and lock it together. But researchers also noticed small white lumps in the Roman material. They'd assumed these were a sign of careless mixing. It turns out the lumps contain calcium, and when a crack forms and water gets in, that calcium dissolves, hardens again, and fills the crack. So what looked like a mistake may have been the secret. Should we build everything this way? Probably not. Roman concrete gains strength slowly, and builders today can't wait months for a wall.
+Q What question does the speaker try to answer?
++ Why Roman concrete has lasted so long in the sea
+- Why the Romans built so many harbors
+- How modern concrete was invented
+- Where volcanic ash can be found
+! "How?" después de comparar cincuenta años con dos mil.
+Q What did researchers originally believe about the white lumps?
++ They resulted from poor preparation.
+- They came from seawater.
+- They were added to improve the color.
+- They made the concrete weaker over time.
+! "A sign of careless mixing".
+Q What happens when water enters a crack in Roman concrete?
++ A substance in the material closes the gap.
+- The volcanic ash is washed away.
+- The lumps grow until the wall breaks.
+- The concrete becomes lighter.
+! El calcio se disuelve, vuelve a endurecer y rellena la grieta.
+Q Why does the speaker think Roman concrete is not suitable for all modern buildings?
++ It takes too long to become strong.
+- It is too expensive to produce.
+- It works only near volcanoes.
+- It cannot support tall walls.
+! "Gains strength slowly, and builders today can't wait months".
+
+@talk 2 | Birds in the city
+N: If you record a great tit, a small European songbird, in a forest and then in the middle of a city, you'll notice something odd. The city bird sings higher. Why would that be? Think about what a city sounds like. Traffic produces mostly low sounds, a kind of constant rumble. A low song would simply disappear into it. By singing at a higher pitch, the bird can be heard. Now, there's a debate about how this happens. Maybe individual birds adjust, the way you raise your voice at a party. Or maybe young birds in the city hear only the high notes clearly, and so those are the ones they learn. There's evidence for both. Either way, there may be a cost. In some species, females prefer males with low songs. So the city male faces a choice: be attractive, or be heard.
+Q What is the talk mainly about?
++ How noise affects the songs of some birds
+- Why birds are leaving the countryside
+- How to record birds in noisy places
+- Why female birds do not sing
+! Compara el mismo pájaro en el bosque y en la ciudad.
+Q Why does the speaker mention a party?
++ To compare the birds' behavior with something familiar
+- To describe where the recordings were made
+- To show that birds are social animals
+- To explain why city people speak loudly
+! Analogía: subes la voz igual que quizá la sube el pájaro.
+Q What is one explanation for how young birds learn higher songs?
++ They can hear only certain notes clearly.
+- They copy the sounds of traffic.
+- They are taught by female birds.
+- They have smaller bodies in the city.
+! "Hear only the high notes clearly, and so those are the ones they learn".
+Q What does the speaker mean by "be attractive, or be heard"?
++ A song that carries over noise may appeal less to females.
+- Birds that sing loudly are attacked more often.
+- Attractive birds do not need to sing.
+- City birds cannot find mates.
+! Las hembras prefieren cantos graves, pero los graves se pierden en el ruido.
+
+@talk 2 | The decoy effect
+N: Imagine you're buying popcorn at the movies. A small is three dollars and a large is seven. Most people take the small. Now the theater adds a medium for six fifty. Nobody really wants the medium. It's almost as expensive as the large, and you get a lot less. But that's the point. Suddenly the large looks like a bargain, and more people buy it. The medium is what we call a decoy. It isn't there to be chosen. It's there to change how you see the other options. What does this tell us? It tells us that we're not very good at judging what something is worth on its own. We judge by comparison. And once you know this, you'll see it everywhere: phone plans, magazine subscriptions, even apartments. A good agent may show you a slightly worse version of the place she wants you to take.
+Q What is a decoy, according to the speaker?
++ An option meant to influence how others are viewed
+- A product that is sold at a loss
+- An advertisement that gives false information
+- The most popular choice among customers
+! "It isn't there to be chosen. It's there to change how you see the other options".
+Q Why do more people buy the large popcorn after the change?
++ It seems like good value next to the medium.
+- Its price was reduced.
+- The small is no longer available.
+- The medium has sold out.
+! "Suddenly the large looks like a bargain".
+Q What does the speaker say this effect shows about people?
++ They evaluate things in relation to other things.
+- They usually choose the cheapest option.
+- They dislike having too many choices.
+- They remember prices poorly.
+! "We judge by comparison".
+Q Why does the speaker mention an apartment agent?
++ To give another example of the same technique
+- To recommend asking an expert for advice
+- To show that apartments are overpriced
+- To explain where the term comes from
+! El departamento "slightly worse" funciona igual que la bolsa mediana.
+
+@talk 3 | Survivorship bias
+N: During the Second World War, military planners studied bombers returning from missions, and they recorded where the planes had been hit. The wings and the body were full of holes. The engines had hardly any. So the obvious plan was to add armor to the wings and body. A statistician named Abraham Wald pointed out that this was exactly backward. The planes they were looking at were the ones that had made it home. The holes showed where a plane could be hit and still fly. The planes that had been hit in the engine weren't in the sample, because they were at the bottom of the sea. We call this survivorship bias: drawing conclusions from the cases that are left, without asking what happened to the rest. You'll run into it constantly. Someone tells you that three famous founders dropped out of college. Fine. How many people dropped out and didn't become famous? Nobody writes books about them. So whenever the evidence looks unusually neat, ask yourself what's missing from the room.
+Q What is the main purpose of the talk?
++ To explain a common error in reasoning
+- To describe the design of wartime aircraft
+- To praise the achievements of a statistician
+- To discourage students from leaving college
+! Los aviones y los fundadores son ejemplos del sesgo.
+Q Why did the returning planes have few holes in their engines?
++ Planes that were hit there usually did not return.
+- The engines were protected by strong armor.
+- Enemy pilots aimed at the wings.
+- The planners failed to inspect the engines.
+! "The planes that had been hit in the engine weren't in the sample".
+Q Why does the speaker mention people who are not famous?
++ To point out cases that are often ignored
+- To show that college is necessary for success
+- To give examples of successful founders
+- To suggest that famous people are dishonest
+! Son los "aviones caídos" de ese ejemplo: no los vemos.
+Q What does the speaker mean by "what's missing from the room"?
++ Evidence that has not been taken into account
+- Students who are absent from the class
+- Documents that were lost during the war
+- Experts who should have been consulted
+! Metáfora de los datos que no llegaron a la muestra.
+
+@talk 3 | Pidgins and creoles
+N: When people who share no common language have to work together, on a plantation, say, or in a port, they improvise. They develop what linguists call a pidgin: a small vocabulary, very little grammar, and lots of pointing. A pidgin is nobody's first language. It does a job, and that's all. But then something remarkable can happen. Children grow up hearing the pidgin, and what they end up speaking is not a pidgin anymore. It has tenses, it has rules for building complex sentences, it can be used for jokes and poetry. We call that a creole. Where did the extra grammar come from? One famous view holds that it came from the children themselves, from an inborn capacity for language. Others aren't convinced. They point out that adults contributed more than we used to think, and that many features can be traced to the languages those adults spoke at home. What nobody disputes is this: a creole is a full language. To call it "broken" anything is simply bad linguistics.
+Q What is the main difference between a pidgin and a creole?
++ A creole is a complete language with native speakers.
+- A creole has a smaller vocabulary.
+- A pidgin is used mainly by children.
+- A pidgin has more complex grammar.
+! El pidgin "is nobody's first language"; el creole tiene hablantes nativos y gramática completa.
+Q According to the speaker, where do pidgins develop?
++ In places where workers have no shared language
+- In schools where children learn to write
+- In homes where parents speak two languages
+- In countries with a long tradition of poetry
+! Plantaciones y puertos.
+Q What do some researchers say against the famous view?
++ Adults played a larger role than was assumed.
+- Children do not learn language naturally.
+- Creoles have no rules for complex sentences.
+- Pidgins are older than most languages.
+! "Adults contributed more than we used to think".
+Q What is the speaker's attitude toward the word "broken"?
++ It is inaccurate and should not be used for creoles.
+- It is acceptable when describing a pidgin's history.
+- It is preferred by speakers of creoles.
+- It is a useful technical term.
+! "Simply bad linguistics" es un juicio contundente.
+
+@talk 3 | The empty concert hall
+N: Acoustics is a funny science, because the instrument it studies most closely is the human ear. Take concert halls. For decades, engineers measured one thing above all: reverberation time, that is, how long a sound takes to fade. The older halls that musicians love, in Vienna, in Boston, had times of around two seconds. So new halls were designed to match. And some of them were awful. What had gone wrong? The number was right, but it left something out. Those older halls are narrow, shaped rather like a shoebox, and in a narrow room the first echoes reach you from the sides. Your two ears receive slightly different versions of the sound, and that gives the feeling of being wrapped in the music. In a wide, fan-shaped hall, the early echoes come from the ceiling, so both ears hear the same thing. The seats, though, are cheaper to fill, since a fan shape brings more people close to the stage. And there you have the history of the modern concert hall: a quarrel between the ear and the ticket office.
+Q What is the talk mainly about?
++ Why some new concert halls sounded worse than old ones
+- How to measure the length of a musical note
+- Why musicians prefer to perform in Vienna
+- How the human ear is damaged by loud music
+! "Some of them were awful. What had gone wrong?"
+Q What was the problem with relying on reverberation time?
++ It ignored the direction from which echoes arrive.
+- It could not be measured accurately.
+- It was too short in the older halls.
+- It changed when the hall was full.
+! "The number was right, but it left something out": los primeros ecos laterales.
+Q According to the speaker, what is an advantage of fan-shaped halls?
++ They allow more people to sit near the stage.
+- They produce echoes from the sides.
+- They are easier to heat.
+- They make the music last longer.
+! "Brings more people close to the stage".
+Q What does the speaker mean by "a quarrel between the ear and the ticket office"?
++ Good sound and good income may require different designs.
+- Audiences complained about the price of tickets.
+- Engineers and musicians refused to work together.
+- Tickets cost more in halls with good sound.
+! El oído pide salas estrechas; la taquilla, salas anchas.
+
+@lcr 4
+I'd hardly call that a resounding success, would you?
++ Well, they did get half of what they wanted.
+- Sure, I'll call them right away.
+- Yes, congratulations to everyone.
+- I couldn't hear the sound very well.
+! Ironía: "hardly" niega. Quien habla opina que salió mal, y la respuesta matiza sin contradecir del todo.
+@lcr 4
+Far be it from me to interfere, but shouldn't someone tell her?
++ I was hoping you'd volunteer.
+- It's not that far from here.
+- She told me about it too.
+- No, nobody interfered.
+! "Far be it from me to..." = no quisiera entrometerme, pero... La respuesta devuelve la tarea con humor.
+@lcr 4
+Had I realized you were vegetarian, I'd have booked somewhere else.
++ Don't give it a second thought. The salad looks great.
+- Yes, I've read that book as well.
+- You had better realize it soon.
+- Somewhere else would be fine tomorrow.
+! Condicional invertido (= If I had realized). Es una disculpa. "Don't give it a second thought" = no te preocupes.
+@lcr 4
+You wouldn't by any chance be heading toward the station?
++ Hop in. I can drop you on the way.
+- No, there's no chance of rain.
+- The head of the station is on vacation.
+- I would, if I were you.
+! Petición muy indirecta de que lo lleven en coche.
+@lcr 4
+I'm not sure the committee will be able to see past the budget.
++ Then let's lead with the savings.
+- The past budgets are in the cabinet.
+- I can't see them from here either.
+- They passed it last Wednesday.
+! "See past" = ver más allá de. Al comité solo le importará el costo; la respuesta propone cómo enfrentarlo.
+@lcr 4
+It's a wonder this place hasn't been shut down.
++ I know. When was that ceiling last inspected?
+- Yes, it's one of the wonders of the city.
+- They close at ten on weekdays.
+- I wonder what they serve here.
+! "It's a wonder..." = es increíble que... Crítica al mal estado del lugar.
+@lcr 4
+She's nothing if not persistent.
++ Tell me about it. That was her fourth email today.
+- Right, she gives up so easily.
+- No, there's nothing left for her.
+- If not, we can ask someone else.
+! "Nothing if not X" = sumamente X. Parece negativo y es lo contrario.
+@lcr 4
+Let's cross that bridge when we come to it.
++ I'd still feel better with a backup plan.
+- Isn't there a tunnel as well?
+- It's two blocks past the bridge.
+- We came across it by accident.
+! Modismo: ya nos ocuparemos cuando llegue el momento. La respuesta prefiere prever.
+
+@conv 4 | The reference letter
+W: I hate to be a nuisance, Professor, but the fellowship deadline's been brought forward, and I was wondering how the letter was coming along.
+M: Ah. In the sense that I've thought about it a good deal, it's coming along beautifully.
+W: And in the sense of there being a letter?
+M: There, we've some ground to cover. When do they want it?
+W: Thursday. I realize that's asking a lot.
+M: No, no, I said I'd do it. What would help is a page from you on the archive project. I remember that it impressed me; I'm hazier on exactly why.
+W: I'll send you one tonight. With bullet points.
+Q What does the professor admit?
++ He has not started writing the letter.
+- He has forgotten who the student is.
+- He finished the letter some time ago.
+- He never agreed to write the letter.
+! "There, we've some ground to cover" = queda todo por hacer. Lo dice con humor.
+Q Why does the professor ask for a page about the project?
++ He needs to be reminded of the details of her work.
+- He doubts that the project was her own idea.
+- He wants to publish it in the archive.
+- He must send it along with the application.
+! "I'm hazier on exactly why": lo recuerda de forma vaga.
+
+@conv 4 | The apartment viewing
+M: So? You've gone suspiciously quiet.
+W: It's a lovely kitchen. The light's gorgeous.
+M: But.
+W: But she mentioned the neighbors three times without anybody asking.
+M: I took that as her being friendly.
+W: Nobody volunteers that a wall is "really quite thick" unless someone's complained that it isn't.
+M: We could always come back at eleven at night and stand in the stairwell like burglars.
+W: You're joking, but I'd sooner feel ridiculous for ten minutes than sorry for a year.
+Q Why is the woman suspicious?
++ The person showing the apartment brought up a subject unnecessarily.
+- The neighbors complained while they were visiting.
+- The apartment is cheaper than others in the building.
+- The man has not told her what he thinks.
+! Mencionó a los vecinos tres veces sin que nadie preguntara: señal de un problema de ruido.
+Q What does the woman think of the man's suggestion?
++ It is worth doing even though it seems silly.
+- It is too risky to be taken seriously.
+- It shows that he has not been paying attention.
+- It would offend the people in the building.
+! "I'd sooner feel ridiculous for ten minutes than sorry for a year".
+
+@talk 4 | The Ship of Theseus
+N: Here's a puzzle that's been irritating people for about two thousand years. A wooden ship is kept in a harbor as a monument. Whenever a plank rots, it's replaced. Eventually, not one of the original planks is left. Is it the same ship? Most of you, I suspect, want to say yes, since the change was gradual, and nobody could name the day on which it stopped being that ship. Fine. But suppose somebody's been quietly collecting the old planks, and one day reassembles them. Now there are two ships with a decent claim to be the original, and they can't both be, because they're in different places. So which intuition do we give up? One response is that we've been asking a bad question. "Same" does different work in different settings. A museum cares about material, so it'll want the old planks. An insurance company cares about continuity, so it'll want the one in the harbor. Neither is confused. Now, I find that tempting, but notice what it costs. If sameness depends on our purposes, then, presumably, so does yours. And very few people are content to be told that whether they'll wake up tomorrow is a matter of convention.
+Q What is the main purpose of the talk?
++ To explore what it means for something to remain the same over time
+- To describe how ancient ships were preserved
+- To argue that museums should not replace original materials
+- To compare the opinions of philosophers and insurers
+! El barco es el vehículo; el tema es la identidad a través del tiempo.
+Q Why does the speaker introduce the collector of old planks?
++ To make the obvious answer to the puzzle harder to accept
+- To show that the original ship was badly maintained
+- To explain how the ship was moved to a museum
+- To suggest that the puzzle is based on a real event
+! Tras un "yes" fácil, aparecen dos candidatos y uno de los dos criterios tiene que ceder.
+Q What does the speaker say about the museum and the insurance company?
++ Each applies a reasonable standard for its own purposes.
+- Each misunderstands what makes a ship valuable.
+- They would both choose the ship in the harbor.
+- They usually disagree about the cost of repairs.
+! "Neither is confused": uno mira el material y otro la continuidad.
+Q What does the speaker imply in the final sentence?
++ The proposed solution has uncomfortable consequences when applied to people.
+- Most people worry too much about the future.
+- Personal identity is easier to explain than the identity of objects.
+- The audience should not take the puzzle seriously.
+! "Notice what it costs": si la identidad depende de nuestros fines, también la nuestra.
+
+@talk 4 | Regression to the mean
+N: A flight instructor once told a psychologist that praise doesn't work. "When I compliment a cadet on a superb landing," he said, "the next one's usually worse. When I scream at one for a terrible landing, the next one's better. So don't tell me about encouragement." It's a beautiful piece of reasoning, and it's completely wrong. Any landing is partly skill and partly luck. A superb landing generally had luck on its side, and luck, by definition, doesn't hang around. So the next one is likely to be closer to that cadet's average, whatever the instructor says or doesn't say. The same goes, in the other direction, for the terrible one. We call this regression to the mean, and the cruel part is what it does to the teacher. He's been rewarded, statistically, for punishing people, and punished for being kind. Once you've seen it, you'll find it all over the place. The athlete who slumps after appearing on a magazine cover. The town that installs a speed camera after its worst year for accidents and then congratulates itself. I'm not saying that the camera did nothing. I'm saying that the numbers alone can't tell you, not without a comparable town where nobody lifted a finger.
+Q What is the talk mainly about?
++ A statistical effect that is often mistaken for cause and effect
+- The advantages of praising students rather than criticizing them
+- The methods used to train military pilots
+- The influence of luck on professional athletes
+! Todos los ejemplos muestran lo mismo: volver al promedio se confunde con el efecto de una acción.
+Q According to the speaker, why is a superb landing usually followed by a worse one?
++ The unusual luck involved is unlikely to be repeated.
+- The cadet becomes overconfident after being praised.
+- The instructor pays less attention the second time.
+- The conditions become more difficult with each attempt.
+! "Luck, by definition, doesn't hang around".
+Q What does the speaker mean by saying the instructor has been "rewarded for punishing people"?
++ Chance made his harshness appear to be effective.
+- His superiors praised him for being strict.
+- His cadets respected him more when he shouted.
+- He enjoyed criticizing those who failed.
+! La mejora iba a ocurrir de todos modos, pero él la atribuyó a sus gritos.
+Q What would the speaker need in order to judge the speed camera?
++ Information about a similar town that took no action
+- More precise figures from the town's worst year
+- The opinions of drivers who live in the town
+- Proof that the camera was working correctly
+! Un grupo de comparación: "a comparable town where nobody lifted a finger".
+
+@ann 4 | A change to seminar format
+N: Before you go, a word about the second half of the term. Several of you were kind enough to tell me, in the anonymous survey, that the discussions are dominated by the same four people. I'd go further. I counted, and it's three. So from next week you'll each get two cards. When you speak, you hand one in, and when they're gone, you listen, which, I might add, is a skill some of us could stand to brush up on, myself included. Nobody's obliged to use both. But I do keep the leftovers, and I'll be asking for a short written comment for each one, due by the following Monday.
+Q Why is the professor introducing the cards?
++ To distribute participation more evenly
+- To reward the students who speak most often
+- To check who has attended the seminar
+- To shorten the length of the discussions
+! Tres personas acaparan la palabra; las tarjetas la limitan y la reparten.
+Q What happens to a student who does not use both cards?
++ The student must submit something in writing.
+- The student may use them the following week.
+- The student loses points for participation.
+- The student is asked to speak at the end.
+! "I'll be asking for a short written comment for each one".
