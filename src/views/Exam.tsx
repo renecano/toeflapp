@@ -24,8 +24,9 @@ const NAMES: Record<Section, string> = { reading: 'Reading', listening: 'Listeni
 function build(r: Recipe, theta: number, used: Set<string>, cap?: number): Unit[] {
   const out: Unit[] = []
   let q = 0
-  for (const [k, n] of r) for (const x of choose(ITEMS.filter(i => i.kind === k), n, theta, get(), used)) {
-    if (k === 'daily' && cap && q >= cap) break
+  for (const [k, n] of r) for (const x of choose(ITEMS.filter(i => i.kind === k), k === 'daily' && cap ? 99 : n, theta, get(), used)) {
+    // Los textos cotidianos traen 2 o 3 preguntas: se eligen para sumar justo el total del examen.
+    if (k === 'daily' && cap && (q + x.qs.length > cap || cap - q - x.qs.length === 1)) continue
     if (k === 'daily') q += x.qs.length
     used.add(x.id); out.push({ t: 'item', x })
   }

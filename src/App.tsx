@@ -38,6 +38,6 @@ export default function App() {
     <header className="site"><a className="brand" href="#/">Onda Corta</a><nav aria-label="Principal">{NAV.map(([to, t]) => <a key={to} href={`#${to}`} aria-current={here === to ? 'page' : undefined}>{t}</a>)}</nav>
       <span className="run">{run > 0 && <span className="num">{run} {run === 1 ? 'día' : 'días'}</span>}<a href="#/ajustes">Ajustes</a></span></header>
     {view}
-    {won.length > 0 && <div className="toast" role="status"><div><p><b>Llegó una tarjeta QSL.</b> Te confirmaron desde {won[0].place}.</p><ul className="cards one"><QslCard q={won[0]} date={s.cards[won[0].id] ?? iso()} /></ul><button className="btn main" onClick={() => setWon(won.slice(1))}>Guardarla</button></div></div>}
+    {won.length > 0 && a === '' && <div className="toast" role="status"><div><p><b>Llegó una tarjeta QSL.</b> Te confirmaron desde {won[0].place}.</p><ul className="cards one"><QslCard q={won[0]} date={s.cards[won[0].id] ?? iso()} /></ul><button className="btn main" onClick={() => setWon(won.slice(1))}>Guardarla</button></div></div>}
   </>
 }
