@@ -11,7 +11,7 @@ App web para preparar el TOEFL iBT (formato vigente desde enero de 2026) con exp
 - **Simulacros** completos (50, 47, 12 y 11 preguntas, con módulos adaptativos), cortos o por sección.
 - **Tarjetas QSL** que se ganan con constancia y enseñan expresiones de distintos países.
 
-El progreso se guarda en `localStorage`; no hay servidor ni cuentas. Se puede exportar e importar en Ajustes.
+El progreso se guarda en `localStorage`; no hay cuentas. El único código de servidor es `api/review.ts`, la corrección de textos con IA. Se puede exportar e importar en Ajustes.
 
 ## Desarrollo
 
@@ -39,6 +39,10 @@ Las voces son de [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache
 
 - El nivel y los resultados de los simulacros son estimaciones de la app, no puntajes de ETS.
 - La transcripción de voz depende del navegador (Chrome, Edge y Safari). Sin ella, te grabas, te escuchas y te calificas con la rúbrica.
-- La revisión de textos es automática y basada en reglas: detecta errores típicos, no todos.
+- La revisión inmediata de textos usa reglas: detecta errores típicos, no todos. La corrección con IA es opcional y también puede equivocarse.
+
+## Corrección con IA
+
+`api/review.ts` llama a Vercel AI Gateway con el token OIDC del proyecto, sin claves guardadas. Usa modelos del plan gratuito (5 USD de crédito al mes). Si el crédito se acaba, la app sigue funcionando sin esa corrección. **Si algún día se compra crédito, el gasto deja de tener ese tope**: antes hay que poner un presupuesto en AI Gateway, porque la app es pública. Los límites por persona viven en memoria y solo frenan el abuso casual.
 
 TOEFL y TOEFL iBT son marcas registradas de ETS. Este proyecto no está afiliado a ETS.

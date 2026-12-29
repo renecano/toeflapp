@@ -9,6 +9,8 @@ import { review } from '../lib/check'
 import { Frame, Timer } from '../ui/bits'
 import { ClozeTask, ItemTask, Rubric, SentenceTask, SpeakingTask, WritingTaskView } from '../ui/tasks'
 import type { Result } from '../ui/tasks'
+import { AskAi } from '../ui/AiReview'
+import type { AiReview } from '../lib/grader'
 import { saveWriting } from './Session'
 
 type Unit = { t: 'item'; x: Item } | { t: 'sentence'; x: Sentence } | { t: 'writing'; x: WritingTask } | { t: 'speaking'; x: SpeakingSet }
@@ -33,7 +35,7 @@ function build(r: Recipe, theta: number, used: Set<string>, cap?: number): Unit[
   return out
 }
 interface Stage { sec: Section; name: string; units: Unit[]; secs?: number; branch?: boolean }
-type Text = { t: WritingTask; text: string; score: number }
+type Text = { t: WritingTask; text: string; score: number; ai?: AiReview }
 
 export function Exam() {
   const s = useStore()
@@ -99,7 +101,7 @@ function Run({ full, secs, onExit }: { full: boolean; secs: Section[]; onExit: (
       if (k === 'writing') { const b = res.writing ?? [], p = b.filter(r => r.ok).length / Math.max(1, b.length), t = texts.reduce((a, x) => a + x.score / 5, 0) / Math.max(1, texts.length); out.writing = half(1 + 5 * (p * 0.5 + t * 0.5)); rateScore('writing', p * 2.5 + t * 2.5) }
       if (k === 'speaking') { const a = spoken.map(x => x.reduce((c, d) => c + d, 0) / Math.max(1, x.length)), m = a.length ? a.reduce((c, d) => c + d, 0) / a.length : 0; out.speaking = half(1 + m); rateScore('speaking', m) }
     }
-    texts.forEach(t => saveWriting(t.t.id, t.text, t.score))
+    texts.forEach(t => saveWriting(t.t.id, t.text, t.score, t.ai))
     set(s => ({ mocks: [{ at: iso(), full, scores: out }, ...s.mocks], spoken: s.spoken + spoken.flat().length }))
     markDone('simulacro'); saved.current = true; setFinal(out); scrollTo(0, 0)
   }
@@ -115,7 +117,7 @@ function Run({ full, secs, onExit }: { full: boolean; secs: Section[]; onExit: (
   if (!st) return <Frame title="Antes del resultado" back={null}>
     {texts.length > 0 && <p>Lee lo que escribiste, compáralo con el modelo y ponle una nota. La que viene marcada es una sugerencia automática.</p>}
     {texts.map((t, k) => <section key={k} className="split"><div><h2>{t.t.title}</h2><div className="sheet mine" lang="en">{t.text ? t.text.split('\n').map((l, i) => <p key={i}>{l || '\u00a0'}</p>) : <p>Sin respuesta.</p>}</div><details className="script"><summary>Respuesta modelo</summary><div lang="en">{t.t.model.split('\n').map((l, i) => <p key={i}>{l || '\u00a0'}</p>)}</div></details></div>
-      <div className="ask">{review(t.text, t.t.kind).hits.length > 0 && <ul className="hits">{review(t.text, t.t.kind).hits.map(h => <li key={h.tip}><mark lang="en">{h.found}</mark> {h.tip}</li>)}</ul>}<Rubric kind={t.t.kind} value={t.score} onPick={n => setTexts(a => a.map((x, j) => j === k ? { ...x, score: n } : x))} /></div></section>)}
+      <div className="ask">{review(t.text, t.t.kind).hits.length > 0 && <ul className="hits">{review(t.text, t.t.kind).hits.map(h => <li key={h.tip}><mark lang="en">{h.found}</mark> {h.tip}</li>)}</ul>}<AskAi t={t.t} text={t.text} onReview={r => setTexts(a => a.map((x, j) => j === k ? { ...x, ai: r, score: r.score } : x))} /><Rubric kind={t.t.kind} value={t.score} onPick={n => setTexts(a => a.map((x, j) => j === k ? { ...x, score: n } : x))} /></div></section>)}
     <button className="btn main" onClick={finish}>Ver el resultado</button></Frame>
   if (!go) return <Frame title={`${title}${st.name ? `: ${st.name}` : ''}`} back={null}>
     <p>{st.name === 'Módulo 2' ? 'La dificultad de este módulo depende de cómo te fue en el anterior. No puedes volver al primero.' : st.sec === 'listening' ? 'Cada audio suena una vez. Ten papel a la mano para tomar notas.' : st.sec === 'speaking' ? 'Busca un lugar donde puedas hablar en voz alta.' : 'Cuando empieces, el reloj no se detiene.'}</p>

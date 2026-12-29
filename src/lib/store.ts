@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import type { Section } from '../content/parse'
+import type { AiReview } from './grader'
 
 export interface Skill { v: number; n: number }
 export interface Srs { box: number; due: number; lapses: number }
@@ -19,7 +20,7 @@ export interface State {
   days: Record<string, { min: number; done: string[] }>
   plan: { day: string; steps: Step[] } | null
   mocks: Mock[]
-  writings: { task: string; at: string; text: string; score: number }[]
+  writings: { task: string; at: string; text: string; score: number; ai?: AiReview }[]
   spoken: number
   cards: Record<string, string>
   sfx: boolean; theme: 'auto' | 'dia' | 'noche'

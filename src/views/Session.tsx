@@ -8,13 +8,14 @@ import { sfx } from '../lib/sound'
 import { Frame, Pips } from '../ui/bits'
 import { ClozeTask, ItemTask, SentenceTask, SpeakingTask, WritingTaskView } from '../ui/tasks'
 import type { Result } from '../ui/tasks'
+import type { AiReview } from '../lib/grader'
 
 type Unit = { t: 'item'; x: Item } | { t: 'sentence'; x: Sentence } | { t: 'writing'; x: WritingTask } | { t: 'speaking'; x: SpeakingSet }
 const load = (k: Kind): Unit[] => k === 'sentence' ? pickSentences().map(x => ({ t: 'sentence', x })) : k === 'email' || k === 'disc' ? [{ t: 'writing', x: pickWriting(k) }]
   : k === 'rep' || k === 'int' ? [{ t: 'speaking', x: pickSpeaking(k) }] : pickItems(k).map(x => ({ t: 'item', x }))
 
-export function saveWriting(id: string, text: string, score: number) {
-  if (text.trim()) set(s => ({ writings: [{ task: id, at: iso(), text, score }, ...s.writings].slice(0, 60) }))
+export function saveWriting(id: string, text: string, score: number, ai?: AiReview) {
+  if (text.trim()) set(s => ({ writings: [{ task: id, at: iso(), text, score, ...(ai && { ai }) }, ...s.writings].slice(0, 60) }))
 }
 export function Session({ kind }: { kind: Kind }) {
   const [units, setUnits] = useState(() => load(kind)), [i, setI] = useState(0), [ok, setOk] = useState([0, 0])
@@ -31,7 +32,7 @@ export function Session({ kind }: { kind: Kind }) {
   return <Frame title={info.en} sub={info.es} right={units.length > 1 ? <Pips n={units.length} i={i} /> : undefined}><div key={u.x.id + i} className={`task ${kind}`}>
     {u.t === 'item' && (u.x.kind === 'cw' ? <ClozeTask item={u.x} onDone={done} /> : <ItemTask item={u.x} onDone={done} />)}
     {u.t === 'sentence' && <SentenceTask s={u.x} onDone={done} last={i + 1 === units.length} />}
-    {u.t === 'writing' && <WritingTaskView t={u.x} onDone={(n, text) => { saveWriting(u.x.id, text, n); if (text.trim()) rateScore('writing', n); step() }} />}
+    {u.t === 'writing' && <WritingTaskView t={u.x} onDone={(n, text, ai) => { saveWriting(u.x.id, text, n, ai); if (text.trim()) rateScore('writing', n); step() }} />}
     {u.t === 'speaking' && <SpeakingTask set={u.x} onDone={a => { rateScore('speaking', a.reduce((x, y) => x + y, 0) / a.length); set(s => ({ spoken: s.spoken + a.length })); step() }} />}
   </div></Frame>
 }

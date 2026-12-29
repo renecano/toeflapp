@@ -8,6 +8,8 @@ import { RUBRIC, review } from '../lib/check'
 import { compare, listen } from '../lib/speech'
 import type { Take } from '../lib/speech'
 import { Choice, Player, Timer } from './bits'
+import { AskAi } from './AiReview'
+import type { AiReview } from '../lib/grader'
 
 export type Result = Answer & { qid?: string }
 interface P { exam?: boolean; onDone: (r: Result[]) => void }
@@ -106,7 +108,8 @@ export function WritingPrompt({ t }: { t: WritingTask }) {
       : <><p className="who">{t.prof}</p><p>{t.prompt}</p>{t.posts.map(p => <div className="post" key={p.name}><b>{p.name}</b><p>{p.text}</p></div>)}</>}
   </div>
 }
-export function WritingTaskView({ t, exam, onDone }: { t: WritingTask; exam?: boolean; onDone: (score: number, text: string) => void }) {
+export function WritingTaskView({ t, exam, onDone }: { t: WritingTask; exam?: boolean; onDone: (score: number, text: string, ai?: AiReview) => void }) {
+  const [ai, setAi] = useState<AiReview>()
   const [text, setText] = useState(''), [phase, setPhase] = useState<'ready' | 'write' | 'check'>(exam ? 'write' : 'ready'), [score, setScore] = useState(0)
   const rep = useMemo(() => review(text, t.kind), [text, t])
   const secs = t.kind === 'email' ? 420 : 600
@@ -119,9 +122,10 @@ export function WritingTaskView({ t, exam, onDone }: { t: WritingTask; exam?: bo
         <p className="facts"><span><b className="num">{rep.words}</b> palabras</span><span><b className="num">{rep.sentences}</b> oraciones</span><span><b className="num">{rep.avg}</b> palabras por oración</span></p>
         <p>{rep.links.length ? <>Conectores que usaste: <em lang="en">{rep.links.join(', ')}</em>.</> : 'No detecté conectores. Une al menos dos ideas con although, because o for example.'}</p>
         {rep.hits.length > 0 ? <ul className="hits">{rep.hits.map(h => <li key={h.tip}><mark lang="en">{h.found}</mark> {h.tip}</li>)}</ul> : rep.words > 30 && <p>No encontré errores típicos del español. Eso no significa que no haya otros: compara con el modelo.</p>}
+        <AskAi t={t} text={text} onReview={r => { setAi(r); setScore(r.score) }} />
         <Rubric kind={t.kind} value={score} onPick={setScore} />
-        <p className="tip">Marqué un {rep.score} según extensión, conectores y errores. Es una guía automática; tu lectura cuenta más.</p>
-        <button className="btn main" onClick={() => onDone(score, text)}>Guardar y terminar</button></div>
+        <p className="tip">{ai ? `Marqué el ${ai.score} que propuso la IA. Puedes cambiarlo.` : `Marqué un ${rep.score} según extensión, conectores y errores. Es una guía automática; tu lectura cuenta más.`}</p>
+        <button className="btn main" onClick={() => onDone(score, text, ai)}>Guardar y terminar</button></div>
     </div>)
   return (
     <div className="split">
