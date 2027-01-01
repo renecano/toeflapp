@@ -1,0 +1,76 @@
+be|was / were|been|ser, estar
+become|became|become|convertirse en
+begin|began|begun|empezar
+break|broke|broken|romper
+bring|brought|brought|traer
+build|built|built|construir
+buy|bought|bought|comprar
+catch|caught|caught|atrapar
+choose|chose|chosen|elegir
+come|came|come|venir
+cost|cost|cost|costar
+cut|cut|cut|cortar
+deal|dealt|dealt|tratar con
+do|did|done|hacer
+draw|drew|drawn|dibujar
+drink|drank|drunk|beber
+drive|drove|driven|manejar
+eat|ate|eaten|comer
+fall|fell|fallen|caer
+feel|felt|felt|sentir
+fight|fought|fought|pelear
+find|found|found|encontrar
+fly|flew|flown|volar
+forget|forgot|forgotten|olvidar
+freeze|froze|frozen|congelar
+get|got|gotten / got|obtener, llegar a
+give|gave|given|dar
+go|went|gone|ir
+grow|grew|grown|crecer
+have|had|had|tener, haber
+hear|heard|heard|oír
+hide|hid|hidden|esconder
+hold|held|held|sostener
+keep|kept|kept|conservar
+know|knew|known|saber, conocer
+lead|led|led|dirigir
+learn|learned|learned / learnt|aprender
+leave|left|left|irse, dejar
+lend|lent|lent|prestar
+let|let|let|permitir
+lose|lost|lost|perder
+make|made|made|hacer, fabricar
+mean|meant|meant|significar
+meet|met|met|conocer, reunirse
+pay|paid|paid|pagar
+put|put|put|poner
+read|read|read|leer
+ride|rode|ridden|montar
+ring|rang|rung|sonar
+rise|rose|risen|subir, elevarse
+run|ran|run|correr
+say|said|said|decir
+see|saw|seen|ver
+seek|sought|sought|buscar
+sell|sold|sold|vender
+send|sent|sent|enviar
+shake|shook|shaken|sacudir
+show|showed|shown / showed|mostrar
+sing|sang|sung|cantar
+sleep|slept|slept|dormir
+speak|spoke|spoken|hablar
+spend|spent|spent|gastar, pasar tiempo
+spread|spread|spread|extender
+stand|stood|stood|estar de pie
+steal|stole|stolen|robar
+swim|swam|swum|nadar
+take|took|taken|tomar
+teach|taught|taught|enseñar
+tell|told|told|contar, decir
+think|thought|thought|pensar
+throw|threw|thrown|lanzar
+understand|understood|understood|entender
+wake|woke|woken|despertar
+wear|wore|worn|llevar puesto
+win|won|won|ganar
+write|wrote|written|escribir

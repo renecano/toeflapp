@@ -1,12 +1,14 @@
-/** Recorridos completos en un navegador real. Uso: BASE=http://localhost:4173/ npx tsx scripts/e2e.ts <carpeta de playwright> <principiante|experto|simulacro|vistas> */
+/** Recorridos completos en un navegador real. Uso: BASE=http://localhost:4173/ npx tsx scripts/e2e.ts <carpeta de playwright> <principiante|experto|simulacro|vistas|juegos> */
 import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
-import { cloze, parseItems, parseLessons, parsePlacement, parseSentences } from '../src/content/parse.ts'
+import { addLessonNotes, cloze, parseHunt, parseItems, parseLessons, parsePairs, parsePlacement, parseRadio, parseSentences, parseSpeaking, parseVerbs, parseVocab } from '../src/content/parse.ts'
 const { chromium } = createRequire(process.argv[2] + '/')('playwright')
 const rd = (f: string) => readFileSync(new URL(`../src/content/${f}.txt`, import.meta.url), 'utf8')
 const items = [...parseItems(rd('reading')), ...parseItems(rd('listening'))], sents = parseSentences(rd('sentences'))
 const right = new Map<string, string>()
-for (const q of [...items.flatMap(i => i.qs), ...parsePlacement(rd('placement')).map(p => p.q), ...['lessons0', 'lessons1', 'lessons2', 'lessons3'].flatMap(f => parseLessons(rd(f)).flatMap(l => l.qs))]) right.set([...q.opts].sort().join('|'), q.opts[0])
+const lessons = ['lessons0', 'lessons1', 'lessons2', 'lessons3'].flatMap(f => parseLessons(rd(f))); addLessonNotes(lessons, rd('deep-lessons'))
+const radio = parseRadio(rd('radio'))
+for (const q of [...radio.flatMap(e => e.scenes).flatMap(x => x.qs), ...lessons.flatMap(l => l.qs.map(q => q.twin!)), ...items.flatMap(i => i.qs), ...parsePlacement(rd('placement')).map(p => p.q), ...lessons.flatMap(l => l.qs)]) right.set([...q.opts].sort().join('|'), q.opts[0])
 const mode = process.argv[3], U = process.env.BASE ?? 'http://localhost:4173/', out = process.env.OUT ?? '/tmp/t'
 const b = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] })
 const errs: string[] = []
@@ -32,7 +34,12 @@ async function step(p: any, know: boolean): Promise<boolean> {
   if (await p.locator('.opts button').count()) {
     const o: string[] = (await p.locator('.opts button span').allInnerTexts()), a = right.get([...o].sort().join('|'))
     if (!a) throw new Error('sin respuesta: ' + o.join('|'))
-    await p.locator('.opts button').nth(know ? o.indexOf(a) : 0).click(); count.mc++; await p.click('.choice .after .btn'); return true
+    count.mc++
+    // Sin saber: falla dos veces, para recorrer la pista y la explicación completa.
+    const wrong = o.map((_, i) => i).filter(i => o[i] !== a), go = p.locator('.choice > .after > .btn')
+    if (know) await p.locator('.opts button').nth(o.indexOf(a)).click()
+    else for (const i of wrong.slice(0, 2)) if (!(await go.count())) { await p.locator('.opts button').nth(i).click(); await p.waitForTimeout(30) }
+    await go.click(); return true
   }
   return false
 }
@@ -63,14 +70,30 @@ if (mode === 'vistas') {
   const base = { v: 1, name: 'René', goal: 6, exam: '2027-02-20', minutes: 45, started: '2026-12-01' }
   for (const [w, h, theme, tag] of [[1280, 860, 'dia', 'd'], [360, 760, 'noche', 'm']] as const) {
     const p = await page(w, h, { ...base, theme })
-    for (const r of ['/', '/curso', '/leccion/participio', '/practica', '/t/cw', '/t/acad', '/t/daily', '/t/talk', '/t/sentence', '/t/disc', '/t/rep', '/palabras', '/palabras/repaso', '/interferencias', '/simulacro', '/bitacora', '/ajustes']) {
+    for (const r of ['/', '/juegos', '/juegos/caza', '/juegos/verbos', '/juegos/parejas', '/juegos/oido', '/juegos/dictado', '/radionovela', '/radionovela/1', '/curso', '/leccion/participio', '/practica', '/t/cw', '/t/acad', '/t/daily', '/t/talk', '/t/sentence', '/t/disc', '/t/rep', '/palabras', '/palabras/repaso', '/interferencias', '/simulacro', '/bitacora', '/ajustes']) {
       await p.goto(U + '#' + r); await p.waitForTimeout(250); await p.screenshot({ path: `${out}/${tag}${r.replaceAll('/', '_')}.png` })
       const o = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (o > 0) errs.push(`desborde ${tag} ${r} ${o}`)
     }
   }
   const p = await page(1280, 860, base)
   await p.goto(U + '#/palabras/repaso'); while (!(await p.locator('.recall input').count())) await p.click('text=La tengo'); await p.fill('.recall input', 'zzz'); await p.keyboard.press('Enter'); await p.waitForTimeout(200); await p.screenshot({ path: `${out}/palabra-no.png` }); await p.keyboard.press('Enter')
-  await p.goto(U + '#/leccion/ser'); await p.click('text=Ponerla a prueba'); for (let i = 0; i < 5; i++) await step(p, i > 1); await p.waitForTimeout(200); await p.screenshot({ path: `${out}/leccion-fin.png` })
+  await p.goto(U + '#/leccion/ser'); await p.click('text=Ponerla a prueba'); for (let i = 0; i < 7; i++) await step(p, i > 1); if (!(await p.locator('.finish').count())) errs.push('la lección no cerró tras repetir lo fallado'); await p.waitForTimeout(200); await p.screenshot({ path: `${out}/leccion-fin.png` })
   const s = await st(p); console.log('errores guardados', Object.keys(s.errors).length, 'lecciones', JSON.stringify(s.lessons))
+}
+if (mode === 'juegos') {
+  const p = await page(1280, 860, { v: 1, name: 'René', goal: 6, exam: '', minutes: 30, started: '2026-12-01' })
+  const hunt = parseHunt(rd('hunt')), verbs = parseVerbs(rd('verbs')), words = parseVocab(rd('vocab')).words, lines = new Map(parseSpeaking(rd('speaking')).flatMap(s => s.lines).map(l => [l.id.replace('.', '-'), l.text])), pairs = new Map(parsePairs(rd('games')).flatMap(g => g.pairs).flat().map(x => [x.id, x.text]))
+  await p.evaluate(() => { const w = window as unknown as { last: string }; const A = window.Audio; window.Audio = function (u: string) { w.last = u; return new A(u) } as unknown as typeof Audio })
+  const last = async () => (await p.evaluate(() => (window as unknown as { last: string }).last)).split('/').pop()!.replace('.mp3', ''), over = async () => !!(await p.locator('.finish').count())
+  const play = async (id: string, turn: (n: number) => Promise<void>) => { await p.evaluate(h => { location.hash = h }, `/juegos/${id}`); await p.waitForTimeout(200); let n = 0; for (; n < 80 && !(await over()); n++) { await turn(n); await p.waitForTimeout(30) } console.log(id, 'turnos', n, await p.locator('.score').innerText()); if (!(await over())) errs.push(`${id} no termina`) }
+  const next = () => p.locator('.game .after > .btn').click()
+  await play('caza', async n => { const t = (await p.locator('.prey button').allInnerTexts()).join(' ').replace(/\s+/g, ' ').trim(), bad = hunt.find(h => h.bad.replaceAll('*', '') === t)
+    if (n === 1 || !bad && n === 2) await (bad ? p.click('text=Está limpia') : p.locator('.prey button').first().click()); else if (bad) { const at = bad.bad.slice(0, bad.bad.indexOf('*')).split(' ').filter(Boolean).length; await p.locator('.prey button').nth(at).click() } else await p.click('text=Está limpia'); await next() })
+  await play('oido', async n => { const t = pairs.get(await last())!, o = await p.locator('.duel b').allInnerTexts(); await p.locator('.duel button').nth(n === 0 ? 1 - o.indexOf(t) : o.indexOf(t)).click(); await next() })
+  await play('dictado', async n => { const t = lines.get(await last())!; if (n === 0) { await p.fill('textarea', 'the'); await p.keyboard.press('Enter') } await p.fill('textarea', t); await p.keyboard.press('Enter'); await p.waitForTimeout(40); await next() })
+  await play('parejas', async () => { const a = p.locator('.match > div').first().locator('button:not(:disabled)').first(), t = await a.innerText(); await a.click(); const es = words.filter(x => x.w === t).map(x => x.es); await p.locator('.match > div').nth(1).locator('button', { hasText: es[0] }).first().click() })
+  await play('verbos', async n => { const t = await p.locator('.wordbig').innerText(), k = verbs.find(x => x.base === t)!; await p.locator('.forms input').nth(0).fill(n === 0 ? 'x' : k.past.split('/')[0].trim()); await p.locator('.forms input').nth(1).fill(k.part.split('/')[0].trim()); await next(); await next() })
+  for (const e of radio) { await p.evaluate(h => { location.hash = h }, `/radionovela/${e.n}`); await p.waitForTimeout(150); let n = 0; for (; n < 60 && !(await over()); n++) { const s = p.locator('.hear .row .btn.main'); if (await s.count()) await s.click(); else await step(p, n !== 1); await p.waitForTimeout(25) } if (!(await over())) errs.push(`episodio ${e.n} no termina`) }
+  const s = await st(p); console.log('watts', s.watts, JSON.stringify(s.best), JSON.stringify(s.radio), JSON.stringify(s.today))
 }
 console.log(mode, 'errores de consola', errs); await b.close(); if (errs.length) process.exit(1)

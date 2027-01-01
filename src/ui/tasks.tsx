@@ -3,6 +3,8 @@ import { cloze } from '../content/parse'
 import type { Item, Sentence, SpeakingSet, WritingTask } from '../content/parse'
 import { shuffle } from '../lib/study'
 import type { Answer } from '../lib/rating'
+import { score } from '../lib/play'
+import { Grillo } from './Grillo'
 import { playOnce, sfx, stopAudio } from '../lib/sound'
 import { RUBRIC, review } from '../lib/check'
 import { compare, listen } from '../lib/speech'
@@ -18,27 +20,42 @@ interface P { exam?: boolean; onDone: (r: Result[]) => void }
 export function ClozeTask({ item, exam, onDone, report }: P & { item: Item; report?: (r: Result[]) => void }) {
   const toks = useMemo(() => cloze(item.body), [item])
   const gaps = toks.filter(t => 'missing' in t)
-  const [val, setVal] = useState<string[]>(() => gaps.map(() => '')), [done, setDone] = useState(false)
+  const [val, setVal] = useState<string[]>(() => gaps.map(() => '')), [turn, setTurn] = useState(0), [fixed, setFixed] = useState<boolean[]>([]), [first, setFirst] = useState<Result[]>([])
   const refs = useRef<(HTMLInputElement | null)[]>([])
   const good = (n: number) => val[n].toLowerCase() === gaps[n].missing.toLowerCase()
-  const res = () => gaps.map((_, n) => ({ ok: good(n), level: item.level, guess: 0.08 }))
+  const res = (): Result[] => gaps.map((_, n) => ({ ok: good(n), level: item.level, guess: 0.08 }))
   useEffect(() => { report?.(res()) }) // en simulacro, conserva lo escrito si se acaba el tiempo
-  const finish = () => { if (exam || done) return onDone(res()); setDone(true); sfx(gaps.every((_, n) => good(n)) ? 'ok' : 'no') }
+  const all = gaps.every((_, n) => good(n)), done = turn > 0 && fixed.every(Boolean)
+  // Vuelta 0: a ciegas. Vuelta 1: pista con la primera letra. Vuelta 2 en adelante: se ve la palabra y hay que escribirla.
+  const finish = () => {
+    if (exam) return onDone(res())
+    if (done) return onDone(first)
+    const now = gaps.map((_, n) => good(n))
+    if (turn === 0) { setFirst(res()); score(all) } else if (all) score(true, true)
+    sfx(all ? 'ok' : 'no'); setFixed(now); setTurn(turn + 1)
+    setVal(val.map((v, n) => (now[n] ? v : turn === 0 && gaps[n].missing.length > 1 ? gaps[n].missing[0] : '')))
+    const k = now.indexOf(false); if (k >= 0) setTimeout(() => refs.current[k]?.focus(), 30)
+  }
+  const hits = first.filter(r => r.ok).length, left = fixed.filter(x => !x).length
   return (
     <form className="clozebox" onSubmit={e => { e.preventDefault(); finish() }}>
       <p className="cloze" lang="en">
         {toks.map((t, i) => 'text' in t ? <span key={i}>{t.text}</span> : (
-          <span key={i} className={`gap ${done ? (good(t.n) ? 'right' : 'wrong') : ''}`}>{t.shown}
-            <input ref={e => { refs.current[t.n] = e }} value={val[t.n]} maxLength={t.missing.length} readOnly={done} style={{ width: `calc(${t.missing.length} * var(--cell))` }}
+          <span key={i} className={`gap ${turn ? (fixed[t.n] ? 'right' : 'wrong') : ''}`}>{t.shown}
+            <input ref={e => { refs.current[t.n] = e }} value={val[t.n]} maxLength={t.missing.length} readOnly={turn > 0 && fixed[t.n]} style={{ width: `calc(${t.missing.length} * var(--cell))` }}
               autoCapitalize="none" autoComplete="off" autoCorrect="off" spellCheck={false} aria-label={`Hueco ${t.n + 1}: ${t.shown}, faltan ${t.missing.length} letras`}
-              onChange={e => { const v = e.target.value.replace(/[^a-z]/gi, ''); setVal(o => o.map((x, k) => (k === t.n ? v : x))); if (v.length === t.missing.length) refs.current[t.n + 1]?.focus() }}
+              onChange={e => { const v = e.target.value.replace(/[^a-z]/gi, ''); setVal(o => o.map((x, k) => (k === t.n ? v : x))); if (v.length === t.missing.length) { let k = t.n + 1; while (turn && fixed[k]) k++; refs.current[k]?.focus() } }}
               onKeyDown={e => { if (e.key === 'Backspace' && !val[t.n]) refs.current[t.n - 1]?.focus() }} />
-            {done && !good(t.n) && <ins>{t.shown}{t.missing}</ins>}{t.post}</span>
+            {turn > 1 && !fixed[t.n] && <ins>{t.shown}{t.missing}</ins>}{t.post}</span>
         ))}
       </p>
-      <div className="after">
-        {done && <p className="why"><b>{gaps.filter((_, n) => good(n)).length} de {gaps.length}.</b> Relee los que fallaste y decide si fue la palabra o la terminación: plural, pasado, adverbio.</p>}
-        <button className="btn main">{exam ? 'Siguiente' : done ? 'Terminar' : 'Revisar'}</button>
+      <div className="after" aria-live="polite">
+        {turn > 0 && <div className={`coach ${done ? 'good' : turn > 1 ? 'bad' : 'nudge'}`}><Grillo mood={done ? 'feliz' : turn > 1 ? 'ups' : 'piensa'} size={76} /><div>
+          <p className="lead2">{done ? (hits === gaps.length ? 'Los diez a la primera.' : `Completo. A la primera salieron ${hits} de ${gaps.length}.`) : `${hits} de ${gaps.length} a la primera. ${left === 1 ? 'Falta uno.' : `Faltan ${left}.`}`}</p>
+          {!done && turn === 1 && <p>Te dejé la primera letra que falta. Pregúntate qué tipo de palabra cabe ahí: verbo, sustantivo o conector. Luego revisa la terminación: plural, pasado, adverbio.</p>}
+          {!done && turn > 1 && <p>Ya puedes ver la palabra. Escríbela completa: la mano también aprende. Fíjate en {gaps.filter((_, n) => !fixed[n]).slice(0, 3).map((g, i) => <span key={g.n}>{i > 0 && ', '}<b lang="en">{g.shown}{g.missing}</b></span>)}.</p>}
+          {done && hits < gaps.length && <p>Estas te costaron: {gaps.filter((_, n) => !first[n]?.ok).map((g, i) => <span key={g.n}>{i > 0 && ', '}<b lang="en">{g.shown}{g.missing}</b></span>)}. Léelas otra vez dentro del párrafo antes de seguir.</p>}</div></div>}
+        <button className="btn main">{exam ? 'Siguiente' : done ? 'Terminar' : turn ? 'Revisar de nuevo' : 'Revisar'}</button>
       </div>
     </form>
   )
@@ -52,7 +69,7 @@ const Sheet = ({ item }: { item: Item }) => {
 export const Transcript = ({ item }: { item: Item }) => (
   <details className="script"><summary>Leer lo que se dijo</summary><div lang="en">{item.body.split('\n').map((l, i) => <p key={i}>{item.kind === 'conv' ? <><b>{l[0] === 'W' ? 'Woman' : 'Man'}</b> {l.slice(3)}</> : l.replace(/^N: /, '')}</p>)}</div></details>
 )
-export function ItemTask({ item, exam, onDone, only }: P & { item: Item; only?: number[] }) {
+export function ItemTask({ item, exam, onDone, only, again }: P & { item: Item; only?: number[]; again?: boolean }) {
   const qs = only ? only.map(i => item.qs[i]) : item.qs
   const [i, setI] = useState(0), [res, setRes] = useState<Result[]>([]), [heard, setHeard] = useState(false)
   const audio = item.kind === 'lcr' || item.kind === 'conv' || item.kind === 'ann' || item.kind === 'talk'
@@ -60,7 +77,7 @@ export function ItemTask({ item, exam, onDone, only }: P & { item: Item; only?: 
     const r = [...res, { ok, level: item.level, guess: 0.25, qid: qs[i].id }]
     if (i + 1 < qs.length) { setRes(r); setI(i + 1) } else onDone(r)
   }
-  const quiz = <>{qs.length > 1 && <p className="count">Pregunta {i + 1} de {qs.length}</p>}<Choice key={qs[i].id} q={qs[i]} exam={exam} onNext={next} last={!exam && i + 1 === qs.length} /></>
+  const quiz = <>{qs.length > 1 && <p className="count">Pregunta {i + 1} de {qs.length}</p>}<Choice key={qs[i].id} q={qs[i]} exam={exam} onNext={next} ctx={{ item }} again={again} /></>
   if (!audio) return <div className="split"><Sheet item={item} /><div className="ask">{quiz}</div></div>
   return (
     <div className="hear">
@@ -73,24 +90,37 @@ export function ItemTask({ item, exam, onDone, only }: P & { item: Item; only?: 
 }
 
 /* ---------- Build a Sentence ---------- */
-export function SentenceTask({ s, exam, onDone, last }: P & { s: Sentence; last?: boolean }) {
+export function SentenceTask({ s, exam, onDone, again }: P & { s: Sentence; again?: boolean }) {
   const pool = useMemo(() => shuffle([...s.chunks, ...(s.extra ? [s.extra] : [])]).map((t, i) => ({ t: t === s.chunks[0] && !/^I\b/.test(t) ? t[0].toLowerCase() + t.slice(1) : t, i })), [s])
-  const [put, setPut] = useState<number[]>([]), [done, setDone] = useState(false)
-  const said = put.map(i => pool[i].t).join(' ').toLowerCase()
+  const [put, setPut] = useState<number[]>([]), [st, setSt] = useState<'ask' | 'ok' | 'no'>('ask'), [miss, setMiss] = useState(0)
+  const words = put.map(i => pool[i].t), said = words.join(' ').toLowerCase(), done = st !== 'ask'
   const ok = [s.chunks.join(' '), ...s.alts].some(a => a.toLowerCase() === said)
-  const finish = () => { if (exam || done) return onDone([{ ok, level: s.level, guess: 0.05 }]); setDone(true); sfx(ok ? 'ok' : 'no') }
+  const at = s.chunks.findIndex((c, k) => c.toLowerCase() !== words[k]?.toLowerCase())
+  const finish = () => {
+    if (exam) return onDone([{ ok, level: s.level, guess: 0.05 }])
+    if (st === 'ok') return onDone([{ ok: miss === 0, level: s.level, guess: 0.05 }])
+    if (st === 'no') { setPut([]); return setSt('ask') }
+    setSt(ok ? 'ok' : 'no'); sfx(ok ? 'ok' : 'no'); if (ok || !miss) score(ok && !miss, again); if (ok && miss) score(true, true)
+    if (!ok) setMiss(miss + 1)
+  }
+  const full = <b lang="en">{s.chunks.join(' ')}{s.end}</b>
   return (
     <div className="build">
       <p className="says" lang="en">{s.prompt}</p>
       <div className={`line ${done ? (ok ? 'right' : 'wrong') : ''}`} lang="en" aria-label="Tu oración">
         {put.map((i, k) => <button key={i} disabled={done} onClick={() => setPut(put.filter(x => x !== i))}>{k === 0 ? pool[i].t[0].toUpperCase() + pool[i].t.slice(1) : pool[i].t}</button>)}
-        {put.length === 0 ? <span className="ghost">Toca las piezas en orden</span> : <span>{s.end}</span>}
+        {put.length === 0 ? <span className="ghost">{miss ? 'Ahora de memoria' : 'Toca las piezas en orden'}</span> : <span>{s.end}</span>}
       </div>
       <div className="pieces" lang="en">{pool.map(p => <button key={p.i} disabled={done || put.includes(p.i)} onClick={() => setPut([...put, p.i])}>{p.t}</button>)}</div>
       {s.extra && !done && <p className="tip">Sobra una pieza.</p>}
       <div className="after" aria-live="polite">
-        {done && <p className="why"><b>{ok ? 'Recibido.' : <span lang="en">{s.chunks.join(' ')}{s.end}</span>}</b> {s.note}</p>}
-        <button className="btn main" disabled={!put.length} onClick={finish}>{exam ? 'Siguiente' : done ? (last ? 'Terminar' : 'Siguiente') : 'Revisar'}</button>
+        {st === 'ok' && <div className="coach good"><Grillo mood="feliz" size={72} /><div><p className="lead2">{miss ? 'Ahora sí, y sin ayuda.' : 'Recibido.'}</p><p>{s.note}</p></div></div>}
+        {st === 'no' && <div className="coach bad"><Grillo mood="ups" size={84} /><div>
+          <p className="lead2">{at > 0 ? <>Ibas bien hasta <span lang="en">“{s.chunks.slice(0, at).join(' ')}”</span>.</> : 'El arranque es lo que falló.'}</p>
+          {at >= 0 && <p>Ahí seguía <b lang="en">{s.chunks[at]}</b>{words[at] ? <>, y pusiste <b lang="en">{words[at]}</b></> : ', y dejaste la oración corta'}.{s.extra && words.some(w => w.toLowerCase() === s.extra.toLowerCase()) && <> Además usaste la pieza que sobra, <b lang="en">{s.extra}</b>.</>}</p>}
+          <p>La oración completa: {full}</p><p><b>La regla.</b> {s.note}</p>
+          <p className="tip">{s.prompt.includes('?') ? 'Busca primero al sujeto, luego su verbo, y deja el lugar y el tiempo para el final.' : 'Busca primero al sujeto y pega a su verbo; lo demás se acomoda alrededor.'} Léela en voz alta una vez y vuelve a armarla.</p></div></div>}
+        <button className="btn main" disabled={!put.length && st === 'ask'} onClick={finish}>{exam ? 'Siguiente' : st === 'ok' ? 'Siguiente' : st === 'no' ? 'Armarla de memoria' : 'Revisar'}</button>
       </div>
     </div>
   )
@@ -190,7 +220,7 @@ function TurnReview({ set, k, turn, onRate }: { set: SpeakingSet; k: number; tur
     <p className="row"><button className="btn" onClick={() => playOnce(line.id)}>Oír el original</button>{turn.take.url && <audio controls src={turn.take.url} aria-label="Tu grabación" />}</p>
     {line.model && <details className="script"><summary>Una respuesta de nivel 5</summary><p lang="en">{line.model}</p></details>}
     {(!c || !rep) && <Rubric1 kind={set.kind} value={turn.score} onPick={onRate} />}
-    {c && <p><b className="num">{turn.score} de 5.</b> {RUBRIC.rep[turn.score]}</p>}
+    {c && <p><b className="num">{turn.score} de 5.</b> {RUBRIC.rep[turn.score]}{turn.score < 4 && ' Oye el original fijándote solo en las palabras subrayadas y repítela hasta que salga.'}</p>}
   </section>
 }
 function Rubric1({ kind, value, onPick }: { kind: 'rep' | 'int'; value: number; onPick: (n: number) => void }) {

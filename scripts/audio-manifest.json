@@ -7403,5 +7403,1645 @@
     "s": 0.92
    }
   ]
+ },
+ {
+  "f": "ep1-0",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "It is ten o'clock at night. Nora Vega is standing in front of a small white building. It is cold, and she can hear the sea. Above the door, there is an old sign: Radio Gull Point.",
+    "s": 0.88
+   },
+   {
+    "v": "am_michael",
+    "t": "You must be Nora. Come in, come in. I'm Walt. I fix things here.",
+    "s": 0.88
+   },
+   {
+    "v": "af_heart",
+    "t": "Nice to meet you, Walt. Am I late?",
+    "s": 0.88
+   },
+   {
+    "v": "am_michael",
+    "t": "No, you're early. Nobody is early on this island. I like you already.",
+    "s": 0.88
+   }
+  ]
+ },
+ {
+  "f": "ep1-1",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Walt shows her the studio. There are two chairs, a microphone, and a big machine with many lights.",
+    "s": 0.88
+   },
+   {
+    "v": "am_michael",
+    "t": "The job is easy. You play music, you read the weather every hour, and you drink coffee. At six, you go home.",
+    "s": 0.88
+   },
+   {
+    "v": "af_heart",
+    "t": "And that one? The red radio on the shelf?",
+    "s": 0.88
+   },
+   {
+    "v": "am_michael",
+    "t": "Oh. That one doesn't work. Please don't touch it.",
+    "s": 0.88
+   }
+  ]
+ },
+ {
+  "f": "ep1-2",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Walt goes home at midnight. Nora plays some quiet songs. At one o'clock she reads the weather. At two o'clock she reads it again. She is a little sleepy. Then, at seven minutes past three, the red radio turns on.",
+    "s": 0.88
+   },
+   {
+    "v": "bf_isabella",
+    "t": "Hello? This is Clara. Is anybody there? Please, is anybody there?",
+    "s": 0.88
+   }
+  ]
+ },
+ {
+  "f": "ep1-3",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Nobody answers. The red light goes off. In the morning, Walt comes back with two coffees.",
+    "s": 0.88
+   },
+   {
+    "v": "af_heart",
+    "t": "Walt, the red radio works. A woman talked to me last night.",
+    "s": 0.88
+   },
+   {
+    "v": "am_michael",
+    "t": "That's not possible, Nora. Look behind it.",
+    "s": 0.88
+   },
+   {
+    "v": "bf_emma",
+    "t": "Nora looks behind the red radio. There is no cable. There is no battery. There is only dust.",
+    "s": 0.88
+   }
+  ]
+ },
+ {
+  "f": "ep2-0",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "The next night, Nora is ready. She has a notebook and a pen. At seven minutes past three, the red light comes on again.",
+    "s": 0.88
+   },
+   {
+    "v": "bf_isabella",
+    "t": "This is Clara at Gull Point. Is anybody there?",
+    "s": 0.88
+   },
+   {
+    "v": "af_heart",
+    "t": "Yes! Hello, Clara. My name is Nora. I'm at Gull Point too.",
+    "s": 0.88
+   },
+   {
+    "v": "bf_isabella",
+    "t": "That's funny. I don't know any Nora. Are you new?",
+    "s": 0.88
+   },
+   {
+    "v": "af_heart",
+    "t": "I started yesterday. Where are you, Clara?",
+    "s": 0.88
+   },
+   {
+    "v": "bf_isabella",
+    "t": "At the station, of course. It's raining so hard that I can't see the road.",
+    "s": 0.88
+   },
+   {
+    "v": "bf_emma",
+    "t": "Nora looks out of the window. The sky is clear. She can see every star.",
+    "s": 0.88
+   }
+  ]
+ },
+ {
+  "f": "ep2-1",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "Clara, what day is it today?",
+    "s": 0.88
+   },
+   {
+    "v": "bf_isabella",
+    "t": "It's Wednesday. Wednesday, October the third.",
+    "s": 0.88
+   },
+   {
+    "v": "af_heart",
+    "t": "And the year?",
+    "s": 0.88
+   },
+   {
+    "v": "bf_isabella",
+    "t": "What a strange question. It's nineteen seventy-nine.",
+    "s": 0.88
+   },
+   {
+    "v": "bf_emma",
+    "t": "Then there is only noise. Nora writes the date in her notebook. Her hand is shaking.",
+    "s": 0.88
+   }
+  ]
+ },
+ {
+  "f": "ep2-2",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "In the morning, Nora goes to the bakery. Priya, the baker, knows everybody on the island.",
+    "s": 0.88
+   },
+   {
+    "v": "af_heart",
+    "t": "Priya, did a woman called Clara ever work at the radio station?",
+    "s": 0.88
+   },
+   {
+    "v": "af_bella",
+    "t": "Clara Moss? Yes, but that was a long time ago. My mother used to talk about her. She disappeared in the big storm.",
+    "s": 0.88
+   },
+   {
+    "v": "af_heart",
+    "t": "What storm?",
+    "s": 0.88
+   },
+   {
+    "v": "af_bella",
+    "t": "The storm of seventy-nine. October the fifth. Three fishermen died that night, and nobody saw Clara again.",
+    "s": 0.88
+   }
+  ]
+ },
+ {
+  "f": "ep3-0",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "The island library has one room and one librarian, who was asleep when Nora came in. It took her an hour to find the newspaper from October the sixth, nineteen seventy-nine. The front page had been folded so many times that some of the words were missing.",
+    "s": 0.94
+   },
+   {
+    "v": "af_heart",
+    "t": "\"Three men were lost on Friday night when the lighthouse went dark. Without its light, their boat hit the rocks. The generator had run out of fuel.\"",
+    "s": 0.94
+   },
+   {
+    "v": "bf_emma",
+    "t": "Under the story, there was a photograph of a boy. He was about sixteen, and he was looking at the ground.",
+    "s": 0.94
+   }
+  ]
+ },
+ {
+  "f": "ep3-1",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "That evening, she put the newspaper on the table in front of Walt.",
+    "s": 0.94
+   },
+   {
+    "v": "af_heart",
+    "t": "This is you, isn't it?",
+    "s": 0.94
+   },
+   {
+    "v": "am_michael",
+    "t": "Where did you get that?",
+    "s": 0.94
+   },
+   {
+    "v": "af_heart",
+    "t": "You were supposed to look after the generator.",
+    "s": 0.94
+   },
+   {
+    "v": "am_michael",
+    "t": "I was sixteen. It was my job to fill it before dark. I'd been told a hundred times. But there was a dance at the school, and I thought it could wait until morning.",
+    "s": 0.94
+   }
+  ]
+ },
+ {
+  "f": "ep3-2",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "Walt, tonight I'm going to talk to her again. I could tell her.",
+    "s": 0.94
+   },
+   {
+    "v": "am_michael",
+    "t": "Tell who what?",
+    "s": 0.94
+   },
+   {
+    "v": "af_heart",
+    "t": "Clara. She's in the third of October. Well, the fourth, by now. It hasn't happened yet, not for her.",
+    "s": 0.94
+   },
+   {
+    "v": "bf_emma",
+    "t": "Walt didn't laugh. He sat down slowly, as if the floor had moved.",
+    "s": 0.94
+   },
+   {
+    "v": "am_michael",
+    "t": "She used to bring me books. She said I was too clever for this island. If you really can talk to her, don't tell her about me. Just tell her to fill the tank.",
+    "s": 0.94
+   }
+  ]
+ },
+ {
+  "f": "ep4-0",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "The signal was weaker that night. Clara's voice came and went like something carried by the wind.",
+    "s": 1
+   },
+   {
+    "v": "bf_isabella",
+    "t": "Nora? I can barely hear you. Say it again.",
+    "s": 1
+   },
+   {
+    "v": "af_heart",
+    "t": "The storm is coming on Friday. The lighthouse generator is going to run out of fuel. You need to fill the tank. Fifteen gallons, Clara. Fifteen!",
+    "s": 1
+   },
+   {
+    "v": "bf_isabella",
+    "t": "Did you say fifty? We haven't got fifty. There's hardly thirty on the whole island.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "ep4-1",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "One five, Clara. Fifteen.",
+    "s": 1
+   },
+   {
+    "v": "bf_isabella",
+    "t": "Fifteen. All right, we can manage that. The thing is, Nora, nobody's going to hand over fuel because a voice on the radio told me to. They already think I'm odd.",
+    "s": 1
+   },
+   {
+    "v": "af_heart",
+    "t": "Then don't tell them how you know. Tell them you've heard the forecast.",
+    "s": 1
+   },
+   {
+    "v": "bf_isabella",
+    "t": "There's no storm in the forecast.",
+    "s": 1
+   },
+   {
+    "v": "af_heart",
+    "t": "No. And that's in tomorrow's paper too. I've read it: \"No one saw it coming.\"",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "ep4-2",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "For a moment there was nothing but static. When Clara spoke again, she sounded different, as though she had sat down.",
+    "s": 1
+   },
+   {
+    "v": "bf_isabella",
+    "t": "You've read it. Nora, if you've read Friday's news, then you know what happens to me.",
+    "s": 1
+   },
+   {
+    "v": "bf_emma",
+    "t": "Nora looked at Walt, who had come in without a sound and was standing by the door. He shook his head.",
+    "s": 1
+   },
+   {
+    "v": "af_heart",
+    "t": "The signal's going, Clara. Fill the tank.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "ep5-0",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "On Saturday Nora went straight from the station to the library. The newspaper was where she had left it, folded along the same lines. The headline, however, had changed.",
+    "s": 1
+   },
+   {
+    "v": "af_heart",
+    "t": "\"Lighthouse saves three in worst storm on record.\" They lived, Walt. Listen: \"The crew credited the light, which had been kept burning all night by a local boy, Walter Hayes.\"",
+    "s": 1
+   },
+   {
+    "v": "am_michael",
+    "t": "I know. I was there.",
+    "s": 1
+   },
+   {
+    "v": "af_heart",
+    "t": "Yesterday you told me that you were at a dance.",
+    "s": 1
+   },
+   {
+    "v": "am_michael",
+    "t": "What dance?",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "ep5-1",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "He said it so simply that she had to look away. He was standing straighter than before, and on the wall behind him hung a medal that she could have sworn hadn't been there the previous day.",
+    "s": 1
+   },
+   {
+    "v": "af_heart",
+    "t": "And Clara? What happened to Clara?",
+    "s": 1
+   },
+   {
+    "v": "am_michael",
+    "t": "Clara came to my window on the Thursday with a can in each hand and told me that if I went anywhere on Friday she'd never lend me another book. I didn't even argue. Then, on the Saturday, she was gone. She'd packed a bag, locked the station, and left the key under the mat.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "ep5-2",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "So she didn't drown.",
+    "s": 1
+   },
+   {
+    "v": "am_michael",
+    "t": "Drown? Whoever told you that? She sent me a postcard every Christmas until nineteen ninety-four. Never said where she was. All she ever wrote was the time.",
+    "s": 1
+   },
+   {
+    "v": "af_heart",
+    "t": "What time?",
+    "s": 1
+   },
+   {
+    "v": "am_michael",
+    "t": "Seven minutes past three.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "ep5-3",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "That night Nora sat beside the red radio with two cups of coffee, one of them for nobody. Three o'clock came. Three-oh-seven came. Three-oh-eight. The red light stayed dark.",
+    "s": 1
+   }
+  ]
+ },
+ {
+  "f": "ep6-0",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "She had all but given up by the following Thursday, when, at a quarter to three, somebody knocked. It was not the sort of hour at which people knock. On the step stood a woman in her seventies, in a yellow raincoat, although there hadn't been a cloud in the sky for days.",
+    "s": 1.05
+   },
+   {
+    "v": "bf_isabella",
+    "t": "You're taller than you sound.",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "ep6-1",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "Clara?",
+    "s": 1.05
+   },
+   {
+    "v": "bf_isabella",
+    "t": "I'd have come sooner, but it wouldn't have been any use. You wouldn't have known who I was. I did look in once, mind you. You were six. You were on a beach in Veracruz, shouting into a seashell, and I thought, well, there she is.",
+    "s": 1.05
+   },
+   {
+    "v": "af_heart",
+    "t": "You've known who I was all this time?",
+    "s": 1.05
+   },
+   {
+    "v": "bf_isabella",
+    "t": "You'd given me your name, a place, and a date in the newspaper that you shouldn't have been able to read. I was a radio operator, dear. Finding people who are a long way off was the whole of my trade.",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "ep6-2",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "Nora thought of the letter that had arrived in the spring, offering her a job she had never applied for, at a station she had never heard of. It had been signed with two initials.",
+    "s": 1.05
+   },
+   {
+    "v": "af_heart",
+    "t": "The letter. C.M. That was you. You hired me.",
+    "s": 1.05
+   },
+   {
+    "v": "bf_isabella",
+    "t": "Somebody had to. Walt would have got round to it eventually, but he does put things off.",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "ep6-3",
+  "segs": [
+   {
+    "v": "bf_isabella",
+    "t": "Had you told me what the first newspaper said, I'd have been too frightened to do any of it. As it was, you went quiet, and I've been on the radio long enough to know what quiet means. So I packed a bag. I rather think that not telling me was what saved me.",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "ep6-4",
+  "segs": [
+   {
+    "v": "bf_emma",
+    "t": "They sat down on either side of the red radio. Nora poured the second cup of coffee, and this time somebody drank it. Neither of them mentioned the clock. At seven minutes past three, the red light came on.",
+    "s": 1.05
+   },
+   {
+    "v": "am_puck",
+    "t": "Hello? Sorry, I've no idea whether this thing works. My name's Tomás. I'm at Gull Point, and there's, well, there's rather a lot of water. Could somebody tell me what year it is there?",
+    "s": 1.05
+   },
+   {
+    "v": "bf_emma",
+    "t": "Clara pushed the microphone gently across the table.",
+    "s": 1.05
+   },
+   {
+    "v": "bf_isabella",
+    "t": "Go on, dear. Ask him about the weather.",
+    "s": 1.05
+   }
+  ]
+ },
+ {
+  "f": "mp-25vx10",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is sheep.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1btgadb",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is ship.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1u5gtee",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "I want to leave.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-9welyn",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "I want to live.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-v5vkvc",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is seat.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1izn1b3",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is sit.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1dq2e9p",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is feel.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1dd5d1k",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is fill.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-142jlds",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is cheap.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-15oi9zj",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is chip.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-ld0yns",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is reach.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-5311yf",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is rich.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-129m39k",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is sleep.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-t0evfv",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is slip.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-9jpymr",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is heat.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-s76i2",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is hit.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1sh0cn",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is cat.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1wcl60z",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is cut.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-oilkr",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is cap.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1xgjksv",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is cup.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-kt4b1y",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is ran.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-bvjc22",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is run.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-yzu1sm",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is match.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1m1if0c",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is much.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-ro1dm9",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is bag.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-w519x1",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is bug.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1stqcmn",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is man.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1jyhw17",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is men.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-qu2kjc",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is bad.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-mdwbfw",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is bed.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-m0gmp8",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is pan.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-uvp3ao",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is pen.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-ttuvx1",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is vote.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1p8o457",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is boat.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1rvkipf",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is vest.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-17f7sqv",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is best.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1ttel29",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is very.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-azwpv3",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is berry.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-15nsfxe",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is van.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-p64ydi",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is ban.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-16igkk4",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is curve.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-14pkqut",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is curb.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-ymeafv",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is think.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-4y0kia",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is sink.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-ymw9ji",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is thick.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-dseg07",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is sick.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-w85l24",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is mouth.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-oqd5tw",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is mouse.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-10rsgfq",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is path.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-y9e23c",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is pass.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-11vp0w3",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is three.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-ue7a39",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is tree.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-678ter",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is thank.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-3dft6x",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is tank.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1nyx81r",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is they.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1rciku5",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is day.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1rks22e",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is then.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1kz6jhg",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is den.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1aowqzt",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is shop.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-14jyqm1",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is chop.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1b3z3nc",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is share.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-pq0cju",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is chair.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-18ntnxq",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is wash.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-qk3gh4",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is watch.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-15nrc2a",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is cash.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-igliks",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is catch.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-11xi94",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is sheet.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-156i05o",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is cheat.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1vts7u9",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is cab.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-pg02oy",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is back.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-34jfhm",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is price.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-6h2xwv",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is prize.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-vvhpxc",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is ice.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-iuiqff",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is eyes.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-13bb6yp",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is loose.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1m1onzs",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is lose.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-htyf59",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is rope.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-3ctwvn",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is robe.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-m9th2k",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is seed.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1yvvepo",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is full.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-j8d275",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is fool.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-zuax6m",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is pull.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-14h0803",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is pool.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1s2qsuu",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is look.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-nmmdzm",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is Luke.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-nr96l1",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is yet.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1nwftv8",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is jet.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1cf05y4",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is year.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-rbwtof",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is jeer.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1let6x",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "The word is yellow.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1d0sdpk",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "The word is Jell-O.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1tpqj1h",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "She bought fifteen.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1arnozs",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "She bought fifty.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1xfqfyg",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "It costs thirteen dollars.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1o6og3l",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "It costs thirty dollars.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-fbgtt0",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "There are sixteen people.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1gthvir",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "There are sixty people.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-6vnv82",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "I can do it.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1yaoqwf",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "I can't do it.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-7ugwa2",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "He can help you.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1558tw9",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "He can't help you.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1ncv017",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "They walk to school.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1pcc6bc",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "They walked to school.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-u1i00u",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "I like that.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1wr4sv",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "I'd like that.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-5e4hxm",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "She's finished it.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1yd3xf5",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "She finishes it.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-xshd72",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "We work there.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-1a5j621",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "We worked there.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-sqaceh",
+  "segs": [
+   {
+    "v": "af_heart",
+    "t": "I'll go now.",
+    "s": 0.92
+   }
+  ]
+ },
+ {
+  "f": "mp-14w9lkn",
+  "segs": [
+   {
+    "v": "am_michael",
+    "t": "I'd go now.",
+    "s": 0.92
+   }
+  ]
  }
 ]

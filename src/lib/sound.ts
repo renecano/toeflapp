@@ -25,8 +25,8 @@ export function sfx(k: 'ok' | 'no' | 'fin' | 'rec') {
 }
 export const audioUrl = (id: string) => `/audio/${id.replace('.', '-')}.mp3`
 let one: HTMLAudioElement | null = null
-export function playOnce(id: string, onEnd?: () => void) {
-  one?.pause(); one = new Audio(audioUrl(id)); one.onended = () => onEnd?.(); one.onerror = () => onEnd?.()
+export function playOnce(id: string, onEnd?: () => void, speed = 1) {
+  one?.pause(); one = new Audio(audioUrl(id)); one.playbackRate = speed; one.onended = () => onEnd?.(); one.onerror = () => onEnd?.()
   one.play().catch(() => onEnd?.())
 }
 export const stopAudio = () => { if (one) { one.onended = null; one.onerror = null; one.pause() } }

@@ -8,7 +8,8 @@ export type Kind =
   | 'rep' | 'int'
 
 /** opts[0] es siempre la correcta; la interfaz las baraja. */
-export interface Question { id: string; stem: string; opts: string[]; why: string }
+/** notes[i] explica por qué falla opts[i + 1]. twin es otra pregunta que prueba la misma regla. */
+export interface Question { id: string; stem: string; opts: string[]; why: string; notes?: string[]; twin?: Question }
 export interface Item {
   id: string; kind: Kind; level: 1 | 2 | 3 | 4; title: string; genre?: string
   body: string; qs: Question[]
@@ -172,3 +173,55 @@ export const parsePlacement = (raw: string): Probe[] => raw.split('\n').filter(B
   const [lesson, stem, ...opts] = l.split(' | ').map(s => s.trim())
   return { lesson, q: { id: `p-${lesson}`, stem, opts, why: '' } }
 })
+
+/* ---------- Explicaciones por opción ---------- */
+const split = (l: string) => l.split(' | ').map(x => x.trim())
+const ask = (id: string, l: string): Question => { const [main, why = ''] = l.split(' :: '), [stem, ...opts] = split(main); return { id, stem, opts, why: why.trim() } }
+/** deep-lessons.txt: "leccion.n | nota | nota | nota" y debajo "= pregunta gemela". */
+export function addLessonNotes(lessons: Lesson[], raw: string) {
+  const at = new Map(lessons.flatMap(l => l.qs).map(q => [q.id, q]))
+  let q: Question | undefined
+  for (const l of raw.split('\n').filter(x => x && !x.startsWith('#'))) {
+    if (l.startsWith('= ')) { if (q) q.twin = ask(`${q.id}t`, l.slice(2)); continue }
+    const [id, ...notes] = split(l)
+    q = at.get(`l-${id}`); if (!q) throw new Error(`nota sin pregunta: ${id}`)
+    q.notes = notes
+  }
+}
+/** deep-items.txt: "## pieza" y debajo "n | nota | nota | nota". */
+export function addItemNotes(items: Item[], raw: string) {
+  const at = new Map(items.map(i => [i.id, i]))
+  let it: Item | undefined
+  for (const l of raw.split('\n').filter(Boolean)) {
+    if (l.startsWith('## ')) { it = at.get(l.slice(3)); if (!it) throw new Error(`nota sin pieza: ${l}`); continue }
+    if (l.startsWith('#') || !it) continue
+    const [n, ...notes] = split(l); it.qs[+n].notes = notes
+  }
+}
+
+/* ---------- Radionovela ---------- */
+export interface Scene { id: string; lines: { who: string; text: string }[]; qs: Question[] }
+export interface Episode { n: number; level: 1 | 2 | 3 | 4; title: string; about: string; scenes: Scene[] }
+export const parseRadio = (raw: string): Episode[] => blocksOf(raw, '@').map(b => {
+  const [head, ...lines] = b.split('\n'), [n, level, title, about] = split(head.slice(1)), scenes: Scene[] = []
+  for (const l of lines.filter(Boolean)) {
+    let s = scenes[scenes.length - 1]
+    if (l.startsWith('? ')) s.qs.push(ask(`ep${n}-${scenes.length - 1}.${s.qs.length}`, l.slice(2)))
+    else if (l.startsWith('| ')) s.qs[s.qs.length - 1].notes = split(l.slice(2))
+    else { if (!s || s.qs.length) { s = { id: `ep${n}-${scenes.length}`, lines: [], qs: [] }; scenes.push(s) } s.lines.push({ who: l[0], text: l.slice(3) }) }
+  }
+  return { n: +n, level: lv(level), title, about, scenes }
+})
+
+/* ---------- Juegos ---------- */
+export interface Sound { id: string; text: string; es: string }
+export interface PairGroup { id: string; title: string; tip: string; pairs: [Sound, Sound][] }
+export const parsePairs = (raw: string): PairGroup[] => blocksOf(raw, '@').map(b => {
+  const [head, ...lines] = b.split('\n'), [id, title, tip] = split(head.slice(1)), one = (text: string, es: string) => ({ id: `mp-${hash(text)}`, text, es })
+  return { id, title, tip, pairs: lines.filter(Boolean).map(l => { const [a, x, c, y] = split(l); return [one(a, x), one(c, y)] as [Sound, Sound] }) }
+})
+export interface Verb { base: string; past: string; part: string; es: string }
+export const parseVerbs = (raw: string): Verb[] => raw.split('\n').filter(Boolean).map(l => { const [base, past, part, es] = l.split('|').map(x => x.trim()); return { base, past, part, es } })
+/** bad marca con *asteriscos* la parte que falla. */
+export interface Prey { id: string; bad: string; good: string; why: string }
+export const parseHunt = (raw: string): Prey[] => raw.split('\n').filter(Boolean).map(l => { const [bad, good, why] = split(l); return { id: `h-${hash(good)}`, bad, good, why } })

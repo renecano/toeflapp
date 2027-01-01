@@ -9,7 +9,13 @@ import lessons0 from './lessons0.txt?raw'
 import lessons3 from './lessons3.txt?raw'
 import lessons1 from './lessons1.txt?raw'
 import lessons2 from './lessons2.txt?raw'
-import { parseItems, parseLessons, parsePlacement, parseSentences, parseSpeaking, parseVocab, parseWriting } from './parse'
+import deepLessons from './deep-lessons.txt?raw'
+import deepItems from './deep-items.txt?raw'
+import radio from './radio.txt?raw'
+import games from './games.txt?raw'
+import hunt from './hunt.txt?raw'
+import verbs from './verbs.txt?raw'
+import { addItemNotes, addLessonNotes, parseHunt, parseItems, parsePairs, parseRadio, parseVerbs, parseLessons, parsePlacement, parseSentences, parseSpeaking, parseVocab, parseWriting } from './parse'
 import type { Item, Kind, Section } from './parse'
 
 export const ITEMS: Item[] = [...parseItems(reading), ...parseItems(listening)]
@@ -19,6 +25,12 @@ export const SPEAKING = parseSpeaking(speaking)
 export const { themes: THEMES, words: WORDS } = parseVocab(vocab)
 export const LESSONS = [...parseLessons(lessons0), ...parseLessons(lessons1), ...parseLessons(lessons2), ...parseLessons(lessons3)]
 export const PROBES = parsePlacement(placement)
+addItemNotes(ITEMS, deepItems)
+addLessonNotes(LESSONS, deepLessons)
+export const EPISODES = parseRadio(radio)
+export const PAIRS = parsePairs(games)
+export const HUNT = parseHunt(hunt)
+export const VERBS = parseVerbs(verbs)
 export const itemById = new Map(ITEMS.map(i => [i.id, i]))
 export const wordById = new Map(WORDS.map(w => [w.id, w]))
 

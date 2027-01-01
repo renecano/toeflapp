@@ -1,0 +1,424 @@
+ser.0 | Is es para uno solo: he, she o it. Aquí son varios hermanos. | Am solo acompaña a I. | Be sin conjugar va después de un modal o de to: will be, to be.
+= The students ___ in the cafeteria. | are | is | am | be :: The students equivale a they, y con they se usa are.
+ser.1 | Are es para you, we y they. Un solo maestro pide is. | Does sirve para preguntar con otros verbos (Does he work?). Be forma la pregunta por sí mismo, sin does. | Am solo acompaña a I.
+= ___ your parents at home? | Are | Is | Do | Am :: Your parents son dos personas: they. Con be la pregunta empieza con are.
+ser.2 | En español "tienes" años; en inglés "eres" de cierta edad. Have es la traducción literal. | Is es para he, she e it. Con I va am. | Has es para he, she e it, y además la edad no va con have.
+= My grandmother ___ 80 years old. | is | has | have | are :: La edad va con be. My grandmother es she: is.
+ser.3 | Isn't es singular. Books es plural. | Don't niega otros verbos: they don't work. Con un adjetivo como expensive hace falta be. | Not solo no basta: necesita el verbo be delante.
+= The store ___ open on Sundays. (negativo) | isn't | aren't | doesn't | not :: The store es it: is not, isn't.
+ser.4 | Traduce "tener hambre" palabra por palabra. En inglés el hambre es un estado: be hungry. | Hunger es el sustantivo (el hambre). Después de be va el adjetivo: hungry. | Tiene dos errores: has no va con we, y hunger es sustantivo.
+= ¿Cómo dices "Tengo frío"? | I am cold. | I have cold. | I have a cold. | I am a cold. :: El frío que sientes va con be. Cuidado: "I have a cold" significa "tengo gripa".
+pronombres.0 | He hace la acción. Aquí Pedro va después de with, así que la recibe: him. | His indica posesión y necesita algo detrás: his car. | Her se usa para una mujer. Pedro es hombre.
+= Where is Sofía? I need to talk to ___. | her | she | hers | him :: Después de la preposición to va la forma de objeto: her.
+pronombres.1 | His quiere decir que las llaves son de él. El dueño se decide por Laura, no por las llaves. | She hace la acción. Para decir de quién es algo se usa her. | Hers va solo, sin sustantivo: The keys are hers.
+= Carlos forgot ___ wallet. | his | her | he | him :: La cartera es de Carlos: his. El español "su" no te avisa; en inglés hay que fijarse en el dueño.
+pronombres.2 | They hace la acción: They sold it. Delante de house va el posesivo. | Them recibe la acción: I saw them. No indica de quién es algo. | His sería la casa de él. Aquí los dueños son dos: my parents.
+= We love ___ new apartment. | our | us | we | ours :: El departamento es de nosotros: our, delante del sustantivo.
+pronombres.3 | Calca "la casa de". Con personas, el inglés pone al dueño primero con 's. | Falta la marca de posesión: 's. | El 's va en el dueño, no en la cosa.
+= ¿Cómo dices "el perro de mi hermano"? | my brother's dog | the dog of my brother's | my brother dog | dog's my brother :: Dueño + 's + cosa: my brother's dog.
+pronombres.4 | We hace la acción. Aquí quien hace es the teacher. | Our necesita un sustantivo detrás: our class. | Ours significa "el nuestro". No recibe la acción del verbo.
+= Can you hear ___? I'm on the phone. | me | I | my | mine :: Después del verbo va quien recibe la acción: me.
+simple.0 | Falta la -s. Con he, she e it el presente la lleva siempre. | Working necesita be delante: is working. | Is y el verbo simple no van juntos.
+= Her father ___ English at a school. | teaches | teach | teaching | is teach :: Her father es he. Los verbos que terminan en ch llevan -es: teaches.
+simple.1 | Don't es para I, you, we y they. Con he va doesn't. | Isn't niega be. Like es otro verbo y se niega con doesn't. | No no niega verbos en inglés: hace falta el auxiliar.
+= My sister ___ eat meat. | doesn't | don't | isn't | no :: My sister es she: doesn't. Después el verbo queda en forma base.
+simple.2 | Does es para he, she e it. Con they va do. | Are va con adjetivos o con -ing. Live está en forma base, así que pide do. | Is es singular, y además no se combina con live.
+= ___ your brother speak French? | Does | Do | Is | Are :: Your brother es he. Con un verbo normal en forma base la pregunta empieza con does.
+simple.3 | La -s ya está en doesn't. El verbo que sigue no la repite. | Watching va con be: isn't watching. | Después de doesn't el verbo va sin to.
+= He doesn't ___ near here. | live | lives | living | to live :: Doesn't ya carga con la -s. El verbo queda limpio: live.
+simple.4 | Have es para I, you, we y they. Con he cambia a has. | Haves no existe como verbo. La forma es has. | Para la posesión, have no se usa en -ing.
+= My cousin ___ a small apartment. | has | have | haves | is having :: My cousin es he o she: has.
+ahora.0 | Rains habla de lo habitual: It rains in summer. "Look!" señala algo que pasa en este instante. | Falta be: is raining. | Falta todo: con it sería rains, y para este momento, is raining.
+= Listen! Someone ___. | is singing | sings | singing | sing :: "Listen!" avisa que ocurre ahora: be + -ing.
+ahora.1 | Is going es para este momento. "Every day" marca una costumbre. | Con she falta la -s: goes. | A going le falta be, y tampoco serviría: es una costumbre.
+= They ___ soccer on Saturdays. | play | are playing | plays | playing :: "On Saturdays" es una costumbre: presente simple. They no lleva -s.
+ahora.2 | Saber no es una acción que se vea transcurrir. Know, want, need y like casi nunca llevan -ing. | Le falta el auxiliar y, además, know no se usa en -ing. | Knows es para he, she e it.
+= She ___ a new phone. | needs | is needing | needing | need :: Need describe un estado, no una acción en curso. Con she: needs.
+ahora.3 | Do no se combina con doing en esta pregunta. El -ing pide be. | Ese es el orden de una afirmación. En la pregunta, are va antes de you. | You siempre va con are.
+= Where ___ going? | are they | do they | they are | is they :: Con -ing la pregunta se hace con be antes del sujeto: are they.
+ahora.4 | Have sería la costumbre: We have dinner at eight. "Right now" pide la acción en curso. | Falta are delante de having. | Has no va con we.
+= Be quiet. I ___ on the phone. | am talking | talk | talking | am talk :: Está pasando en este momento: am + talking.
+pasado.0 | Go es presente. "Yesterday" pide pasado. | Muchos verbos hacen el pasado en -ed, pero go es irregular: went. | Gone es el participio y necesita have: have gone.
+= Last night she ___ a strange noise. | heard | hears | heared | hear :: Hear es irregular: hear, heard, heard.
+pasado.1 | El pasado ya está en didn't. Repetirlo en el verbo es el error más común de quien viene del español. | La -s es del presente. Con didn't el verbo va en forma base. | Calling iría con wasn't: She wasn't calling me.
+= They didn't ___ the train. | catch | caught | catches | catching :: Un solo verbo carga el pasado: didn't. El otro queda en forma base.
+pasado.2 | Do pregunta por lo habitual. Aquí se pregunta por algo ya terminado. | Were va con adjetivos o -ing: Were you tired? | Was es singular y tampoco se combina con finish.
+= ___ she pay the bill yesterday? | Did | Does | Was | Were :: Did sirve para todas las personas: did I, did she, did they.
+pasado.3 | Was es singular. Children es plural aunque no termine en -s. | Did acompaña a un verbo: did play. Con un adjetivo va were. | Be no se combina con are. El pasado es were.
+= The questions ___ difficult. | were | was | did | are be :: Plural en pasado: were.
+pasado.4 | Buy es irregular. Buyed no existe. | Buys es presente, y "last month" ya pasó. | Con he en presente sería buys; en pasado, bought.
+= I ___ my homework in an hour. | did | doed | do made | done :: Do, did, done. El pasado simple es did.
+preguntas.0 | Falta el auxiliar. En inglés la entonación no basta para preguntar. | Con he va does, no do. | Is no se combina con work en forma base.
+= When ___ start? | does the class | the class | do the class | is the class :: Auxiliar + sujeto + verbo. The class es it: does.
+preguntas.1 | How long pregunta por duración: two hours. "Twice a week" es frecuencia. | How much pregunta por cantidad o precio. | When pregunta por el momento: on Mondays. La respuesta cuenta veces.
+= ___ does the movie last? Two hours. | How long | How often | How many | When :: Two hours es duración: how long.
+preguntas.2 | Sigue el orden del español. Falta does antes del sujeto. | Falta does, y la -s sobra cuando el auxiliar aparece. | Is mean no existe: mean es el verbo y pide does.
+= "¿Cuánto cuesta este libro?" | How much does this book cost? | How much costs this book? | How much this book costs? | How much is cost this book? :: How much + does + sujeto + cost.
+preguntas.3 | Who pregunta qué persona. Aquí se pregunta de quién es. | Who's es who is. Suena igual que whose, pero no significa lo mismo. | Which pide elegir entre opciones. La respuesta "Maria's" habla de dueños.
+= ___ that woman? She's my boss. | Who's | Whose | Which | Who :: Se pregunta quién es: who is, who's.
+preguntas.4 | How much es para lo que no se cuenta por unidades: water, time. | How long pregunta por duración. | What many no existe. La pareja es how many.
+= ___ water do you drink a day? | How much | How many | How long | What much :: Water no se cuenta por unidades: how much.
+futuro.0 | Después de should, can, must y will el verbo va sin to. | Después de un modal nunca va -ing directamente. | Después de un modal tampoco va la -s.
+= He might ___ late. | arrive | to arrive | arrives | arriving :: Might es modal: después, forma base.
+futuro.1 | Goes to es ir a un lugar. El plan o la predicción es be going to. | Will va sin to: It will rain. | Falta is delante de going to.
+= We ___ visit my aunt next week. | are going to | go to | will to | going to :: Un plan ya decidido: be + going to + verbo.
+futuro.2 | Los modales no llevan -s, ni siquiera con he. | Después de can no va to. | Can ya es auxiliar. No necesita is.
+= She ___ drive very well. | can | cans | can to | is can :: Can es igual para todas las personas y va sin to.
+futuro.3 | Con she cambia a has. | Must ya significa obligación, pero va sin to: She must leave. | Should aconseja y tampoco lleva to.
+= My brother ___ to work on Sundays. | has | have | must | can :: El to que sigue delata la respuesta: has to.
+futuro.4 | Must not prohíbe: "no debes pagar". La frase dice que es opcional. | Have to se niega con don't: don't have to. | Falta el auxiliar do: you do not have to.
+= "Está prohibido entrar." | You must not enter. | You don't have to enter. | You haven't to enter. | You not must enter. :: Must not es prohibición. Don't have to solo quita la obligación.
+plurales.0 | Is es singular y son tres sillas. | "Hay" no se traduce con have. Se dice there is o there are. | "Hay" tampoco es has. La forma es there are.
+= There ___ a message for you. | is | are | has | have :: Un solo mensaje: there is.
+plurales.1 | This señala una sola cosa. Shoes son dos. | That señala una sola cosa, y lejos. El plural es those. | That ya es demostrativo. No lleva -s.
+= ___ building over there is a hospital. | That | Those | These | This here :: Un solo edificio, y lejos: that.
+plurales.2 | El plural de child es irregular: children. | Children ya es plural. No lleva otra -s. | Two pide plural, y child es singular.
+= Several ___ were waiting outside. | women | womans | womens | woman :: Woman, women. Igual que man, men.
+plurales.3 | Sigue el orden del español. En inglés el adjetivo va antes. | Los adjetivos no tienen plural: big, nunca bigs. | House empieza con sonido de consonante, así que va a. Y el adjetivo va antes.
+= ¿Cómo dices "zapatos nuevos"? | new shoes | shoes new | news shoes | new shoe :: Adjetivo antes y sin plural. News, con -s, significa noticias.
+plurales.4 | Ese es el orden de la afirmación. Al preguntar, is va primero. | "Hay" no se traduce con has. | A pharmacy es una sola: is.
+= ___ any eggs in the fridge? | Are there | There are | Have | Is there :: Eggs es plural, y al preguntar se invierte: are there.
+orden.0 | Metió el tiempo entre el verbo y su objeto. "Finished" y "the project" no se separan. | En una afirmación el sujeto va antes del verbo. | Falta el orden básico: sujeto, verbo y objeto.
+= Which sentence is correct? | He speaks Italian very well. | He speaks very well Italian. | Speaks he Italian very well. | He very well speaks Italian. :: Verbo y objeto juntos (speaks Italian); el modo, después.
+orden.1 | Con be, el adverbio va después, no antes. | Always no abre la oración en una afirmación normal. | El adverbio de frecuencia no suele ir al final.
+= Choose the correct position for "never". | I have never seen snow. | I never have seen snow. | Never I have seen snow. | I have seen never snow. :: Con auxiliar, el adverbio va justo después del primero: have never seen.
+orden.2 | Just va después de have, no antes. | Just va antes del participio, no al final de la frase. | El auxiliar have va antes del participio found.
+= They ___ the building. | have already left | already have left | have left already from | left have already :: Auxiliar + already + participio.
+orden.3 | El modo se adelantó al objeto. | Beautifully es adverbio: describe cómo toca, no al piano. | El artículo va antes del sustantivo: the piano.
+= She closed ___. | the door quietly | quietly the door | the quietly door | door the quietly :: Primero el objeto, luego cómo lo hizo.
+orden.4 | El tiempo separa al verbo de su objeto. | El lugar se metió entre el sujeto y el verbo. | On Sundays puede ir al inicio, pero después el sujeto va antes del verbo: they sell.
+= Which one is natural? | We had lunch in the park yesterday. | We had yesterday lunch in the park. | We in the park had lunch yesterday. | Yesterday had we lunch in the park. :: Objeto, lugar, tiempo.
+sujeto.0 | It no introduce la existencia de algo. "Había" es there was. | Traffic no se cuenta y se trata como singular: was. | "Había" no se traduce con had. Y falta el sujeto.
+= ___ two messages on my desk. | There were | It was | There was | Had :: "Había dos": plural, there were.
+sujeto.1 | There introduce cosas que existen. El clima usa it. | That señala algo. El clima necesita el sujeto vacío it. | En español "está lloviendo" no tiene sujeto. En inglés es obligatorio.
+= ___ is very cold in here. | It | There | This | (nothing) :: Temperatura y clima: it.
+sujeto.2 | Falta el sujeto. Después de la coma empieza una oración completa. | There is dice que algo existe. Aquí se opina sobre una acción: it is necessary to. | Falta el sujeto, y are es plural.
+= I think ___ better to wait. | it is | is | there is | are :: "Creo que es mejor": después de think también hace falta it.
+sujeto.3 | It repite a the movie. El sujeto aparece una sola vez. | Falta was y sobra it. | El sujeto va antes del verbo.
+= Choose the correct sentence. | My neighbor plays the drums at night. | My neighbor he plays the drums at night. | Plays my neighbor the drums at night. | My neighbor at night he plays the drums. :: My neighbor ya es el sujeto. He sobra.
+sujeto.4 | Ways es plural: are. | It has sería "tiene". "Hay" es there are. | They are diría "ellos son". Aquí se dice que existen.
+= ___ a good reason for this delay. | There is | There are | It has | It is there :: Una sola razón: there is.
+presentes.0 | Works diría que es su rutina, pero "since January" une el pasado con hoy. | Worked cierra la acción, y ella sigue ahí. | Is working describe el ahora y no admite since. Sería has been working.
+= We ___ in this city since 2019. | have lived | live | lived | are living :: Empezó en 2019 y continúa: have lived.
+presentes.1 | Have no convive con una fecha cerrada como "two days ago". | Had lost necesita otro momento pasado con el cual compararse. | Lose es presente.
+= She ___ the company in 2015. | left | has left | had left | leaves :: "In 2015" es un tiempo terminado: pasado simple.
+presentes.2 | Since va con el punto de inicio: since 2020. Five years es cuánto dura. | From marca un origen, pero no mide duración. | During va con un periodo con nombre: during the summer.
+= I have studied here ___ three semesters. | for | since | from | during :: Three semesters es cantidad de tiempo: for.
+presentes.3 | Did pide la forma base: Did you ever see. Seen es participio. | Saw es pasado simple. Después de have va el participio seen. | Do pregunta por lo habitual, no por una experiencia en la vida.
+= ___ she ever ___ sushi? | Has / eaten | Did / eaten | Has / ate | Does / eat :: Experiencia sin fecha: has + participio. Eat, ate, eaten.
+presentes.4 | For va con duración: for two hours. Noon es una hora precisa. | From necesita un final: from noon to two. | By significa "a más tardar".
+= They have been married ___ 1998. | since | for | from | during :: 1998 es el punto de inicio: since.
+narrar.0 | El orden es raro y falta mostrar que ocurrió antes. Con "by the time" en pasado va had. | Has une con el presente, y la historia está en pasado. | Was escape no existe. Después de had va el participio.
+= When we arrived, the movie ___. | had already started | has already started | already starts | was start :: Empezó antes de que llegaran: had started.
+narrar.1 | Cooked haría pensar que primero sonó el teléfono y luego cocinaste. | Have cooked no se usa dentro de una historia en pasado. | Después de had iría cooked, y el sentido sería "ya había cocinado".
+= She ___ when the lights went out. | was reading | read | has read | had read :: La lectura estaba en curso cuando algo la interrumpió: was + -ing.
+narrar.2 | Be used to es "estar acostumbrado a" y lleva -ing. | En afirmativo la forma es used, con -d. | Used to no se conjuga en presente. Para hoy se dice usually.
+= There ___ a theater on this corner. | used to be | was used to be | use to be | uses to be :: Antes había y ya no: used to be.
+narrar.3 | Aquí to es preposición, así que el verbo va en -ing. | Después de una preposición no va el pasado. | Después de una preposición no va un verbo conjugado.
+= I am not used to ___ on the left. | driving | drive | drove | drives :: Estar acostumbrado a: be used to + -ing.
+narrar.4 | Los tiempos están al revés: lo primero que pasó lleva had. | Have saved mezcla el presente con una historia pasada. | Buy está en presente y la historia es pasada.
+= Which sentence tells the events in the clearest order? | She had left before I called. | She left before I had call. | She has left before I called. | She leaves before I had called. :: Irse fue primero: had left. Llamar fue después: called.
+condicionales.0 | Would no va en la parte de if. Va en el resultado. | Studies iría con will pass. Would pass pide pasado. | Después de if no va will.
+= If I ___ more time, I would learn to paint. | had | would have | have | will have :: Situación imaginaria: if + pasado, would + verbo.
+condicionales.1 | Would catch habla del presente. "Had left" coloca todo en el pasado. | Had va en la parte de if. El resultado lleva would have. | Will es futuro real, y ese tren ya se fue.
+= If she had called, I ___ her. | would have helped | would help | had helped | will help :: Pasado que no ocurrió: if + had + participio, would have + participio.
+condicionales.2 | Con if diría que no te devuelven el dinero cuando tienes el recibo. Es al revés. | Provided that significa "siempre que" y cambia el sentido. | Without va con un sustantivo: without the receipt.
+= We will be late ___ we leave now. | unless | if | as long as | without :: "A menos que salgamos ya": unless.
+condicionales.3 | Con if habría que decir "If the climate had been". | Has no forma condicionales. | Would no abre este tipo de condición.
+= ___ I known about the delay, I would have taken the bus. | Had | If | Have | Would :: Inversión formal: Had I known equivale a If I had known.
+condicionales.4 | Después de if no va will cuando se habla de una condición real. | Would have no cabe en la parte de if. | Had had sería una condición pasada. Esto es una instrucción para hoy.
+= If it ___ tomorrow, the game will be canceled. | rains | will rain | would rain | rained :: Condición real de futuro: presente después de if.
+articulos.0 | En español decimos "el sueño". En inglés las ideas generales van sin artículo. | Sleep en general no se cuenta. | Sleeps es la forma del verbo con he o she.
+= ___ is the key to learning a language. | Practice | The practice | A practice | Practices :: Idea general e incontable: sin artículo.
+articulos.1 | Architect empieza con sonido vocálico, así que a cambia a an. | The señalaría a un arquitecto en particular. | En español decimos "quiere ser arquitecto". En inglés la profesión lleva artículo.
+= My aunt is ___ engineer. | an | a | the | (nothing) :: Las profesiones llevan artículo, y engineer empieza con sonido vocálico.
+articulos.2 | Advice no se cuenta, así que no lleva a ni an. Además useful suena "yu" y pediría a. | Advice no tiene plural. | Advice no tiene plural ni lleva a.
+= We need ___. | more information | more informations | an information | another informations :: Information no se cuenta. Para uno: a piece of information.
+articulos.3 | La h de hour es muda. Importa el sonido, no la letra. | The hour sería una hora concreta ya mencionada. | Un sustantivo contable en singular siempre necesita algo delante.
+= He studies at ___ university in Ohio. | a | an | (nothing) | some :: University empieza con el sonido "yu", que es de consonante: a.
+articulos.4 | A presenta algo nuevo. Ese perro ya se mencionó. | One dog sonaría a que hay varios y hablas de uno. | Any significa "cualquier".
+= She bought a lamp and a chair. ___ chair was broken. | The | A | One | Any :: Ya sabemos de cuál silla se habla: the.
+preposiciones.0 | Calca "depende de". El inglés usa on. | Depend y on son pareja fija. In no funciona. | From indica origen. Depend pide on.
+= It all depends ___ the weather. | on | of | from | in :: Depend on, siempre.
+preposiciones.1 | In va con meses, años y partes del día: in May. Los días llevan on. | Noon es una hora precisa: at. | Están invertidas: on para el día, at para la hora.
+= The store opens ___ nine ___ Mondays. | at / on | on / at | in / on | at / in :: Hora con at, día con on.
+preposiciones.2 | En español se discute "sobre" algo. Discuss va directo al objeto. | Discuss no acepta ninguna preposición delante del tema. | Of viene de traducir "de". Discuss va directo.
+= Please ___ before Friday. | answer the email | answer to the email | answer at the email | answer on the email :: Answer, igual que discuss, no lleva preposición.
+preposiciones.3 | Después de una preposición el verbo no va en forma base. | In ya es la preposición. To study sobra. | El pasado no puede ir después de una preposición.
+= He is good at ___ stories. | telling | tell | to tell | told :: Después de at va -ing, como después de cualquier preposición.
+preposiciones.4 | Arrive nunca va con to, aunque en español se llegue "a" un lugar. | In to no es correcto: un aeropuerto es un punto, at. | On se usa para superficies y días.
+= We arrived ___ Japan in the morning. | in | to | at | on :: Con ciudades y países: arrive in.
+gerundio.0 | Avoid pide -ing, nunca to. | Dos verbos seguidos necesitan una marca. Avoid pide -ing. | El pasado ya está en avoided.
+= Have you finished ___ the report? | writing | to write | write | wrote :: Finish, avoid, enjoy y suggest van con -ing.
+gerundio.1 | Calca "quiero que seas". Want no admite that. | Falta to: want + persona + to + verbo. | Mezcla dos estructuras. Want no admite that.
+= My parents want ___ medicine. | me to study | that I study | me study | that me study :: Want + persona + to + verbo.
+gerundio.2 | Un verbo en forma base no puede ser el sujeto. | The no va con un verbo en forma base. | For indica finalidad. Aquí falta el sujeto.
+= ___ alone is not always easy. | Living | Live | The live | For live :: La acción como sujeto va en -ing.
+gerundio.3 | Afford pide to, no -ing. | Falta to entre los dos verbos. | For buying no va después de afford.
+= We decided ___ at home. | to stay | staying | stay | for stay :: Decide, afford, hope y plan van con to.
+gerundio.4 | Suggest no admite to. | Calca "nos sugirió tomar". Sería suggested that we take. | Falta la marca -ing.
+= He recommended ___ early. | arriving | to arrive | us to arriving | arrive :: Recommend, igual que suggest, va con -ing.
+relativas.0 | Which es para cosas. Scientist es una persona. | Whose indica posesión y va seguido de un sustantivo. | Whom recibe la acción. Aquí la persona es quien descubre.
+= The woman ___ called you is my boss. | who | which | whose | whom :: Persona que hace la acción: who.
+relativas.1 | Which necesitaría una preposición: in which we first met. | That tampoco dice "en el que" por sí solo. | Who es para personas.
+= This is the town ___ I grew up. | where | which | that | who :: Lugar en el que pasa algo: where.
+relativas.2 | That no va después de una coma en información extra. | Who es para personas. | Where sería un lugar en el que pasa algo. Aquí el Nilo es quien fluye.
+= Mercury, ___ is the closest planet to the sun, has no moons. | which | that | who | what :: Entre comas y sobre una cosa: which.
+relativas.3 | Después viene "books", que pertenece al autor. Who no indica posesión. | Which es para cosas y no indica posesión. | Who's es who is. El posesivo es whose.
+= I know a boy ___ mother is a pilot. | whose | who | which | who's :: La madre de ese niño: whose.
+relativas.4 | El método no usa, es usado. Hace falta el participio. | Con which habría que decir which is used. | Así la oración tendría dos verbos principales: was used e is.
+= The photos ___ last night are beautiful. | taken | taking | which taken | were taken :: That were taken se reduce a taken.
+pasiva.0 | Letters es plural: were. | Las cartas no envían. Falta were. | Yesterday es tiempo cerrado. No va con have.
+= The windows ___ last week. | were cleaned | was cleaned | cleaned | have been cleaned :: Plural, pasado cerrado y acción recibida: were cleaned.
+pasiva.1 | La biblioteca no construye, la construyen: is being built. | Has built diría que la biblioteca construyó algo. | Is been no existe. Es is being o has been.
+= The road ___ this week. | is being repaired | is repairing | has repaired | is been repaired :: En curso y recibida: is being + participio.
+pasiva.2 | Falta be entre el modal y el participio. | Después de be va el participio: finished. | Después de must no va to.
+= The form should ___ in ink. | be signed | signed | be sign | to be signed :: Modal + be + participio.
+pasiva.3 | Falta el sujeto it. | Así parecería que una cosa concreta lo dice. | They no es el sujeto. La fórmula es it is said that.
+= ___ that the company will close. | It is believed | Is believed | It believes | They are believed :: "Se cree que": it is believed that.
+pasiva.4 | Calca "se encontraron tres errores". En inglés los errores son el sujeto. | Falta poner el sujeto delante. | Sin sujeto delante parece una orden o una frase incompleta.
+= Which sentence is correct? | A new planet was discovered. | It was discovered a new planet. | Was discovered a new planet. | Discovered a new planet. :: Lo descubierto va primero: a new planet was discovered.
+indirectas.0 | Esa es la pregunta directa. Dentro de otra oración se recupera el orden normal. | La hora va con be, no con does. | La hora va con be, no con does.
+= Do you know where ___? | the bank is | is the bank | does the bank | the bank does :: Pregunta indirecta: sujeto antes del verbo.
+indirectas.1 | Did se queda en la pregunta directa. Aquí desaparece. | Did left tiene dos marcas de pasado, y el auxiliar sobra. | El sujeto va antes del verbo.
+= Tell me what ___. | he said | did he say | he did said | said he :: Sin did: what he said.
+indirectas.2 | That introduce una afirmación. Aquí hay una duda de sí o no. | Do no introduce preguntas indirectas. | What pregunta por una cosa. La respuesta aquí es sí o no.
+= I wonder ___ she will come. | if | that | does | what :: Duda de sí o no: if o whether.
+indirectas.3 | Say no lleva la persona directamente: said to us, o told us. | Tell necesita a la persona: told us. | A said to le falta la persona.
+= She ___ that the class was canceled. | told me | said me | told | said to :: Tell + persona. Say va sin ella: She said that...
+indirectas.4 | Ese es el orden de la pregunta directa. | El sujeto va antes del verbo. | Does sobra fuera de la pregunta directa.
+= Can you explain how ___? | this works | does this work | works this | this does work :: Orden normal y sin auxiliar: how this works.
+conectores.0 | Although va con sujeto y verbo: although it was noisy. | However une dos oraciones y va seguido de coma. | Even though pide sujeto y verbo.
+= ___ the rain, the game continued. | Despite | Although | Even though | However :: The rain es un sustantivo sin verbo: despite.
+conectores.1 | Because presentaría la causa. Ir al parque es la consecuencia. | Although marca contraste, y aquí no lo hay. | Despite va con un sustantivo y marca contraste.
+= She forgot her password; ___, she couldn't log in. | therefore | although | because | despite :: La segunda parte es resultado de la primera: therefore.
+conectores.2 | Después de despite no va una oración con sujeto y verbo. | However necesita otra puntuación: punto o punto y coma antes, y coma después. | Because of daría una causa, y aquí hay contraste. Además pide sustantivo.
+= I enjoyed the book ___ it was very long. | even though | despite | however | because of :: It was very long es una oración completa y hay contraste: even though.
+conectores.3 | Because pide sujeto y verbo: because there was a storm. | Since pide una oración cuando expresa causa. | Therefore presenta el resultado, no la causa.
+= We stayed home ___ the heat. | because of | because | since | so :: The heat es un sustantivo: because of.
+conectores.4 | For example suele ir entre comas y abre otra idea. | As such significa "como tal". | Like as no existe. Es like o such as.
+= Citrus fruits ___ lemons and oranges contain vitamin C. | such as | for example | as such | like as :: Ejemplos dentro de la misma oración: such as.
+inversion.0 | Con rarely al inicio, el auxiliar pasa delante del sujeto. | El auxiliar está, pero va antes de we. | Solo be se invierte sin ayuda. Con see hace falta do.
+= Never ___ such a beautiful place. | have I seen | I have seen | I seen have | saw I :: Negativo al inicio: auxiliar + sujeto + participio.
+inversion.1 | Después de not only al inicio se invierte el orden. | Did no va con late: se dice was late. | Falta invertir, y did no va con late.
+= Not only ___ expensive, but it is also slow. | is it | it is | does it | it does :: Con be se invierte el propio verbo: is it.
+inversion.2 | Only + tiempo al inicio obliga a invertir. | Did va antes del sujeto. | Learned no se invierte solo. Necesita did.
+= Only then ___ the problem. | did she understand | she understood | she did understand | understood she :: Only then al inicio: did + sujeto + forma base.
+inversion.3 | That surprised me sería una oración aparte. Lo que = what. | Which elige entre opciones y no abre este tipo de sujeto. | It surprised me ya es una oración completa y choca con was.
+= ___ I need is a long vacation. | What | That | Which | It :: "Lo que necesito": what I need.
+inversion.4 | La inversión va en la parte principal, y aquí falta. | Did va antes de we. | Went no se invierte solo: did we go.
+= Not until midnight ___ home. | did they get | they got | they did get | got they :: Not until al inicio: se invierte la parte principal.
+concordancia.0 | Te atrajo photos, que está pegado al verbo. El sujeto es the quality. | Were también es plural. El sujeto quality es singular. | Be no va conjugado así.
+= The price of the tickets ___ too high. | is | are | were | be :: El sujeto es the price, singular.
+concordancia.1 | Everybody parece plural porque son muchos, pero en gramática es singular. | Tampoco es plural, y have no lleva -ing para la posesión. | Falta un verbo conjugado.
+= Each of the students ___ a laptop. | has | have | are having | having :: Each manda y es singular: has.
+concordancia.2 | More es para adjetivos largos: more expensive. | No se suman las dos marcas: shorter ya compara. | Shortest es "el más corto de todos". Aquí solo hay dos.
+= The second exam was ___ than the first. | easier | more easy | more easier | easiest :: Easy termina en y: easier, sin more.
+concordancia.3 | Few es para lo que se cuenta: few hours. | Many es para lo que se cuenta. | A few se usa con cosas que se cuentan.
+= There are ___ seats available, so hurry. | few | little | much | a little :: Seats se cuentan: few.
+concordancia.4 | Delante del sustantivo funciona como adjetivo, y los adjetivos no llevan plural. | No hay posesión: nadie es dueño del piso. | Second es ordinal: segundo. Aquí son dos pisos.
+= She has a ___ daughter. | five-year-old | five-years-old | five years old | fifth-year-old :: Como adjetivo antes del sustantivo: guiones y singular.
+r-palabras.0 | Encaja en letras, pero falta el verbo que une results con surprising. | Well es un adverbio. La oración se queda sin verbo. | West es un punto cardinal.
+= The streets we__ empty at night. | were | went | well | west :: Sujeto plural + adjetivo: falta el verbo were.
+r-palabras.1 | Importance es un sustantivo. Antes de decision va un adjetivo. | Importing viene de importar mercancía. | Imported es algo traído de otro país.
+= They reached a fin__ agreement. | final | finally | finish | find :: Entre a y un sustantivo va un adjetivo: final.
+r-palabras.2 | Después de have va el participio, no la forma con -s. | User es una persona. | Usual es adjetivo. Después de have hace falta un verbo.
+= Scientists have sho__ that the theory works. | shown | shows | shop | short :: Have + participio: show, showed, shown.
+r-palabras.3 | On no forma pareja con sign en este sentido. | Or une alternativas. | Oh es una interjección.
+= It was a matter o_ time. | of | on | or | oh :: A matter of time: cuestión de tiempo. Of es la opción más frecuente tras un sustantivo.
+r-palabras.4 | There indica lugar o existencia. Los nidos son de los pájaros. | These cabe en gramática, pero faltan tres letras para completar e-i-r. Cuenta los espacios. | Those no completa los espacios, y el sentido pide el dueño.
+= The workers finished th____ shift at noon. | their | there | these | those :: El turno es de los trabajadores: their. Cinco letras en total.
+r-diaria.0 | Leíste unless como if. Quienes reservan en línea no pagan. | Alguien paga: la excepción después de unless. | Es gratis para todos menos para quien llama.
+= "Entry is free unless you arrive after noon." Who pays? | People who come late | People who come early | Nobody | Everyone :: Unless marca la excepción: los que llegan después de las doce.
+r-diaria.1 | El domingo todavía está dentro del periodo cerrado. | Es justo el periodo en que está cerrado. | Es al revés: el lunes es cuando abre.
+= "The pool is closed until June 1." When can you swim? | On June 1 | On May 31 | Before June 1 | Never :: Until marca cuándo termina el cierre.
+r-diaria.2 | No longer es "ya no". Ahora está prohibido. | Longer aquí no mide tiempo de estacionarse. | Si "ya no" se puede, es porque antes se podía.
+= "We no longer accept cash." What changed? | Cash was accepted before | Cash is accepted now | Paying takes longer | Cash was never accepted :: No longer: antes sí, ahora no.
+r-diaria.3 | El recibo es lo que ya no hace falta. | Instead of descarta una de las dos. | Una sí se pide: la que va antes de instead of.
+= "Use the side door instead of the main entrance." Where do you enter? | By the side door | By the main entrance | By either one | By neither one :: Lo que sigue a instead of es lo que se descarta.
+r-ideas.0 | Es verdad, pero cubre una sola parte. | Es demasiado amplia: el texto habla de una ruta concreta. | Solo cubre el principio del texto.
+= A text explains how coral forms, grows and dies. Which is the best main idea? | The life cycle of coral | The death of coral | The beauty of the ocean | How coral begins :: La idea principal abarca todas las partes, sin pasarse.
+r-ideas.1 | Dice lo contrario: few subraya que fueron pocos. | Few no es cero. Para eso se dice none. | A few more compara con otro grupo que no se menciona.
+= The text says "the plan had little effect". Which option matches? | It changed almost nothing | It had a small but useful effect | It had no effect at all | It had a growing effect :: Little sin a es casi nada. A little sería "algo".
+r-ideas.2 | Some la hace prudente, y es fácil que sea cierta. | Often deja lugar a excepciones. | Could solo habla de posibilidad.
+= Which answer is most suspicious? | The treaty ended every conflict in the region. | The treaty reduced some tensions. | The treaty may have helped trade. | The treaty was often ignored. :: Every no deja excepciones. Busca si el texto de verdad lo afirma.
+r-ideas.3 | Una fecha contesta when. | Una definición contesta what is. | Los ejemplos ilustran, pero no dan la causa.
+= The question asks "how". What should the answer contain? | A process or method | A date | A person's name | A reason :: How pregunta por la manera. La razón contesta why.
+r-inferencia.0 | El texto habla de permiso, no de ganas. | For the first time no cuenta cuántas veces votaron. | No se dice que otros no pudieran.
+= "The museum finally opened its archives to the public." What is implied? | The public could not see them before | The museum was closed before | The archives are new | The public did not care :: Finally y opened sugieren que antes no se podía.
+r-inferencia.1 | But few accept it dice lo contrario. | Elegant no significa fácil de demostrar. | Mezcla palabras del texto con otro sentido. Es una trampa típica.
+= "The device is clever, but hardly anyone uses it." The author suggests the device | is not popular | is very common | is hard to build | was invented by few people :: Después de but viene lo que importa: hardly anyone = casi nadie.
+r-inferencia.2 | Es el sentido físico. Una crítica no corta. | Sharp puede ser "listo" al hablar de una persona, no de una crítica. | Existe en "a sharp rise", pero drew criticism pide la idea de dureza.
+= "The speech struck a hopeful note." Note means | tone | written message | musical sound | bank bill :: Por el contexto: el discurso tuvo un tono esperanzador.
+r-inferencia.3 | El ejemplo habla de que engañan, no de que importan. | Sigue el mismo tema, no abre otro. | Un ejemplo muestra. Una definición explica qué es.
+= An example appears after "Small changes can have large effects." Its purpose is to | show one small change that had a big result | prove that changes are bad | introduce a new topic | define the word effect :: El ejemplo ilustra la oración que lo presenta.
+l-responder.0 | Yes, I do significa "sí me molesta". Estarías diciendo que no se siente. | Dice que te molesta. | No es una respuesta natural, y mind no es invitación.
+= "Do you mind if I turn on the light?" You agree. | No, go ahead. | Yes, I mind. | Yes, I do. | Yes, turn it. :: Mind pregunta si molesta. Para dar permiso se contesta que no.
+l-responder.1 | En español dirías "no, sí tengo hambre". En inglés yes o no va con la realidad: tienes hambre, entonces yes. | Yes y I'm not se contradicen. | No e I am se contradicen.
+= "Don't you like the soup?" You love it. | Yes, it's delicious. | No, it's delicious. | Yes, I don't. | No, I do. :: Te gusta, entonces yes, sin importar que la pregunta sea negativa.
+l-responder.2 | By bus contesta how did you come. Caíste en la palabra come. | At nine contesta when. | No da la causa del retraso.
+= "How come you didn't call?" | My phone died. | By phone. | At seven. | I called a taxi. :: How come equivale a why: pide una razón.
+l-responder.3 | Toma hand en sentido literal. La expresión pide ayuda. | Otra vez literal: no pregunta qué llevas en la mano. | Repite la palabra hand, pero no contesta a la petición.
+= "Can I pick your brain for a minute?" | Of course, ask me anything. | My head hurts. | I picked it already. | It's in my brain. :: Pick your brain es pedirte consejo o información.
+l-oido.0 | Can't suena fuerte y con la vocal completa: /kænt/. Aquí casi no se oye. | Couldn't tiene otra vocal y dos sílabas. | Came no va seguido de do it.
+= You hear "She CAN'T swim" with a strong vowel. It means | she is not able to swim | she is able to swim | she could swim | she came to swim :: La forma negativa se pronuncia fuerte. La afirmativa se reduce a "kn".
+l-oido.1 | Should nunca va seguido de to. | La -a viene de have reducido, no de of course. | Shoulder es hombro. Suena parecido, pero la gramática no encaja.
+= "Gonna" stands for | going to | got a | gone away | going on :: Going to + verbo, al hablar rápido.
+l-oido.2 | Así sonaría palabra por palabra, no en habla rápida. | Falta el it, que queda escondido entre las otras dos. | No se enlaza con ese orden ni con esas vocales.
+= In fast speech, "an hour ago" sounds like | "a-nou-ra-go" | "an, hour, ago" | "on hour go" | "a now ergo to" :: La consonante final se pega a la vocal que sigue.
+l-oido.3 | The y a casi desaparecen al hablar. | To, of y for se reducen. | Have, can y do se reducen cuando acompañan a otro verbo.
+= Which word is probably stressed in "I left it on the table"? | table | it | on | the :: Table lleva la información nueva. Las otras son palabras de apoyo.
+l-conversacion.0 | Suena a "cuéntame", pero como respuesta a una queja es "ni me digas". | No expresa confusión. | No pide guardar un secreto.
+= "This line is so slow." "You're telling me!" The second speaker | agrees | disagrees | wants more details | didn't hear :: You're telling me! = ¡a mí me lo dices! Es acuerdo.
+l-conversacion.1 | Slip es resbalar, pero aquí lo que resbaló fue la idea. | Eso sería changed my mind. | No hay confusión: simplemente no se acordó.
+= "I lost track of time." The speaker | didn't notice how late it was | lost a watch | missed the train tracks | was bored :: Perder la noción del tiempo.
+l-conversacion.2 | El coche está en el taller. | In the shop aquí es "en el taller", no en venta. | Shop es la trampa. No habla de ir de compras.
+= "I'd love to, but I have a shift tonight." The speaker will probably | say no to the plan | go to the party | quit the job | change clothes :: I'd love to, but... es un no amable.
+l-conversacion.3 | Es el dato descartado. El examen suele ponerlo como opción. | La corrección elimina uno de los dos. | Sí hay un dato válido: el segundo.
+= "Room 12, sorry, I mean room 20." You should note | room 20 | room 12 | both rooms | neither room :: I mean corrige lo anterior.
+l-charla.0 | No cambia quién habla. | Turns out presenta un hecho, no una duda. | No define un término. Cuenta un resultado inesperado.
+= "Contrary to what people assumed, the site was a market." This introduces | a correction of an earlier belief | a list of examples | a definition | a personal story :: Contrary to avisa que la idea anterior era falsa.
+l-charla.1 | Es casi la oración entera. Mientras la escribes, pierdes la siguiente. | Falta la relación. Una palabra sola no te ayudará a contestar. | Es larga y cambia la idea: no se dijo que fuera malo.
+= The best note for "Cold water holds more oxygen than warm water" is | cold H2O → more O2 | the cold water holds more oxygen than the warm one | water | oxygen is good for fish :: Símbolos y relación, sin escribir la oración.
+l-charla.2 | Think of a party no es una invitación real. | Al contrario: aclara el tema que ya tenía. | No menciona ninguna fecha.
+= A professor says "It works like a filter in a coffee machine." Why? | To explain something with a familiar image | To talk about breakfast | To change the topic | To sell a product :: Es una analogía: une lo nuevo con algo conocido.
+l-charla.3 | Mientras la buscas en la memoria, pierdes dos más. | Sin notas no podrás contestar sobre lo que sigue. | El tema general ya lo sabes. Lo que falta es lo que viene.
+= You don't know a word the speaker uses. You should | keep listening for an explanation | stop and translate it | write its spelling carefully | stop listening :: Los ponentes suelen explicar los términos en la frase siguiente.
+w-email.0 | El registro es para un amigo, no para un profesor. | La cortesía no está mal, pero retrasa el propósito y suena traducida del español. | You need to suena a orden.
+= Best opening for an email to a landlord | I am writing to report a leak in my bathroom. | Hey! Big problem here! | I hope this email finds you and your family in good health. | Fix my bathroom. :: Propósito claro, tono cordial y sin rodeos.
+w-email.1 | I want suena exigente en inglés, aunque en español "quiero" pase. | Es una orden. | Must impone una obligación.
+= Most polite request | Could you please send me the form? | Send me the form. | I need the form now. | You have to send me the form. :: Could you please abre espacio para decir que no.
+w-email.2 | No dice cuál problema. | No aporta ningún dato. | Opina sin contar qué pasó.
+= Which detail helps the score most? | The heater stopped working on Monday night. | There is a problem with something. | It is not good. | I am not happy. :: Qué, cuándo y dónde: eso es desarrollo.
+w-email.3 | Aquí to es preposición, así que pide -ing: hearing. | Falta to. | Cambia el sentido y el tiempo verbal. La fórmula es look forward to.
+= Correct closing | Thank you for taking the time to read this. | Thank you for take the time to read this. | Thank you for to take the time. | Thanks you for taking the time. :: For + -ing: thank you for taking.
+w-discusion.0 | Repite la idea con otras palabras. | Abre dos ideas nuevas en vez de desarrollar la primera. | Afirma, pero no muestra nada.
+= Best development of "Public transportation saves money" | My bus pass costs less than one week of parking downtown. | It is very economical for people. | It also helps the environment and health. | This is obvious. :: Un dato concreto que se puede imaginar.
+w-discusion.1 | Dice que estás de acuerdo, pero no añade nada. | Solo resume. No aporta. | Descalifica sin razón y suena brusco.
+= Best way to use a classmate's post | Claire is right about skills, though she assumes every job teaches them. | I think the same as Claire. | Claire talked about a bakery. | Claire's idea is bad. :: Toma su punto y le añade un matiz propio.
+w-discusion.2 | For example introduce un ejemplo. | Therefore introduce una consecuencia. | Too añade, pero no concede.
+= Which adds a concession? | Of course, not everyone can afford it. | As a result, not everyone can afford it. | For instance, not everyone can afford it. | Similarly, not everyone can afford it. :: Of course, al inicio, reconoce el argumento contrario.
+w-discusion.3 | En un minuto quedaría a medias y sin revisar. | Reescribir rompe lo que ya funciona. | El contador aparece en pantalla. Contar a mano no suma puntos.
+= You have nine minutes left and a blank page. You should | choose a position and one example | write a long introduction | list every possible reason | translate a text from Spanish :: Una posición y un ejemplo bastan para arrancar y desarrollar.
+w-errores.0 | Calca "estoy de acuerdo". Agree ya es el verbo. | Agreed con be se usa para acuerdos entre partes, no para tu opinión. | Agree describe una postura, no una acción en curso.
+= ___ with the author. | I don't agree | I am not agree | I'm not agreed | I no agree :: Agree se niega como cualquier verbo: don't agree.
+w-errores.1 | Take a decision viene de "tomar una decisión". En inglés americano es make. | Do va con tareas: do homework. | Have a decision no es la combinación natural.
+= I ___ a mistake on the form. | made | did | took | had :: Make a mistake, igual que make a decision.
+w-errores.2 | Explain no acepta a la persona justo después. | La persona va después del objeto. | Explain va directo a la cosa, sin about.
+= He described ___. | the place to us | us the place | to us the place | us about the place :: Describe funciona igual que explain: cosa primero, to + persona después.
+w-errores.3 | Dos oraciones completas no se unen solo con coma. | Sin puntuación ni conector se juntan dos oraciones. | La coma después de so sobra.
+= Choose the correct punctuation. | I was hungry, but the store was closed. | I was hungry, the store was closed. | I was hungry the store was closed. | I was hungry, but, the store was closed. :: Coma antes de la conjunción, no después.
+w-errores.4 | Knew es "ya conocía". Encontrarlos por primera vez es meet. | Have known no va con last year. | Meet es presente. Last year pide pasado.
+= Where did you ___ your best friend? | meet | know | met | knew :: Conocer a alguien por primera vez es meet. Con did, forma base.
+s-repetir.0 | Corta frases que van juntas: the staff, a green name tag. | Palabra por palabra satura la memoria. | El primer grupo es demasiado largo y separa green de name tag.
+= How would you group: "The library on the second floor closes at nine"? | The library / on the second floor / closes at nine | The / library on the / second floor closes / at nine | The / library / on / the / second | The library on the second / floor closes at / nine :: Cada grupo es una idea completa.
+s-repetir.1 | Pierdes tiempo y puedes quedarte sin terminar. | El silencio cuesta más que una palabra perdida. | Sorry añade palabras que no estaban.
+= The sentence is long and you remember only the first half. Best option | Say that half clearly | Say nothing | Invent a different ending | Ask for a repetition :: Lo que repitas bien cuenta. Inventar o callar resta más.
+s-repetir.2 | Los sustantivos llevan la fuerza, así que se recuerdan. | Los nombres llaman la atención. | Los números suelen pronunciarse con énfasis.
+= Which ending is easy to lose? | The -s in "she works" | The word "hospital" | The number "fifty" | The name "Boston" :: Las terminaciones son débiles, y perderlas cuesta exactitud.
+s-sonidos.0 | Después de k suena /t/: "workt", una sílaba. | Después de v suena /d/: "livd", una sílaba. | Después de p suena /t/: "stopt", una sílaba.
+= In which verb is -ed a separate syllable? | wanted | watched | played | laughed :: Want termina en t: wan-ted. Solo t y d añaden sílaba.
+s-sonidos.1 | El verbo live tiene la i corta y relajada. | Give lleva la misma vocal corta que live. | Love tiene otra vocal.
+= "Sheep" has the same vowel as | meat | ship | sit | bed :: La i larga: sheep, meat, leave. Ship y sit llevan la corta.
+s-sonidos.2 | La e no se pronuncia: no es "as-ked". | Solo suena una vocal. | Toda palabra tiene al menos una sílaba.
+= How many syllables in "helped"? | one | two | three | four :: /helpt/: la e es muda.
+s-sonidos.3 | Cheap empieza con ch. | Church empieza con ch. | Chair empieza con ch.
+= Which begins with the sound ch? | chocolate | shoe | sure | ship :: Chocolate lleva ch. Las otras tres empiezan con sh, incluida sure.
+s-entrevista.0 | Gasta segundos comentando la pregunta. | Es verdad, pero no responde. | Define, pero no da tu preferencia.
+= Best first sentence for "Do you like cooking?" | I do, mainly because it helps me relax. | Cooking is an important activity. | That is a good question. | Many people cook every day. :: Respuesta y razón en la primera frase.
+s-entrevista.1 | Repetir no suma desarrollo. | El silencio desperdicia más de la mitad del tiempo. | Cierra la respuesta demasiado pronto.
+= You have five seconds left. You should | finish your sentence calmly | start a new reason | speak twice as fast | stop in the middle :: Una idea cerrada suena mejor que otra a medias.
+s-entrevista.2 | Ehhh es la muletilla del español. | Está bien en clase, pero en el examen muestra que te falta una palabra. Mejor dilo de otra forma. | Un silencio largo resta fluidez.
+= You forget the word "nurse". Best option | Say "a person who takes care of patients" | Say it in Spanish | Stop talking | Say "I don't know the word" :: Describir la palabra mantiene la fluidez y muestra vocabulario.
+s-entrevista.3 | Un ejemplo se introduce con for instance. | Una causa va con because o since. | Una conclusión va con so o overall.
+= "On top of that, ..." introduces | an additional point | a contrast | an example | a doubt :: On top of that = además de eso.
+dia.0 | Es lo contrario: la dificultad alta suele ser buena señal. | El formato es adaptativo, no es un error. | El segundo módulo es parte normal de la sección.
+= The second module feels easy. You should | keep working carefully | relax and go faster | assume you failed | leave early :: Sea cual sea el módulo, cada acierto cuenta.
+dia.1 | Una casilla vacía vale cero seguro. | No se puede volver a un módulo terminado. | Perderías todos los puntos que quedan.
+= Two options are clearly wrong and you are unsure about the others. You should | choose one of the two left | leave it blank | choose a wrong one | spend five minutes on it :: Elegir entre dos da 50%. En blanco da cero.
+dia.2 | Te cansa justo antes de necesitar la cabeza fresca. | Aprender cien palabras en una noche no se fija. | Dormir mal resta más de lo que suma repasar.
+= On the morning of the test it is best to | do a short warm-up in English | learn a new grammar topic | take a full practice test | avoid English completely :: Un calentamiento breve activa el oído sin cansarte.
+participio.0 | Have read necesita un sujeto delante: I have read. | Es pasivo: diría que a ella la leyeron. | También es pasivo, y no marca lo anterior.
+= ___ her degree, she moved to Chicago. | Having finished | Have finished | Having been finished | Being finished :: Primero terminó, luego se mudó: having + participio.
+participio.1 | La cama no estaba cansada. El sujeto tiene que ser quien viajó. | It no viajó ni se cansó. | El sujeto es "nobody's phone", y un teléfono no se cansa.
+= Which sentence is correct? | Walking home, I saw a fox. | Walking home, a fox crossed the road. | Walking home, it started to rain. | Walking home, my keys fell. :: Quien camina debe ser el sujeto: I.
+participio.2 | Lost está en pasado y le falta un conector: and lost. | Después de having va el participio, y aquí basta losing. | Dos oraciones completas unidas solo con coma.
+= The storm hit the coast, ___ hundreds of homes. | damaging | damaged | having damage | it damaged :: La consecuencia se pega con coma + -ing.
+participio.3 | El informe no escribe. Lo escribieron. | Having written es activo: diría que el informe escribió algo. | Wrote es pasado simple y necesita un sujeto.
+= ___ from the air, the city looks like a star. | Seen | Seeing | Having seen | Saw :: La ciudad es vista: participio pasivo.
+participio.4 | Es activo: diría que el autor rechazó algo. | Es activo, y no indica que fue antes. | Falta having delante de been.
+= ___ twice already, the bridge needed new supports. | Having been repaired | Having repaired | Repairing | Been repaired :: El puente recibió la acción, y fue antes: having been + participio.
+subjuntivo.0 | Después de proposed that no se conjuga: queda be. | El pasado de proposed no arrastra al otro verbo. | Would be se usa en otras estructuras. Propose pide forma base.
+= The doctor recommended that he ___ more. | rest | rests | rested | would rest :: Recommend that + forma base, también con he.
+subjuntivo.1 | Suena natural, pero el subjuntivo quita la -s. | El pasado no corresponde: se pide algo, no se cuenta. | Después de vital that no va will.
+= It is essential that every student ___ present. | be | is | was | will be :: It is essential that + forma base: be.
+subjuntivo.2 | Know lo presentaría como un hecho, y con he sería knows. | Know no lleva -ing. | Has know no existe: sería has known.
+= She talks as if she ___ the owner. | were | be | is being | has be :: Irreal: as if + pasado. Con be, en registro formal, were.
+subjuntivo.3 | Después de it's time you va pasado, aunque hables de ahora. | Will no cabe en esta estructura. | Making no puede ir con you aquí.
+= It's high time we ___ home. | went | go | will go | going :: It's high time + pasado: ya deberíamos.
+subjuntivo.4 | La forma base exigiría algo: "insiste en que envíe". El recibo muestra que cuenta un hecho. | Be sent diría que la enviaran a ella. | Falta un verbo conjugado.
+= He insists that he ___ innocent. He wasn't even there. | is | be | being | to be :: Aquí insist asegura un hecho, no exige nada: verbo normal.
+matizar.0 | Always no deja excepciones y es fácil de refutar. | Everyone es un absoluto. | Cuatro dudas juntas dejan la idea vacía.
+= Which claim is best measured? | Short breaks tend to improve concentration in long classes. | Breaks always improve concentration. | Nobody can study without breaks. | Breaks could maybe perhaps help. :: Tend to es una sola marca de cautela, y el caso es concreto.
+matizar.1 | Therefore presenta una consecuencia. | For instance presenta un ejemplo. | Likewise compara cosas parecidas.
+= ___, the sample was small. Even so, the pattern is clear. | Admittedly | As a result | For example | Similarly :: Se concede un punto y luego se responde: even so.
+matizar.2 | Large no describe al plan. Es parte de una expresión fija. | No habla de suerte. | Es "en general", no "por completo".
+= "For the most part, critics liked it" means | most critics liked it | all critics liked it | critics liked one part | few critics liked it :: For the most part = en su mayoría.
+matizar.3 | Proves y maybe se contradicen. | Say possibly no es una combinación natural. | Obligates significa obligar.
+= The data ___ to a change in habits. | point | prove | demand | oblige :: Point to es un verbo de cautela: señalar, sin afirmar del todo.
+matizar.4 | Suggests es una sola marca. | May es una sola marca. | Appears es una sola marca.
+= Which is over-hedged? | It may possibly tend to appear somewhat useful. | It may be useful. | It tends to be useful. | It appears useful. :: Cinco cautelas para decir "es útil".
+nominal.0 | Rise up es verbo. Después de this va un sustantivo. | Raising es subir algo. Aquí el sustantivo es increase o rise. | Increased es el verbo en pasado.
+= The factory closed. This ___ left 300 people without work. | closure | close down | closing it | closed :: This + sustantivo que resume: closure.
+nominal.1 | No comentaron nada. Refusal es negarse. | La negativa es del consejo: of the board. | No hubo comentario que rechazar.
+= "The failure of the team to respond" means | the team did not respond | the team responded badly | the response failed the team | someone failed the team :: Failure to + verbo: no hacerlo.
+nominal.2 | Es una forma verbal, no el sustantivo. | Relation viene de relate. | Relief viene de relieve.
+= The noun from "refuse" is | refusal | refusing to | refusion | refuge :: Refuse, refusal. Igual que propose, proposal.
+nominal.3 | Suena a comunicado de empresa. | Otra vez demasiado formal para un amigo. | Además de formal, "decision of canceling" no es correcto: decision to cancel.
+= Best sentence for a research report | The introduction of fees reduced attendance. | They put fees and people stopped going. | Fees came and wow, nobody went. | People didn't like the fees at all. :: En lo académico, los nombres condensan la idea.
+nominal.4 | This solo es vago: no dice a qué se refiere. | It ambivalent no tiene gramática. Falta un sustantivo con this. | Ambivalent es adjetivo. Después de such haría falta un sustantivo.
+= Sales fell and staff left. ___ forced the store to close. | This decline | This | It decline | Such declined :: This + nombre que interpreta lo anterior.
+elipsis.0 | Falta algo que sustituya a "the population". | Those es plural y population es singular. | It no puede ir seguido de of.
+= The winters here are colder than ___ of my hometown. | those | that | the | them :: Sustituye a the winters, que es plural: those.
+elipsis.1 | Significaría "no tengo esperanza". Para "espero que no" va hope not. | No niega otra palabra de ese modo. | Not va después de hope.
+= "Is she coming?" "I ___." | hope so | hope yes | hope it yes | so hope :: "Espero que sí" es hope so, nunca hope yes.
+elipsis.2 | Después de helped to quedaría colgando otro verbo. | Con has iría solo has. Done help no es correcto. | Was no puede sustituir a help.
+= She said she would call, and she ___. | did | called to | has done call | was :: Did sustituye a toda la acción: called.
+elipsis.3 | Parece negativo, pero es "no podría estar más de acuerdo". | Es una postura muy clara. | Couldn't aquí no habla de capacidad.
+= "Couldn't care less" means the speaker | doesn't care at all | cares a lot | is worried | cannot decide :: Es imposible que le importe menos.
+elipsis.4 | Después de neither se invierte: neither has he. | Hasn't y neither son doble negación. | So es para afirmaciones: so has he.
+= I don't eat meat, and ___. | neither does she | neither she does | she doesn't neither | so does she :: Negación + neither + auxiliar + sujeto.
+colocar.0 | Give light no es la combinación. Light va con shed. | Make no forma pareja con light. | Se parece a otras expresiones, pero la pareja fija es shed light on.
+= The report ___ attention to the problem. | draws | makes | gives to | does :: Draw attention to: llamar la atención sobre algo.
+colocar.1 | Rise no lleva objeto: prices rise. Levantar algo es raise. | Make a question es un calco. Con results va raise. | Do no va con question.
+= The article ___ several concerns. | raises | rises | makes | does :: Raise concerns, questions o issues.
+colocar.2 | Strongly va con recommend u oppose. | Hugely va con popular o successful. | Deeply va con concerned o rooted.
+= We ___ recommend booking early. | strongly | highly unlikely | hardly | heavily :: Strongly recommend es la pareja natural.
+colocar.3 | Arrive at an agreement existe, pero lleva at. | Do no va con agreement. | Calca "llegar a hacer". La pareja es reach an agreement.
+= After hours of debate, they ___ a compromise. | reached | arrived | did | got to :: Reach a compromise, an agreement, a conclusion.
+colocar.4 | En español la lluvia es fuerte. En inglés es heavy. | Hard es adverbio: it rained hard. Como adjetivo va heavy. | Big no va con rain.
+= The ___ traffic made us late. | heavy | strong | hard | big :: Heavy rain, heavy traffic, heavy snow.
+seis-lectura.0 | Less than niega candid con elegancia. No fue sincera. | Candid no habla de duración. | Candid es franca. No tiene que ver con confusión.
+= "The hotel was less than spotless." The author means it was | rather dirty | very clean | small | expensive :: Less than + cualidad positiva es una crítica disfrazada.
+seis-lectura.1 | Es lo contrario: so-called pone distancia. | Nada sugiere que se incluya. | Cuestiona su autoridad, no dice que le sean desconocidos.
+= "This supposedly simple task took a week." The author thinks the task | was not simple | was simple | was unimportant | was finished early :: Supposedly marca distancia con lo que se afirmaba.
+seis-lectura.2 | Un factor entre otros: coincide con contributed. | Si solo contribuyó, es posible que hubiera más causas. | Played a part equivale a contributed.
+= The text says "Trade helped the city grow." Which option is wrong? | Trade alone made the city grow. | Trade was a factor in its growth. | The city benefited from trade. | Trade supported the city's growth. :: Helped no es "fue la única causa".
+seis-lectura.3 | Dos negaciones se cancelan: sí tiene algo bueno. | Es un elogio moderado, no total. | Si opina sobre su mérito, la conoce.
+= "The result was hardly unexpected." The author | had expected it | was surprised | disliked it | did not understand it :: Hardly + unexpected: casi nada inesperado, o sea, esperado.
+seis-habla.0 | Contesta, pero con las mismas palabras de la pregunta. | Comenta el tema sin decir nada. | Es una frase que sirve para todo y no aporta.
+= Most sophisticated opening for "Is competition good for children?" | It can be, as long as losing is treated as normal. | Yes, competition is good for children. | Competition is a big topic. | There are pros and cons. :: Responde y pone una condición que se puede desarrollar.
+seis-habla.1 | Para eso la fuerza caería en stole. | Para eso la fuerza caería en say. | Para eso la fuerza caería en it.
+= "I didn't say he STOLE it." The stress suggests | he did something else with it | another person did it | he stole another thing | I wrote it down :: El contraste cae en la acción: quizá la tomó prestada.
+seis-habla.2 | Repite la tesis. | Cierra de golpe y no suma nada. | Resume lo mismo con una fórmula.
+= Best closing after arguing that cities need more trees | And that means deciding which streets lose a parking lane. | So, cities need more trees. | That is all I have to say. | To conclude, trees are good. :: Lleva la idea a una consecuencia concreta.
+seis-habla.3 | No es pregunta: la inversión viene de not until. | Solo se menciona un año. | Basta con un not. Lo que sigue es la parte principal invertida.
+= A sentence starts "Had they known earlier". What should you expect? | A result with would have | A question | A list of names | A future plan :: Had they known = if they had known. Falta el resultado.
+seis-escribe.0 | Está de acuerdo, pero no aporta. | Podría servir para cualquier tema. | Anuncia que dirá algo, pero no lo dice.
+= Which adds most to a discussion? | Neither post mentions who would pay for it. | I like both ideas a lot. | This topic is very important today. | Everyone has a different opinion. :: Señala un hueco que los demás no vieron.
+seis-escribe.1 | Concede es admitir, y ella no lo mencionó. | Emphasizes es subrayar. Lo contrario de omitir. | Contends es sostener una postura.
+= "Paul ___ that some jobs are flexible, but insists most are not." | concedes | overlooks | ignores | denies :: Concede: admitir un punto antes de defender el propio.
+seis-escribe.2 | Nowadays y big problem no dan ningún dato. | Es tan general que no se puede comprobar. | No dice qué cambió ni cuánto.
+= Which is the most precise? | The bus now runs every ten minutes instead of every thirty. | The bus is much better now. | Transportation is important today. | Many improvements have happened. :: Una medida antes y después: se puede comprobar.
+seis-escribe.3 | Dos largas seguidas cansan y esconden la idea. | Una pregunta puede servir, pero no siempre. | Una lista alarga en lugar de rematar.
+= Three short sentences in a row sound choppy. You should | join two of them with a connector | add a fourth short one | delete all of them | write them in capitals :: Variar la longitud da ritmo. Une las que tengan relación.

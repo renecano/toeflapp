@@ -1,0 +1,356 @@
+# Por qué falla cada opción equivocada de lectura y de audio.
+# ## id de la pieza / n | nota de la opción 2 | nota de la 3 | nota de la 4 (en el orden de la fuente)
+## daily-1rqydz8
+0 | El aviso dice que tu tarjeta de Maple Hall ya abre la otra puerta. No hay que pedir nada en la oficina. | Las 11 p.m. es la hora límite para sacar la ropa de las secadoras, no para lavar. El dato existe, pero en otra regla. | Ya llamaron a alguien ("has been called"). No se le pide al residente que reporte nada.
+1 | Cedar Hall es adonde vas a lavar, no adonde llevan la ropa olvidada. Mezcla dos párrafos. | El viernes es cuando quedan listas las máquinas. Nadie habla de tirar ropa. | El técnico solo arregla máquinas. Es una palabra del texto colocada donde no va.
+## daily-boiqcr
+0 | El café está junto a la librería. Lo del laboratorio solo explica por qué Tom llega tarde. | La librería ("bookstore") solo sirve como referencia para ubicar el café. | Suena lógico, pero nadie menciona ruido. No contestes con lo que suele pasar, sino con lo que dice el texto.
+1 | Es al revés: Priya le guarda el asiento a él ("I'll save you a seat"). | Su laboratorio termina a las 4:20 y ella acepta que llegue tarde ("No problem"). | La junta del personal es la causa del cambio. Priya no pide avisar a nadie.
+## daily-14i1v5m
+0 | Suma: 5 más 2 son 7 dólares. No pasa de 8. | El curry cuesta 7. También se queda corto. | La sopa cuesta 4, la mitad de lo que exige el descuento.
+1 | Vienen con cada plato caliente ("hot meal"), y una ensalada es fría. | La credencial es la condición del 10 % de descuento, que está una línea antes. | Lo único ligado al viernes es el pescado. Además, la bebida es gratis.
+## daily-15ulnbp
+0 | No se menciona ningún pago pendiente. | El paquete llegó bien a su destino, así que la dirección era correcta. | Devolver al remitente es lo que pasará si él no lo recoge en 14 días.
+1 | La identificación la lleva quien recoge. Lo que pide el correo es el nombre completo del amigo. | El plazo es fijo, 14 días, y no se ofrece ampliarlo. | Las 5 es la hora de cierre. Piden responder el mensaje, no llamar.
+## daily-1pa0srn
+0 | Arreglar cercas es trabajo futuro que se pide a todos, no algo que se agradece. | La cuota "stays at $30". Stay = quedarse igual. | El terreno está detrás de la estación de bomberos y ya se los dieron.
+1 | Hay una sola cuota anual y no se distingue el tipo de parcela. | Los miembros actuales eligen primero cualquier parcela. Las camas elevadas son para quien no puede arrodillarse. | El texto no dice quién las construye. Es una suposición.
+2 | "Tools are provided": es lo contrario. | El 15 de marzo solo limita la prioridad de los miembros actuales, no a todos. | La lista de espera fue la del jardín para conseguir el terreno. Ya terminó.
+## daily-1330s22
+0 | El mapa es lo que les gustó de su portafolio. Nadie quiere reemplazarlo. | Es un ejercicio de prueba, no un encargo real de la empresa. | Hay una fecha, pero el correo dice qué miden: cómo responde a los comentarios. No se habla de otros candidatos.
+1 | El viernes todavía falta la revisión del fin de semana, así que la versión final llega después. | La decisión viene "before we make a final decision": primero el póster. | Es época de exámenes, pero no se dice cuándo es el último.
+2 | Los profesores no aparecen. "Finals season" es contexto. | No se menciona a ningún otro candidato. Puede ser cierto, pero el texto no lo sostiene. | El tono es flexible: "we'll work something out". Esta opción dice lo opuesto.
+## daily-obdtwc
+0 | El timbre ("bell") es lo único que el cliente ha cambiado después. Nada de pruebas gratis. | La bicicleta costó la mitad del presupuesto. No hubo discusión de precio. | El dueño preguntó cuánto recorre ("how far I ride"), lo cual muestra que no lo sabía.
+1 | Solo cambió el timbre. La bicicleta es justo lo que más elogia. | Recomienda ir "on a weekday morning", o sea que sí abre. | No se queja de la variedad. La bici de diez años es un punto a favor.
+## daily-15bklie
+0 | El piso está cerrado todo el día. Antes del mediodía es cuando habrá ruido. | El propio personal de Whitman trae el libro. No hace falta otra biblioteca. | Piden hacerlo en línea. Nadie abre el piso para el público.
+1 | Las salas de grupo "are not affected". Nada sobre exceso de gente. | La música aparece porque esos libros están en el tercer piso, no porque alguien vaya a tocar. | El personal solo entrega libros y tapones. No hay quejas.
+## daily-5a6qyc
+0 | "One or two devices" describe para quién sirve el plan Basic. No explica el aumento. | No se habla de atrasos en el pago. | La velocidad es la misma ("keep your current speed").
+1 | Basic es más barato, pero más lento. La pregunta exige no perder velocidad. | El 20 de noviembre es la fecha límite. Esperar solo empeora las cosas. | El número de dispositivos no cambia el precio.
+2 | 44 es el precio de la opción 3, con contrato de un año. | 52 es lo que paga si no hace nada. El cambio del día 10 entra a tiempo. | 40 era el precio de octubre: 52 menos los 12 de aumento. Esa tarifa ya terminó.
+## daily-wu85ya
+0 | La pregunta de investigación es "excellent and I wouldn't touch it". | Recortar el viaje es de dónde sacar dinero, es decir, la solución. El problema es la transcripción. | Los revisores podrían pensar que no tiene experiencia, pero por culpa del presupuesto. Es una consecuencia, no la crítica.
+1 | Habla de cantidad de trabajo: cuarenta entrevistas "if you do them all yourself". La reputación viene en la frase siguiente. | No dice que sea difícil conseguirlas, sino transcribirlas. | Los revisores aparecen después y con otro verbo: "notice".
+2 | Pedirles que la relean supone que es la misma gente. Y el comité rota cada año. | No compara la calidad de las dos versiones. | No dice por qué fue rechazada. Ni siquiera que lo fuera.
+## daily-vrhy8j
+0 | Las 24 horas son el plazo para reportar robos. | La luz verde indica que la bici quedó bien entregada. No da minutos. | La renovación es automática y no incluye tiempo extra.
+1 | La cancelación es de la membresía, no de un viaje. | "You may cancel at any time": en cualquier momento. | El reporte es para robos. No se exige papeleo para cancelar.
+2 | Para el espacio existe el botón "No space", no la luz. | Los 15 minutos se piden en la pantalla. | La luz cierra tu viaje y tu responsabilidad. Del siguiente usuario no se dice nada.
+## daily-nx9jl5
+0 | Quien dirige el coro es un detalle simpático. No se compara a maestros viejos y jóvenes. | Habla de sus veintes para explicar cómo dejó de fallar. No aconseja cambiar de trabajo. | No compara cantar solo con cantar en grupo. El coro es solo el ejemplo.
+1 | Era "timing", el momento de entrar, no la música elegida. En un coro de principiantes tampoco elige él. | Es el significado literal de "adventurous". Pero acaba de decir que es quien peor canta: hay ironía. | Nada indica progreso. Sigue siendo "the weakest singer".
+## daily-wc090b
+0 | La envió en diciembre y la quiere aprobada, no cancelada. | Cita el contrato a su favor, para recordar el plazo. No se queja de él. | Menciona a la persona, pero no la presenta. Ya mandó sus datos con el formulario.
+1 | Las referencias ya se enviaron ("were included"). "That" apunta a la idea anterior: recibir una respuesta. | Nadie ha rechazado nada. El problema es el silencio. | Las fiestas explican el retraso, pero "failing that" propone un plan B, no una causa.
+2 | El subarriendo empezaría en febrero y aún no está aprobado. | La prueba de ingresos sí se incluyó. | El periodo es de febrero a junio. No se pide más.
+## acad-5eqasd
+0 | El peligro de los modelos viejos ocupa una oración. Es el punto de partida, no el tema. | La fabricación no se describe. Solo se cuenta cómo era el modelo. | El automóvil aparece al final como beneficiario de los ciclistas, no como sustituto.
+1 | La rueda enorme era de los modelos anteriores. Invierte la comparación. | Sí tenía cadena: "a chain that turned the back wheel". | Los atletas usaban la antigua. La nueva era para trabajadores comunes.
+2 | Lo caro se menciona antes, y al revés: la bici era barata. "Rare" habla de frecuencia. | El peligro era de los modelos viejos. Ser poco común no es ser peligroso. | Viajar sola quizá emocionaba, pero "rare" no significa eso. Sustituye la palabra en la frase y compruébalo.
+3 | Los periódicos criticaban la ropa. No informaban sobre bicicletas. | El precio está en el primer párrafo y se refiere a la bicicleta. | Los caminos los pidieron las organizaciones, en el último párrafo.
+4 | No hubo oposición: los dos querían caminos lisos. | Posible en la vida real, pero el texto no dice quiénes eran. Una inferencia debe salir de una frase. | El trabajo fue "political" y lo hicieron los ciclistas antes.
+## acad-kupzip
+0 | El fracaso bajo el árbol padre es la razón para viajar, no el tema. | El invento es un ejemplo de la última parte. Un tema cubre todos los párrafos. | Las aves son un transporte entre varios.
+1 | No se menciona que los animales coman más semillas ahí. | El agua falta porque se comparte. No sobra. | Al padre no le pasa nada. Las perjudicadas son las plantas nuevas.
+2 | El ingeniero sale al final y estudió ganchos, no helicópteros. | No hay datos de velocidad. Compara la forma de girar. | Nadie recolecta semillas aquí. El viento las lleva.
+3 | Las semillas crecen después. El gancho primero se engancha. | Saltar sería moverse solo, y el gancho no se mueve. | "Belong" es pertenecer. Lleva "to" igual que "attach", y de ahí viene la trampa.
+4 | El mar las lleva, no las aves. | El fertilizante natural acompaña a las semillas que sueltan los pájaros. | "Weeks" habla de tiempo. No hay comparación con otras semillas. Desconfía de "any other".
+## acad-xib5pv
+0 | Los gobiernos llegaron al final: "a system that commerce had already adopted". | La precisión no se compara. El problema era la coordinación. | Los relojes sí medían minutos. Por eso se notaba la diferencia entre ciudades.
+1 | Cada pueblo tenía reloj y hora propia. | Nadie acordaba nada: cada pueblo miraba su propio sol. | No se habla de fronteras. Las diferencias estaban dentro de un mismo país.
+2 | Mostrar la hora es lo que hacían los relojes de los edificios. "Impose" incluye obligar. | Una sugerencia se puede rechazar. Las estaciones no tenían opción, y por eso hubo quejas. | Calcular la hora no requiere autoridad. El tema es quién decide.
+3 | No se dice que fallaran. Mostraban otra hora, que es distinto. | Los accidentes venían de las vías compartidas, en otra oración. | El costo no aparece.
+4 | El autor describe lo que pasó. No recomienda más poder para las empresas. | No propone volver al sol. Solo señala que la hora estándar no nació de él. | Habla del origen, no del futuro.
+## acad-17tdd53
+0 | Es justo lo contrario: el paseo pavimentado es el que la gente ignora. | No tiene que ver con obras. Aparece por el uso. | La universidad es un lugar donde ocurre. El sendero no une instituciones.
+1 | El voto es una metáfora ("in effect"). Nadie aprueba nada. | El desacuerdo no se menciona. | Interpreta "vote" al pie de la letra.
+2 | No dejaron de ir. Rodearon la cerca. | El pasto se siguió gastando en otros lados. | Pavimentar según el camino vino después, con otra actitud.
+3 | El texto habla de quién queda fuera, no de quién va más lento. | Señalar es casi lo contrario de excluir. | Parece "phrasal verb" conocido, pero significa cuidar.
+4 | No pone a los expertos por encima: dice que suelen suponer mal. | Las universidades son un ejemplo. También habla de parques. | Dice que es "a useful beginning". Planear sigue haciendo falta.
+## acad-ml6hk
+0 | El chocolate es el experimento, no el consejo de negocios. | La política de las bolsas funciona muy bien en el ejemplo. | No divide a la gente en dos tipos. A todos les pasa.
+1 | A un centavo casi nadie lo quiso. Cambió solo cuando fue gratis. | Quince centavos era el precio del chocolate fino, y la mayoría lo pagó. | Sí la notaban: al principio eligieron el mejor.
+2 | El autor confía en el estudio. Lo usa como prueba. | Los chocolates eran distintos: "fine" y "ordinary". | No importa cómo se fijaron los precios, sino que la diferencia quedó igual.
+3 | Viene de "weight", peso, y el prefijo "out-" = superar. No es sumar. | No expresa causa. Compara dos fuerzas. | Si fueran parecidas, ninguna ganaría. "Outweigh" exige una ganadora.
+4 | Dice lo contrario: "even a few cents". | Mezcla dos ejemplos del último párrafo. No se comparan. | No hay relación con artículos gratis en la tienda.
+## acad-wrtjq3
+0 | El crecimiento rápido da la madera clara ("pale"). | Los insectos causan anillos estrechos, no bandas oscuras. | La sequía se nota en el ancho del anillo entero. La banda oscura sale todos los años.
+1 | La resistencia de la madera no se menciona. | No interesa por qué los talaron, sino los anillos que guardan. | No se comparan edificios. El granero solo aporta una viga.
+2 | El ancho del tronco no es la clave. Lo es la secuencia de anillos. | El color cambia por estación, no por especie. | Si tuvieran fecha escrita, no haría falta el método.
+3 | La duración de la vida no se compara. | Los insectos aparecen en la oración siguiente, para cualquier árbol. | Es al revés: crecen "throughout the year".
+4 | No falta madera. Falta seguridad sobre la causa. | No se dice. Suena técnico, pero es inventado. | El conteo no es el problema. Lo es interpretar un anillo estrecho.
+## acad-6idjit
+0 | No da técnicas. Explica para qué sirve olvidar. | El ejemplo de la dirección vieja no es desagradable ni voluntario. | Compara dos maneras de ver el olvido, no definiciones de memoria.
+1 | El viajero es parte de la comparación, no del tema. | No se habla de imágenes mentales. | Los investigadores no usan mapas aquí. Es una analogía ("much as").
+2 | Confundirse con uno nuevo no se menciona. Se trata de acceso más difícil. | Es lo contrario: los otros se debilitan un tiempo. | Solo cambia lo fácil que es recordar. La capacidad sigue intacta.
+3 | "Always benign" describe si daña o no. La duración se trató antes con "temporarily". | Deliberado sería con intención, y el mecanismo no consulta a nadie. | Que se note o no es otra cuestión.
+4 | Dice que no controlamos el proceso. | "Clears away" indica que sí se elimina. | El desacuerdo no aparece en esa frase.
+## acad-9jnq7o
+0 | La falta de depredadores es una causa propuesta, no la regla. | No trata de cómo llegan, sino de qué les pasa después. | Es sobre tamaño del cuerpo, no sobre número de especies.
+1 | Los grandes conservan mejor el calor. Está al revés. | La poca comida es de las islas y favorece encoger a los grandes. | Ganar parejas es ventaja de los grandes, en la isla.
+2 | La palabra critica lo simple, no lo viejo. | Que se acepte mucho no es lo que dice "tidy". Busca el contraste: "complicated this tidy account". | El texto dice que, al probarla con más datos, se complicó.
+3 | No se trata de cuántos biólogos usan el término. | Los fósiles no se ponen en duda. | No se habla de que ocurra en el continente.
+4 | No hay queja de exceso. "Remain among the best places". | Los fósiles son un ejemplo. También hay especies vivas. | Que sean simples ("simplified communities") es la ventaja, no el defecto.
+## acad-8kwiy
+0 | Es la teoría vieja que el texto desmonta. | No recomienda nada sobre leer en voz alta. | Las obras griegas son prueba de otra cosa: que ya se leía en silencio.
+1 | La importancia de las cartas da igual. Importa que el personaje la lea callado. | No se habla de preferencias del público. | El visitante es de siglos después y no tiene relación con el teatro.
+2 | Divertir no encaja con "unfamiliar with the practice": si no la conoces, no entiendes. | Ofenderse sería cuestión de modales. Eso es el caso del obispo. | Aburrir no se sigue de no conocer la costumbre.
+3 | Su conocimiento no se menciona. | La velocidad se trata al hablar de los espacios, mucho después. | Casi todos los libros iban sin espacios. No sería raro.
+4 | El teatro es otro ejemplo del pasaje. | El precio no aparece. | El obispo leía en silencio, pero nadie prohibía nada.
+## acad-1dknt45
+0 | No propone quién debe hacer los censos. | No compara precisión. Dice que siempre hay un equilibrio difícil. | El problema está en las preguntas, no en mentiras de la gente.
+1 | No se habla de gente que se esconde. | El autor las toma en serio: "seem technical until one notices". | El siglo XIX llega después, con las mujeres del campo.
+2 | No fueron excluidas. Las registraron mal. | Dice lo opuesto: se subestimó su aportación. | Nadie se negó. La casilla decía "no occupation".
+3 | No compite con nadie. Es lo que venía antes. | "Author" sería una persona, y aquí se compara una categoría. | El resultado viene después. "Pre-" va hacia atrás.
+4 | El tiempo para contestar no se menciona. | La confianza pública no aparece. | Crear grupos es efecto de tener una casilla, en el segundo párrafo. No es el costo de revisar.
+## acad-1cq7f8r
+0 | Los premios son un ejemplo de las consecuencias. No hay propuesta. | El caso del oxígeno muestra que la pregunta está mal hecha, no que se premió al equivocado. | No discuten evidencia, sino qué significa descubrir.
+1 | Critica con ironía al segundo, pero no pide quitarle crédito. Se queda en la duda. | La teoría abandonada es un detalle del primer químico. | El texto no da ganador entre aislar y entender.
+2 | Si tomó cosas prestadas, las conocía. | No rechazó nada. Lo usó sin decirlo del todo. | Es él quien no reconoce. Cambia quién hace la acción.
+3 | Es el sentido más conocido de la palabra, y por eso atrae. Aquí se habla de lógica, no de moral. | No dice que sea difícil negar, sino absurdo. | El tono no es de humor.
+4 | Limita el argumento, pero no lo contradice: cierra con "the point is rather that...". | No resume nada. Añade un matiz nuevo. | No hay método nuevo para dar crédito.
+## acad-1kvazq3
+0 | Los ingenieros solo aparecen en la primera oración, como contraste. | Las células dormidas no son resistentes para siempre. Solo sobreviven a una dosis. | Criarlas igual es fácil. Lo curioso es que aun así difieren.
+1 | El antibiótico es un ejemplo posterior. Aquí las condiciones son idénticas. | Son "genetically identical". Los genes no cambian. | La competencia no se menciona.
+2 | No es acertar el pronóstico, sino depender de uno solo. | "Staking" es apostar, no repartir. | No es cuestión de rapidez. El error está en que todos hagan lo mismo.
+3 | Se distinguen: unas crecen y otras no. | Salen "at a modest rate". Si dominaran, la población perdería. | No se dice. La tendencia a producirlas es justo lo que se hereda.
+4 | No hay consejo médico. Es evidencia biológica. | No se habla de repetir experimentos. | Los investigadores ponen el antibiótico. La duración la ajusta la evolución.
+## acad-zogr8h
+0 | La digitalización se critica al final. No se recomienda. | Los registros de tribunales son un ejemplo, no una estadística. | No compara archivos con testigos.
+1 | Muchos no podían escribir, así que no dejaron cartas. | No se mencionan viajeros. | Lo destruido no nos deja ver a nadie.
+2 | Solo usa un documento, pero lo lee para otra cosa. | No duda de que sea auténtico. Busca lo que dice sin querer. | "Against the grain" es una metáfora (a contrapelo), no un orden de lectura.
+3 | La vida diaria es justo lo que este método encuentra. | Lo digital viene en el párrafo siguiente. | El riesgo es oír la voz que uno desea, no simpatizar con la autoridad.
+4 | El "Yet" cambia el rumbo: otros la presentan como remedio, el autor no. | Dice que sí afecta: lo que no sale en la búsqueda se da por inexistente. | Critica, pero no por dañar papeles. Eso no aparece.
+## lcr-k2s4sr
+0 | "Drove" te lleva al coche, pero preguntan por las llaves. | "Where" no se contesta con "yes". Además habla del coche. | Da una hora: eso responde a "When".
+## lcr-1bgnmlm
+0 | Es el precio: "How much". | Es la frecuencia: cada cuánto pasa. "How often". | Es el lugar de salida: "Where from".
+## lcr-937t5a
+0 | "Would you like" ofrece. "Liked" solo repite el sonido de "like". | "Helpful" repite "help", pero describe cajas poco útiles, que no tiene sentido. | No hay ningún "él" en la pregunta.
+## lcr-vlfbdo
+0 | La página dice dónde está la tarea, no cuándo se entrega. | La dificultad responde a "How was it?". | Dice a quién se entrega.
+## lcr-v3ppaf
+0 | "Have in mind" es tener algo pensado. Solo comparte la palabra "mind". | Describe la ventana y no da permiso. | "Opens at nine" sería una tienda. Aquí "open" es la acción de abrir.
+## lcr-1fdldbg
+0 | Habla de qué lleva la pizza. | Da el lugar: "Where". | Da el momento: "When".
+## lcr-11ecu8v
+0 | Da el salón: "Where". | "Why" no se contesta con "yes". Además no da la causa. | Da la hora de una clase que se canceló.
+## lcr-t1te2g
+0 | Dice dónde, y preguntan si ya comiste. | "Yes" dice que ya comiste y "tomorrow" que aún no. Se contradice. | Dice qué hay de comer. Contesta "What", no "Have you".
+## lcr-gwnca0
+0 | Describe la chamarra, no a su dueño. | Dice dónde está alguien. Contestaría "Where's Anna?". | Dice cuándo la compró. Si fuera suya, diría "It's mine".
+## lcr-bvowkk
+0 | "By bus" responde "How do you go?". | Dice de dónde sale, sin decir cuál es. | Da un tiempo pasado: "When did it leave?".
+## lcr-1eebka7
+0 | "Broke" es el pasado de "break" en el sentido de romper. | Repite "chapter" en una frase que no tiene sentido. | "Take back" es devolver o retractarse. Solo comparte "take".
+## lcr-tln16v
+0 | Es el transporte: "How did you go?". | Es la duración: "How long?". | Es la distancia: "How far?".
+## lcr-f52y8d
+0 | "Turned left" es girar en la calle. | Dice que le gusta, pero no responde si va a bajarle. | "Down the hall" es un lugar.
+## lcr-1duhfll
+0 | Dice quién es. Contestaría "Which one is she?". | "I thought" aquí es "yo creía", y habla del día. | Dice cuánta gente fue.
+## lcr-1st1dpp
+0 | Toma "hear" en sentido literal, de oír. | Toma "back" como la parte de atrás. | Dice desde cuándo vive ahí, no si le contestaron.
+## lcr-wbyev
+0 | "Close to" es cerca de. Aquí "closed" es cerrado. | Repite "at eight", pero no explica por qué sigue abierto. | "Close the door" usa el mismo verbo para otra cosa.
+## lcr-y9lj7g
+0 | "Happened" es ocurrió. En la pregunta, "happen to" es solo cortesía. | "Charged" es cobrar. Aquí "charger" es el cargador. | Nadie preguntó si le molesta.
+## lcr-1gb3t87
+0 | "I'm full" es estar lleno de comida. | "Supposed to be nice" habla de ella, no del cupo. | Da la duración del seminario.
+## lcr-p9mlro
+0 | Toma "can't believe" como si dudara. Es solo una exclamación. | "Over there" es un lugar. "Almost over" es casi terminado. | Responde cuántas clases, que nadie preguntó.
+## lcr-1r4xdri
+0 | Con "or" hay que elegir. "Yes" deja la duda igual. | Dice dónde está la impresora, no qué conviene. | Repite "email", pero habla de otro correo.
+## lcr-r58s61
+0 | Entiende "how... come" como "cómo viniste". Además, no fue. | Da la hora del entrenamiento. | Es un refrán con la palabra "practice".
+## lcr-wnz94t
+0 | "Order" aquí es pedir en un restaurante. | "In alphabetical order" es estar ordenado. | Es un dato del elevador que no viene al caso si no sirve.
+## lcr-4sjs80
+0 | Habla de la duración de una junta que aún no ocurre. | "Schedule" es el horario en la pared. Aquí piden mover la cita. | Contesta a un pasado. "Would it be" es una petición de ahora.
+## lcr-1jobu29
+0 | "Manager" suena como "manage", pero es el gerente. | Da su preferencia de asiento, no si los consiguió. | Habla del precio. Aunque empiece con "yes", no dice que los tenga.
+## lcr-1uhutnp
+0 | Toma "hand" como la mano del cuerpo. | "Use mine" ofrece un objeto. Pedían ayuda. | Lo leyó, pero no ofrece nada.
+## lcr-1iqa3wo
+0 | Repite "read" y "Sunday" sin hablar del horario. | "Close" aquí es cerca: se pronuncia con /s/, no con /z/. | Una sala rara vez cierra en la mañana, y no da una hora.
+## lcr-1k9oz5x
+0 | "Turn right" es girar. | Habla del color azul, no del cuaderno perdido. | "Turned on" es encender. Cambia la partícula y cambia todo.
+## lcr-afxtb9
+0 | Habla en pasado de un concierto que es esta noche. | "Last year" no responde por hoy. | Da la hora, pero no dice si va.
+## lcr-16kn7sy
+0 | "It hasn't opened" habla del restaurante, y preguntan por ti. | Es un plan futuro. Preguntan por el pasado. | Dice cuánto llevan esperando, no si ya había ido.
+## lcr-17vb2ko
+0 | Cuenta lo de ayer. No da permiso ni lo niega. | "Changed my mind" es cambiar de opinión. | Habla de la silla y deja la pregunta sin responder.
+## lcr-1vs27d3
+0 | Explica qué es un "midterm". Nadie preguntó eso. | "Got it" aquí sería comprarlo. Una calificación no se compra. | Habla de la dificultad, no de la calificación que falta.
+## lcr-1ugq83a
+0 | "Likes" cambia de persona y habla de un cuarto. | "I'd like one" es pedir algo en una tienda. | Dice cuándo llegó, no qué te parece.
+## lcr-1uddpp1
+0 | "Straight" describe la forma de la línea. El problema es lo larga que está. | Entiende lo contrario: no ha comido. | Habla de mañana. El hambre es de ahora.
+## lcr-7ngfwg
+0 | "Attend" es asistir. "Unattended" es sin vigilancia. | "If I were you" no dice que la laptop sea de quien habla. | Habla del peso, no del riesgo de dejarla.
+## lcr-1ckq5aw
+0 | "Price" no tiene que ver. Nadie habló de dinero. | Si "by now" ya debería estar, es que no está arreglada. | Toma "heating" y "think" por separado. Sin calefacción, haría frío.
+## lcr-1dtbzea
+0 | "Look over there" es mirar hacia allá. | "Chance" aquí es oportunidad. En la pregunta es una forma de pedir. | Da la fecha de entrega, que ya se sabe, y no acepta ni rechaza.
+## lcr-a41ojp
+0 | "Leave" aquí es irse. | Entiende "desired" como algo bueno. Es justo lo contrario. | Celebrar ahí no va con una crítica.
+## lcr-1tso0pm
+0 | "Give you a hand" es ayudar. "Hand in" es entregar. | Responde sobre conocerse en línea. | "I suppose" es supongo. "Be supposed to" es tener que.
+## lcr-assfi9
+0 | Toma "the same" como parecido físico. | "As soon as" es tan pronto como. | Habla de ayer y además dice que no cuando la otra persona propone algo.
+## lcr-d32wk7
+0 | Es la extensión del teléfono. | Un discurso largo no es una prórroga. | Da una duración, no dice si ella las concede.
+## lcr-1n8aab1
+0 | Agradece por el "so much" de "thank you so much". | Habla de otra ocasión y otra cosa: demasiada comida. | "How much" es precio. Nadie habló de costos.
+## lcr-1ihb67o
+0 | Toma "I was wondering" al pie de la letra. En realidad es una pregunta cortés. | "Fill in" es llenar un formulario. | "Position" como lugar donde está algo.
+## lcr-1925dsi
+0 | Entiende "like" como gustar. | Perder el autobús es otro "miss", y el "too" contradice que sea raro en ella. | "Look alike" es parecerse físicamente.
+## lcr-19d6rag
+0 | Con "or" no basta "yes". Además dice que él ya lo contó. | Toma "the one" como un objeto. | Habla de dónde está él, no de quién le dirá.
+## conv-147x9ga
+0 | Él pregunta si tiene algo malo y ella dice que no. | No habla de otro libro ni de precios. | La edición no se menciona.
+1 | El recibo lo tiró. Por eso buscan otra manera. | Dejó la clase, así que no necesita otro. | El profesor no interviene en la devolución.
+## conv-16d9tkl
+0 | La clase de las diez solo dice dónde perdió el paraguas. | Hay uno negro y uno rojo, pero no se los ofrece. | El personal de limpieza trae las cosas a las cinco. No sugiere llamarles.
+1 | Busca el suyo. No planea comprar. | No hay ningún formulario. | El trabajo es la razón por la que no puede volver, no el número que deja.
+## conv-tscl1f
+0 | La fecha del sábado sigue en pie. | Es lo contrario: hay lugar y una mesa grande. | No discuten. Llegan a un acuerdo rápido.
+1 | Dice que es malísima para hornear. | Los fideos los hace él: "I'll make the noodles". | Cambiaron el restaurante por el departamento.
+## conv-5b98
+0 | No dice que le vaya mal en química. Quiere cambiarse. | Encontrar asesor es la solución, no la preocupación. | Ya está en tercer año. Lo que pesa es el semestre extra.
+1 | La hermana es un ejemplo, no una asesora. | Él no habla de su propia carrera. | La anima: la mayoría de los créditos sirvieron.
+## conv-rh2194
+0 | No tendrá foco nuevo hasta mañana. | La presentación es en veinte minutos y no se mueve. | De la 214 se usa el salón, no el proyector.
+1 | El proyector ya no sirve. No hay nada que proteger. | La nota no es para el técnico: él ya lo sabe. | La que abre es la 214. La nota va en la 210.
+## conv-iryhad
+0 | Suena a "cuéntame", pero aquí significa "a mí también me pasa". | No lo duda. Está de acuerdo con él. | La ruta ya la saben: los dos vienen de Lakeview.
+1 | Ella sale a las seis, y él termina a las tres. Por eso no la espera. | Los jueves deja el coche y toma el tren. | No dice que falte a la escuela.
+## conv-1tt3hpy
+0 | No les importó tanto: preguntaron más por horarios que por café. | Él no opinó sobre el café. | No se menciona que llegara tarde.
+1 | No deja el club. Ofrece ir cada dos sábados. | Quiere ese puesto "before they give it to someone else". | Dice "I'll call": llama él.
+## conv-2hwkmt
+0 | Ella fue quien se quedó tres horas, no el crítico. | No habla de la fecha de publicación. | La reseña fue "lukewarm", tibia. No elogió a nadie.
+1 | Es gratis para estudiantes hasta fin de mes. | No dice con quién fue. | Lo mejor está en el segundo piso y falta un letrero, pero ella sí lo encontró.
+## conv-136gjkw
+0 | La semana siguiente es cuando reabre el archivo. | Pregunta si es esencial. No afirma que no lo sea. | No se ha movido ninguna vez.
+1 | No cambia de tema. Aprovecha lo que falta. | No hay otro archivo: dos fuentes están justo en ese. | Los compañeros no aparecen.
+## conv-o69e2f
+0 | "The data's solid": los datos están bien. | La longitud no se menciona. | Los diez años son su punto fuerte.
+1 | Nada se ha perdido. Habla de la disculpa. | "Lose" como perder un apoyo no encaja con "it" = la disculpa. | Es otro sentido de "lose it" (perder los estribos), que no va aquí.
+## conv-1s4m4wr
+0 | No lo leyó con dificultad: ya no existe. | No dice que fuera su favorito. | Lo recibió completo. El perro llegó después.
+1 | Dice que no tenía que comprar otro. | Lo del perro es un chiste. | Lo recuerda bien: "The poetry one?".
+## conv-1ms68d4
+0 | Piden leer letra cursiva, no ser especialista. | Tres semanas fue lo que aguantó el asistente anterior. | "Technically, yes": sigue abierto.
+1 | Los años 1890 son la fecha de las cartas, no la de su abuela. | Escribir a máquina es parte del trabajo. Ella no le enseñó eso. | Quien prefería cartas era la abuela, no él.
+## ann-1itkals
+0 | El viaje sigue siendo el jueves. | Los boletos ya están pagados. | El museo es el mismo.
+1 | No se dice a qué hora vuelven. | No se habla de paradas. | El departamento pagó los boletos. Lo de la comida es por el café cerrado.
+## ann-1aeuswa
+0 | La pista sigue abierta como siempre. | No se menciona capacitación. | El gimnasio también sigue abierto.
+1 | El gimnasio solo sigue abierto. Las clases no se mudan ahí. | A las cuatro cierra la alberca. | El maestro es el mismo y avisará la nueva hora.
+## ann-t198dk
+0 | Lo de la fuente afecta a quien quiera escribir sobre ese capítulo, no al curso. | No dice que fuera difícil. | El capítulo cuatro causó el retraso por la buena discusión. No se repite.
+1 | El 3 de noviembre es la fecha para todos. No pide entregar antes. | Solo hay una copia en la biblioteca, y no se pide comprarla. | No hay parejas.
+## ann-y6moci
+0 | No cambia las opciones de cursos, sino el horario. | El número de cursos no se toca. | El correo solo trae el horario asignado. El registro es en el sitio.
+1 | Nadie pide escribir un correo. | La primavera pasada fue cuando falló el sitio. | No se mencionan alumnos de tercero.
+## ann-bm1ow7
+0 | No se habla de firmar libros. | Las preguntas las preparan los alumnos. | Los volcanes son su tema de estudio, no un paseo.
+1 | No los acusa de no leer. Da por hecho que pueden consultarlo. | La conferencia es aparte. | Lo importante es que esa respuesta ya está escrita.
+## ann-1swb6au
+0 | "Will not be removed": no se las llevan. | Gratis es el registro. El estacionamiento no se menciona. | No evita el robo. Ayuda a devolver la bici.
+1 | El plazo es fin de mes, no mañana. | Es gratis por las dos vías. | No lo dice. Solo compara el tiempo.
+## ann-11c48ic
+0 | "Nobody was hurt". Ella teme lo que pudo pasar. | Los guantes son para hoy, no la causa. | El reporte es un ejemplo de algo peor. Nadie tuvo que llenarlo.
+1 | No explica cómo llenarlo. | No se queja de la universidad. Defiende la regla. | El incidente no fue grave. El reporte es hipotético.
+## ann-dt5c2e
+0 | No dice que vuelvan. | Quiere desmentir esa idea, no explicarla. | El tipo de obra no se describe.
+1 | No hay que memorizar nada: "We'll hand you a page". | Los nervios no se mencionan. | El problema es asistir a los ensayos, no llegar tarde a la audición.
+## ann-1k4u6fp
+0 | Se usaron: de ahí salió la nueva regla. | No habla de satisfacción. Habla de peticiones opuestas. | Fueron "all four floors".
+1 | Los exámenes son el motivo. No dice que empiecen el domingo. | Dana ya trabaja ahí. | Las quejas siguen, y a la segunda va ella.
+## talk-12t4cbs
+0 | No recomienda lugares. | El frío aparece solo por su efecto en el rojo. | No se habla de animales.
+1 | Es al revés: deja de hacerla antes de que caigan. | El azúcar atrapado explica el rojo. | Las noches frescas guardan el azúcar. No tienen que ver con la clorofila.
+2 | Eso es el rojo. | Es al revés: el verde es tan fuerte que los tapa. | Los días soleados ayudan al rojo.
+3 | La lluvia no se menciona. | Necesita contraste: sol de día y frío de noche. | La edad del árbol no aparece.
+## talk-1ut7l32
+0 | Ya se hacía en todo el mundo desde mucho antes. | Los obreros llegan después, con las fábricas. | El menú es un ejemplo de para qué sirve un nombre.
+1 | Era noble y rico. | Estaba jugando cartas, no de viaje. | Quería una mano libre. De platos no se habla.
+2 | El caso del conde muestra lo contrario: lleva su nombre y no lo inventó. | No cambia el sabor. | Habla de vender y pedir, no de recordar.
+3 | La fábrica no la preparaba. La llevaban ellos. | La temperatura no se menciona. | Compartir no aparece.
+## talk-1kpuugu
+0 | Las sílabas fueron el material del experimento. | Ebbinghaus introduce el tema. No es una biografía. | No habla de que les disguste la psicología.
+1 | Practicar lo frena, pero no lo evita del todo. De hecho, olvidar un poco ayuda. | La confianza se menciona al hablar de quienes estudian todo de golpe. | Fue en 1880 y tantos, es decir, en el siglo XIX.
+2 | No es descansar lo que ayuda, sino recuperar con esfuerzo. | La pronunciación no es el tema. | Dice lo contrario: se siente peor.
+3 | Recomienda espaciar, aunque incomode. | Los que tienen confianza salen peor. | No critica el estudio.
+## talk-1d4px3w
+0 | Los puertos son donde está el concreto. | El moderno solo sirve para comparar. | La ceniza es un ingrediente, no la pregunta.
+1 | El agua de mar reacciona con la ceniza. Los grumos ya estaban. | El color no importa aquí. | Creían que era descuido. Nadie dijo que debilitaran.
+2 | La ceniza se queda y forma minerales. | Los grumos se disuelven y rellenan. No rompen. | El peso no se menciona.
+3 | El costo no se discute. | La ceniza ayuda, pero ese no es el motivo que da. | La altura no aparece. El problema es esperar meses.
+## talk-zfml1m
+0 | Nadie se muda del campo. | Grabar es la forma de notar la diferencia. | Las hembras importan por su preferencia, no por callar.
+1 | Las grabaciones son en bosque y ciudad. | No se trata de que convivan. | El tema son las aves. La gente solo sirve de comparación.
+2 | Evitan los sonidos del tráfico. No los copian. | Las hembras eligen pareja. No enseñan. | El tamaño no se menciona.
+3 | No se habla de ataques. | Todos cantan. La cuestión es qué tan grave. | Es una desventaja, no una imposibilidad.
+## talk-12dt2bl
+0 | No se vende con pérdida. Ni siquiera esperan venderlo. | No miente. El precio es real. | Es la que casi nadie elige.
+1 | La grande sigue en siete. Cambió lo que la rodea. | La chica sigue ahí. | La mediana no se agota: nadie la quiere.
+2 | Al final muchos eligen la cara. | No habla de cansancio por tener opciones. | No es memoria, sino comparación.
+3 | No es consejo. Es para reconocer el truco. | El precio de los departamentos no se juzga. | El origen de "decoy" no se explica.
+## talk-s59k9n
+0 | Los aviones son el ejemplo, no el tema. | Wald aparece porque detectó el error. | Los fundadores son otro ejemplo del sesgo. No es un consejo sobre la universidad.
+1 | No tenían blindaje. Se discutía dónde ponerlo. | No se dice adónde apuntaban. | Sí los revisaron y vieron pocos agujeros. Lo interpretaron mal.
+2 | No defiende la universidad. Pregunta por los casos que faltan. | Los fundadores exitosos son los que sí vemos. | Nadie acusa a nadie de mentir.
+3 | Habla de datos, no de alumnos. | No se perdieron papeles. Faltaban aviones. | Faltan casos, no expertos.
+## talk-hct8n3
+0 | El vocabulario pequeño es del pidgin. | Los niños lo convierten en creole. | La gramática compleja es del creole.
+1 | Nace en el trabajo entre adultos, no en la escuela. | No viene de la familia. Viene de gente sin idioma común. | La poesía llega cuando ya es creole.
+2 | No niegan que los niños aprendan. Dicen que los adultos aportaron más. | Al contrario: los creoles sí tienen esas reglas. | La antigüedad no se discute.
+3 | No da excepciones: es "simply bad linguistics". | No dice qué prefieren los hablantes. | La llama mala lingüística, así que no es un término útil.
+## talk-x0eh94
+0 | Medir el eco es parte de la historia, pero se mide un sonido y no una nota. | Viena es un ejemplo de sala querida. | No habla de daño al oído.
+1 | Se medía bien: "The number was right". | En las salas viejas era de unos dos segundos, y era el modelo a seguir. | No se habla de sala llena o vacía en ese dato.
+2 | Los ecos laterales son de las salas estrechas. | La calefacción no aparece. | No cambia la duración de la música.
+3 | No hubo quejas de precios. | No hay pelea entre personas. Es una metáfora. | No compara el precio del boleto según el sonido.
+## lcr-1ka7pvf
+0 | "Call" aquí es llamar por teléfono. En la frase es "considerar". | Felicita, y quien habla cree que salió mal. "Hardly" niega. | Toma "resounding" y "sound" como ruido.
+## lcr-ecqgqh
+0 | "Far" como distancia. Aquí es parte de una frase hecha. | Si alguien debe decírselo, ella aún no lo sabe. | Responde a "interfere" y deja sin contestar quién le dirá.
+## lcr-b1k50z
+0 | "Booked" es reservar. Él entendió "book", libro. | "Had better" es una advertencia. Aquí "Had I" equivale a "If I had". | Toma en serio el cambio de lugar. Era una disculpa.
+## lcr-1x0k9hb
+0 | "Chance" como probabilidad de lluvia. | "Head" como jefe. Aquí "heading" es dirigirse. | "If I were you" da un consejo que nadie pidió.
+## lcr-1qcaop7
+0 | "Past" como pasado, los presupuestos viejos. | Toma "see" al pie de la letra. | "Passed" suena igual que "past", pero es aprobar.
+## lcr-53e5na
+0 | "Wonder" como maravilla. El tono es de crítica. | "Shut down" es clausurar, no el horario de cierre. | "I wonder" es preguntarse, otro uso de la palabra.
+## lcr-1tb27sp
+0 | Lo entiende al revés. La frase dice que nunca se rinde. | Toma "nothing" al pie de la letra. | Toma "if not" como condición.
+## lcr-p3ntyq
+0 | Habla de un puente real. Es un modismo. | Da indicaciones en la calle. | "Come across" es encontrar por casualidad.
+## conv-1b7f9ik
+0 | Sabe quién es y recuerda su proyecto, aunque vagamente. | Bromea con que va "beautifully", pero solo en su cabeza. | "I said I'd do it": sí aceptó.
+1 | Dice que le impresionó. No duda de ella. | El archivo es el tema del proyecto, no donde se publica. | La página es para ayudarse a escribir, no un requisito de la beca.
+## conv-1gyq4y2
+0 | Los vecinos no hablaron. Habló de ellos quien mostraba el departamento. | El precio no se menciona. | Él le pide su opinión a ella, no al revés.
+1 | Un poco ridículo, sí, pero no peligroso. | Le responde en serio a partir de su broma. | Nadie habla de ofender.
+## talk-1l1ao7r
+0 | El barco es un experimento mental. No hay técnicas de conservación. | El museo es un ejemplo de criterio. No se le critica. | Aseguradoras y museos ilustran una respuesta, pero la charla llega más lejos.
+1 | Cambiar tablas podridas es mantenerlo bien. | Nadie lo lleva a un museo. | "Suppose" anuncia algo imaginado.
+2 | "Neither is confused": ninguno se equivoca. | El museo querría las tablas viejas. | No se habla de costos.
+3 | No trata del miedo al futuro. | Al contrario: la identidad personal complica la solución. | Cierra mostrando que el asunto importa más de lo que parecía.
+## talk-mupeaa
+0 | Es lo que se concluiría si el instructor se equivoca, pero la charla trata del error de razonar así. | Los pilotos son el primer ejemplo. | Los atletas son otro ejemplo del mismo efecto.
+1 | Es la explicación intuitiva, y la que desmiente: pasa "whatever the instructor says". | La atención no se menciona. | Las condiciones no cambian. Cambia la suerte.
+2 | "Statistically": lo premió el azar, no sus jefes. | Del respeto no se dice nada. | No habla de gusto, sino de resultados que parecían darle la razón.
+3 | Más detalle del peor año no ayuda: ese año es justo el caso extremo. | Las opiniones no miden el efecto. | Aunque funcione, faltaría saber qué habría pasado sin ella.
+## ann-1xe5lxe
+0 | Al contrario: limita a quienes más hablan. | No es lista de asistencia. | El tiempo de discusión no cambia.
+1 | Las tarjetas sobrantes las guarda quien da la clase: "I do keep the leftovers". | No se habla de puntos. | No pide hablar, sino escribir.

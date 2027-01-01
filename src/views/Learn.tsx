@@ -2,65 +2,70 @@ import { useMemo, useState } from 'react'
 import { LESSONS, SECTIONS, TASKS, THEMES, WORDS, itemById, wordById } from '../content'
 import type { Item, Question } from '../content/parse'
 import { get, markDone, set, useStore } from '../lib/store'
-import { dueErrors, dueWords, learned, logAnswer, reviewWord, wordQueue } from '../lib/study'
+import { dueErrors, dueWords, learned, logAnswer, nextLesson, reviewWord, wordQueue } from '../lib/study'
 import { fmt } from '../lib/rating'
 import { playOnce, sfx } from '../lib/sound'
-import { Choice, Frame, Pips } from '../ui/bits'
+import { scoreWord } from '../lib/play'
+import { AgainTag, Choice, Finish, Frame, Pips } from '../ui/bits'
+import { LessonBody } from '../ui/Coach'
+import { Label, Pole } from '../ui/Art'
+import { Grillo } from '../ui/Grillo'
 import { ItemTask } from '../ui/tasks'
 
 
 const TRACKS = [['base', 'Desde cero', 'Lo que sostiene todo lo demás. Si ya lo dominas, la prueba inicial te lo salta.'], ['gramatica', 'Gramática que sí cae', 'Lo que el español te hace decir mal, en el orden en que más puntos cuesta.'], ['reading', 'Reading', ''], ['listening', 'Listening', ''], ['writing', 'Writing', ''], ['speaking', 'Speaking', ''], ['altura', 'Hacia el 6', 'Nivel C1 y C2: lo que distingue una respuesta correcta de una excelente.'], ['estrategia', 'Antes de salir al aire', '']] as const
 export function Course() {
-  const s = useStore()
-  return <main><h1>Lecciones</h1><p className="lead">{Object.keys(s.lessons).length} de {LESSONS.length} completas. Puedes seguir el orden o saltar a lo que te haga falta.</p>
-    {TRACKS.map(([id, t, d]) => <section key={id} className="track"><div><h2>{t}</h2>{d && <p>{d}</p>}</div><ol className="guide">
-      {LESSONS.filter(l => l.track === id).map(l => { const r = s.lessons[l.id], known = r === undefined && s.known.includes(l.id); return <li key={l.id} className={r !== undefined || known ? 'ok' : ''}><a href={`#/leccion/${l.id}`}><span className="num at">{fmt(l.level)}</span><span className="what"><b>{l.title}</b></span><span className="st">{r !== undefined ? `${r} de ${l.qs.length}` : known ? 'ya la sabías' : `${l.mins} min`}</span></a></li> })}</ol></section>)}
-    <p className="tip">El número de la izquierda es el nivel aproximado de cada lección en la escala del examen.</p></main>
+  const s = useStore(), next = nextLesson(s)
+  return <main><h1>Lecciones</h1><p className="lead">La línea lleva {LESSONS.length} postes. En cada lección que dominas se posa un pájaro; si sale perfecta, llega con copete. Llevas {Object.keys(s.lessons).length}.</p>
+    {TRACKS.map(([id, t, d]) => { const ls = LESSONS.filter(l => l.track === id); return <section key={id} className="stretch"><h2>{t} <small>{ls.filter(l => l.id in s.lessons || s.known.includes(l.id)).length} de {ls.length}</small></h2>{d && <p>{d}</p>}<ol className="line-up">
+      {ls.map((l, i) => { const r = s.lessons[l.id], known = r === undefined && s.known.includes(l.id), st = r !== undefined ? (r === l.qs.length ? 'plena' : 'hecha') : known ? 'sabida' : l.id === next?.id ? 'sigue' : 'pendiente'
+        return <li key={l.id} className={st}><a href={`#/leccion/${l.id}`}><Pole state={st} i={i} /><b>{l.title}</b><small>{r !== undefined ? `${r} de ${l.qs.length} a la primera` : known ? 'ya la sabías' : st === 'sigue' ? 'sigue esta' : `${l.mins} min, nivel ${fmt(l.level)}`}</small></a></li> })}</ol></section> })}</main>
 }
 
+/** Lo fallado vuelve dos turnos después con otra frase de la misma regla, y así hasta que sale a la primera. */
+interface Turn { q: Question; base: number; again: boolean }
 export function LessonView({ id }: { id: string }) {
   const l = LESSONS.find(x => x.id === id)
-  const [quiz, setQuiz] = useState(-1), [ok, setOk] = useState(0)
+  const [quiz, setQuiz] = useState(-1), [q, setQ] = useState<Turn[]>([]), [ok, setOk] = useState(0), [extra, setExtra] = useState(0)
   if (!l) return <Frame title="No encontré esa lección" back="/curso"><p>Vuelve a la lista y elige otra.</p></Frame>
+  const start = () => { setQ(l.qs.map((x, base) => ({ q: x, base, again: false }))); setQuiz(0); setOk(0); setExtra(0); scrollTo(0, 0) }
   const next = (good: boolean) => {
-    logAnswer(l.qs[quiz].id, good)
-    const total = ok + (good ? 1 : 0); setOk(total)
-    if (quiz + 1 === l.qs.length) { set(s => ({ lessons: { ...s.lessons, [l.id]: Math.max(total, s.lessons[l.id] ?? 0) } })); markDone(`leccion:${l.id}`); sfx('fin') }
-    setQuiz(quiz + 1)
+    const t = q[quiz], rest = [...q], total = ok + (good && !t.again ? 1 : 0)
+    if (!t.again) { logAnswer(l.qs[t.base].id, good); setOk(total) }
+    if (!good) { const o = l.qs[t.base]; rest.splice(Math.min(rest.length, quiz + 3), 0, { q: t.q === o && o.twin ? o.twin : o, base: t.base, again: true }); setQ(rest); setExtra(extra + 1) }
+    if (quiz + 1 === rest.length) { set(s => ({ lessons: { ...s.lessons, [l.id]: Math.max(total, s.lessons[l.id] ?? 0) } })); markDone(`leccion:${l.id}`); sfx('fin') }
+    setQuiz(quiz + 1); scrollTo(0, 0)
   }
-  if (quiz >= l.qs.length) return <Frame title={l.title} back="/curso"><p className="score"><b className="num">{ok}</b> de {l.qs.length}</p><p>{ok === l.qs.length ? 'Señal limpia. Esta lección ya es tuya.' : 'Las que fallaste pasan a Interferencias y volverán mañana.'}</p><p className="row"><a className="btn main" href="#/">Volver a la programación</a><button className="btn" onClick={() => { setQuiz(-1); setOk(0) }}>Releer la lección</button></p></Frame>
-  if (quiz >= 0) return <Frame title={l.title} back="/curso" right={<Pips n={l.qs.length} i={quiz} />}><Choice key={quiz} q={l.qs[quiz]} onNext={next} last={quiz + 1 === l.qs.length} /></Frame>
-  return <Frame title={l.title} back="/curso"><article className="lesson"><p className="lead">{l.lead}</p>
-    {l.blocks.map((b, i) => b.t === 'h' ? <h2 key={i}>{b.x}</h2> : b.t === 'p' ? <p key={i}>{b.x}</p> : b.t === 'ex' ? <p key={i} className="ex"><span lang="en">{b.en}</span>{b.es && <small>{b.es}</small>}</p>
-      : <p key={i} className="fix" lang="en"><s>{b.bad}</s><span>{b.good}</span></p>)}
-    <button className="btn main" onClick={() => { setQuiz(0); scrollTo(0, 0) }}>Ponerla a prueba</button></article></Frame>
+  if (quiz >= 0 && quiz >= q.length) { const after = nextLesson(get()); return <Frame title={l.title} back="/curso"><Finish mood={ok === l.qs.length ? 'guau' : 'feliz'} big={<><b className="num">{ok}</b> de {l.qs.length} a la primera</>}><p>{ok === l.qs.length ? 'Señal limpia. El pájaro llega con copete.' : `Y las demás también cayeron, con ${extra} ${extra === 1 ? 'vuelta' : 'vueltas'} de más. Mañana te las pregunto otra vez en Interferencias, para ver si se quedaron.`}</p><p className="row">{after && <a className="btn main" href={`#/leccion/${after.id}`}>Siguiente: {after.title}</a>}<a className="btn" href="#/">Volver a la cabina</a><button className="txt" onClick={() => setQuiz(-1)}>Releer la lección</button></p></Finish></Frame> }
+  if (quiz >= 0) return <Frame title={l.title} back="/curso" right={<Pips n={q.length} i={quiz} />}>{q[quiz].again && <AgainTag>La misma regla, con otra frase. Se queda hasta que te salga a la primera.</AgainTag>}<Choice key={quiz} q={q[quiz].q} onNext={next} ctx={{ lesson: l }} again={q[quiz].again} last={quiz + 1 === q.length} /></Frame>
+  return <Frame title={l.title} back="/curso"><article className="lesson"><p className="lead">{l.lead}</p><LessonBody l={l} /><button className="btn main" onClick={start}>Ponerla a prueba</button></article></Frame>
 }
 
 export function Practice() {
-  const s = useStore()
-  return <main><h1>Práctica</h1><p className="lead">Las doce tareas del examen, sueltas. Elige una o deja que tu punto débil elija por ti.</p>
-    {SECTIONS.map(sec => <section key={sec} className="track"><div><h2>{sec[0].toUpperCase() + sec.slice(1)}</h2><p>Tu señal: <b className="num">{s.skill[sec].n ? fmt(s.skill[sec].v) : 'sin medir'}</b></p></div><ol className="guide">
-      {TASKS.filter(t => t.section === sec).map(t => <li key={t.kind}><a href={`#/t/${t.kind}`}><span className="what"><b lang="en">{t.en}</b><small>{t.es}</small></span><span className="st">{t.exam}</span></a></li>)}</ol></section>)}
-    <section className="track"><div><h2>Repaso</h2></div><ol className="guide"><li><a href="#/interferencias"><span className="what"><b>Interferencias</b><small>Las preguntas que fallaste, hasta que dejen de fallar</small></span><span className="st">{Object.keys(s.errors).length} guardadas</span></a></li></ol></section></main>
+  const s = useStore(), errs = Object.keys(s.errors).length
+  return <main><h1>Práctica</h1><p className="lead">Las doce tareas del examen. Aquí no corre el reloj: si fallas, hay pista, explicación y otra vuelta.</p>
+    {SECTIONS.map(sec => <section key={sec} className="shelf"><h2 lang="en">{sec[0].toUpperCase() + sec.slice(1)} <small lang="es">{s.skill[sec].n ? `tu señal: ${fmt(s.skill[sec].v)}` : 'sin medir'}</small></h2><ul className="labels">
+      {TASKS.filter(t => t.section === sec).map(t => <Label key={t.kind} id={t.kind} href={`#/t/${t.kind}`} name={t.en} lang="en" foot={t.exam}>{t.es}</Label>)}</ul></section>)}
+    <section className="shelf"><h2>Interferencias</h2><p>{errs ? <><a href="#/interferencias">{errs} {errs === 1 ? 'pregunta que fallaste espera' : 'preguntas que fallaste esperan'}</a> a que las aciertes en dos días distintos.</> : 'Aquí se guardan las preguntas que fallas. Por ahora no hay ninguna.'}</p></section></main>
 }
 
 export function Errors() {
   const s = useStore()
-  const [queue, setQueue] = useState<string[] | null>(null), [i, setI] = useState(0), [ok, setOk] = useState(0)
+  const [queue, setQueue] = useState<{ id: string; again?: boolean }[] | null>(null), [i, setI] = useState(0), [ok, setOk] = useState(0)
   const all = Object.keys(s.errors), due = dueErrors(s)
   const find = (qid: string): { item?: Item; n: number; q?: Question } => {
     const k = qid.lastIndexOf('.'), base = qid.slice(0, k), n = +qid.slice(k + 1), item = itemById.get(base)
     return item ? { item, n } : { n, q: LESSONS.find(l => `l-${l.id}` === base)?.qs[n] }
   }
-  const start = (ids: string[]) => { setQueue(ids.filter(x => { const f = find(x); return f.item?.qs[f.n] || f.q }).slice(0, 10)); setI(0); setOk(0) }
-  if (!queue) return <main><h1>Interferencias</h1><p className="lead">Cada pregunta que fallas se guarda aquí. Vuelve al día siguiente y luego a los tres días. Con dos aciertos, desaparece.</p>
-    <p className="score"><b className="num">{all.length}</b> guardadas, <b className="num">{due.length}</b> para hoy, <b className="num">{s.cleared}</b> eliminadas</p>
-    {all.length === 0 ? <p>No hay ninguna. Aparecerán cuando practiques, y eso es buena señal: se aprende más de un error revisado que de diez aciertos.</p>
-      : <p className="row">{due.length > 0 && <button className="btn main" onClick={() => start(due)}>Repasar las de hoy</button>}<button className="btn" onClick={() => start(all)}>Repasar cualquiera</button></p>}</main>
-  if (i >= queue.length) return <Frame title="Interferencias" back="/"><p className="score"><b className="num">{ok}</b> de {queue.length}</p><p className="row"><a className="btn main" href="#/">Volver a la programación</a><button className="btn" onClick={() => setQueue(null)}>Ver las que quedan</button></p></Frame>
-  const f = find(queue[i])
-  const next = (good: boolean) => { logAnswer(queue[i], good); if (good) setOk(ok + 1); if (i + 1 === queue.length) { markDone('interferencias'); sfx('fin') } setI(i + 1); scrollTo(0, 0) }
-  return <Frame title="Interferencias" back="/interferencias" right={<Pips n={queue.length} i={i} />}><div key={i}>{f.item ? <ItemTask item={f.item} only={[f.n]} onDone={r => next(r[0].ok)} /> : <Choice q={f.q!} onNext={next} />}</div></Frame>
+  const start = (ids: string[]) => { setQueue(ids.filter(x => { const f = find(x); return f.item?.qs[f.n] || f.q }).slice(0, 10).map(id => ({ id }))); setI(0); setOk(0) }
+  if (!queue) return <main><h1>Interferencias</h1><Finish mood={all.length ? 'piensa' : 'calma'} big={all.length ? <><b className="num">{all.length}</b> guardadas, <b className="num">{due.length}</b> para hoy</> : 'Banda limpia'}>
+    <p>{all.length === 0 ? 'Cuando falles una pregunta aparecerá aquí, y eso es buena señal: se aprende más de un error revisado que de diez aciertos.' : 'Cada pregunta que fallas vuelve al día siguiente y luego a los tres días. Con dos aciertos en días distintos, desaparece.'}{s.cleared > 0 && ` Ya eliminaste ${s.cleared}.`}</p>
+    {all.length > 0 && <p className="row">{due.length > 0 && <button className="btn main" onClick={() => start(due)}>Repasar las de hoy</button>}<button className="btn" onClick={() => start(all)}>Repasar cualquiera</button></p>}</Finish></main>
+  const firsts = queue.filter(x => !x.again).length
+  if (i >= queue.length) return <Frame title="Interferencias" back="/"><Finish mood={ok === firsts ? 'guau' : 'feliz'} big={<><b className="num">{ok}</b> de {firsts} a la primera</>}><p>{ok === firsts ? 'Banda limpia por hoy.' : 'Las demás ya las resolviste. Mañana veremos si se quedaron.'}</p><p className="row"><a className="btn main" href="#/">Volver a la cabina</a><button className="btn" onClick={() => setQueue(null)}>Ver las que quedan</button></p></Finish></Frame>
+  const { id, again } = queue[i], f = find(id), q = again && f.q?.twin ? f.q.twin : f.q
+  const next = (good: boolean) => { if (!again) { logAnswer(id, good); if (good) setOk(ok + 1) } const rest = good ? queue : [...queue, { id, again: true }]; setQueue(rest); if (i + 1 === rest.length) { markDone('interferencias'); sfx('fin') } setI(i + 1); scrollTo(0, 0) }
+  return <Frame title="Interferencias" back="/interferencias" right={<Pips n={queue.length} i={i} />}><div key={i}>{again && <AgainTag />}{f.item ? <ItemTask item={f.item} only={[f.n]} again={again} onDone={r => next(r[0].ok)} /> : <Choice q={q!} again={again} onNext={next} />}</div></Frame>
 }
 
 export function Words() {
@@ -82,7 +87,7 @@ export function WordReview({ theme }: { theme?: string }) {
   const w = wordById.get(queue[i]), isNew = !!w && fresh.has(w.id)
   const parts = useMemo(() => w?.ex.split('*') ?? [], [w])
   if (!queue.length) return <Frame title="Palabras" back="/palabras"><p>Hoy no queda nada por repasar aquí. Vuelve mañana: el olvido también necesita su tiempo.</p></Frame>
-  if (!w) return <Frame title="Palabras" back="/palabras"><p className="score"><b className="num">{ok}</b> recordadas a la primera</p><p>Las que fallaste vuelven mañana. Las demás, cuando estés a punto de olvidarlas.</p><p className="row"><a className="btn main" href="#/">Volver a la programación</a></p></Frame>
+  if (!w) return <Frame title="Palabras" back="/palabras"><Finish mood="feliz" big={<><b className="num">{ok}</b> recordadas a la primera</>}><p>Las que fallaste vuelven mañana. Las demás, cuando estés a punto de olvidarlas.</p><p className="row"><a className="btn main" href="#/">Volver a la cabina</a><a className="btn" href="#/juegos/parejas">Jugar Pares sueltos</a></p></Finish></Frame>
   const clean = (x: string) => x.toLowerCase().replace(/[’']/g, "'").replace(/é/g, 'e').trim()
   const next = () => { if (i + 1 === queue.length) { markDone('palabras'); sfx('fin') } setI(i + 1); setVal(''); setSt('ask') }
   const learn = () => { setFresh(f => { const n = new Set(f); n.delete(w.id); return n }); setQueue(a => { const b = [...a]; b.splice(i, 1); b.splice(Math.min(b.length, i + 3), 0, w.id); return b }) }
@@ -90,7 +95,7 @@ export function WordReview({ theme }: { theme?: string }) {
     if (st !== 'ask') return next()
     const good = [w.answer, w.w].some(a => clean(a) === clean(val))
     setSt(good ? 'ok' : 'no'); sfx(good ? 'ok' : 'no'); playOnce(w.id)
-    if (!again.has(w.id)) { reviewWord(w.id, good); if (good) setOk(ok + 1) }
+    if (!again.has(w.id)) { reviewWord(w.id, good); if (good) { setOk(ok + 1); scoreWord() } }
     if (!good) { setAgain(new Set(again).add(w.id)); setQueue([...queue, w.id]) }
   }
   return <Frame title="Palabras" back="/palabras" right={<span className="num">{i + 1} / {queue.length}</span>}>
@@ -98,7 +103,8 @@ export function WordReview({ theme }: { theme?: string }) {
       <p className="row"><button className="btn" onClick={() => playOnce(w.id)}>Escuchar</button><button className="btn main" onClick={learn}>La tengo</button><button className="txt" onClick={() => { reviewWord(w.id, true); reviewWord(w.id, true); setFresh(f => { const n = new Set(f); n.delete(w.id); return n }); next() }}>Ya la conocía</button></p></div>
       : <form className="card" onSubmit={e => { e.preventDefault(); check() }}><p lang="en">{w.def} <small>{w.pos}</small></p><p>{w.es.replace(/\s*\(no ".*?"\)/, '')}</p>
         <p className="recall" lang="en">{parts[0]}{st === 'ask' ? <input key={w.id + i} autoFocus value={val} onChange={e => setVal(e.target.value)} placeholder={`${w.answer.replace(/^'/, '')[0]}…`} style={{ width: `${Math.max(5, w.answer.length + 2)}ch` }} autoCapitalize="none" autoComplete="off" autoCorrect="off" spellCheck={false} aria-label="Escribe la palabra que falta" /> : <b className={st}>{w.answer}</b>}{parts.slice(2).join('')}</p>
-        <div className="after" aria-live="polite">{st === 'no' && <p className="why"><b>Interferencia.</b> {val ? <>Escribiste <s lang="en">{val}</s>.</> : 'Esta vez no salió.'} La verás otra vez antes de terminar.</p>}{st === 'ok' && <p className="why"><b>Recibido.</b></p>}
+        <div className="after" aria-live="polite">{st === 'no' && <div className="coach bad"><Grillo mood="ups" size={76} /><div><p className="lead2"><span lang="en">{w.answer}</span>{val && <>, no <s lang="en">{val}</s></>}</p>
+          <p>{w.es}. <span lang="en">{w.def}</span></p><p className="ex" lang="en">{w.ex.replaceAll('*', '')}</p>{w.answer !== w.w && <p>Viene de <b lang="en">{w.w}</b>. En la oración cambia de forma.</p>}<p className="tip">Dila en voz alta con toda la frase. Vuelve antes de terminar.</p></div></div>}{st === 'ok' && <p className="why"><b>Recibido.</b></p>}
           <button className="btn main" autoFocus={st !== 'ask'} key={st}>{st !== 'ask' ? 'Siguiente' : val ? 'Revisar' : 'No me acuerdo'}</button></div></form>}
   </Frame>
 }

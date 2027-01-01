@@ -6,6 +6,8 @@ export interface Skill { v: number; n: number }
 export interface Srs { box: number; due: number; lapses: number }
 export interface Step { id: string; go: string; label: string; detail: string; mins: number }
 export interface Mock { at: string; full: boolean; scores: Partial<Record<Section, number>> }
+/** Lo que cuenta para las misiones del día. */
+export interface Day { d: string; right: number; fixed: number; combo: number; games: number; words: number; radio: number; got: string[] }
 export interface State {
   v: 1
   name: string; goal: number; exam: string; minutes: number; started: string
@@ -23,6 +25,9 @@ export interface State {
   writings: { task: string; at: string; text: string; score: number; ai?: AiReview }[]
   spoken: number
   cards: Record<string, string>
+  watts: number; best: Record<string, number>; today: Day | null
+  /** Radionovela: escenas terminadas de cada episodio. */
+  radio: Record<string, number>
   sfx: boolean; theme: 'auto' | 'dia' | 'noche'
 }
 
@@ -30,7 +35,7 @@ const KEY = 'onda-corta'
 const fresh = (): State => ({
   v: 1, name: '', goal: 6, exam: '', minutes: 30, started: '',
   skill: { reading: { v: 3, n: 0 }, listening: { v: 3, n: 0 }, writing: { v: 3, n: 0 }, speaking: { v: 3, n: 0 } },
-  srs: {}, lessons: {}, known: [], seen: {}, errors: {}, cleared: 0, days: {}, plan: null, mocks: [], writings: [], spoken: 0, cards: {}, sfx: true, theme: 'auto',
+  srs: {}, lessons: {}, known: [], seen: {}, errors: {}, cleared: 0, days: {}, plan: null, mocks: [], writings: [], spoken: 0, cards: {}, watts: 0, best: {}, today: null, radio: {}, sfx: true, theme: 'auto',
 })
 
 function load(): State {

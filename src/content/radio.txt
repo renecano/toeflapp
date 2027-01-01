@@ -1,0 +1,147 @@
+@ 1 | 1 | The Night Shift | Nora empieza a trabajar de noche en una emisora vieja, en una isla donde nunca pasa nada.
+N: It is ten o'clock at night. Nora Vega is standing in front of a small white building. It is cold, and she can hear the sea. Above the door, there is an old sign: Radio Gull Point.
+W: You must be Nora. Come in, come in. I'm Walt. I fix things here.
+R: Nice to meet you, Walt. Am I late?
+W: No, you're early. Nobody is early on this island. I like you already.
+? Why does Walt like Nora? | She came before the hour. | She can fix radios. | She is from the island. | She knows him already. :: Ella pregunta "Am I late?" y él contesta "you're early". Llegar antes de la hora es raro en esa isla, y por eso le cae bien.
+| Quien arregla cosas es Walt: "I fix things here". | Acaba de llegar. Si fuera de ahí, tampoco llegaría temprano, según Walt. | "I like you already" = "ya me caes bien". No dice que se conozcan: se acaban de presentar.
+N: Walt shows her the studio. There are two chairs, a microphone, and a big machine with many lights.
+W: The job is easy. You play music, you read the weather every hour, and you drink coffee. At six, you go home.
+R: And that one? The red radio on the shelf?
+W: Oh. That one doesn't work. Please don't touch it.
+? What does Nora have to do every hour? | Tell people about the weather | Make coffee for Walt | Change the music | Check the red radio :: "You read the weather every hour". "Read" aquí es leer en voz alta al aire.
+| El café es para ella y no tiene horario. | La música suena toda la noche, pero lo que pasa "every hour" es el clima. | Walt le pide lo contrario: "Please don't touch it".
+N: Walt goes home at midnight. Nora plays some quiet songs. At one o'clock she reads the weather. At two o'clock she reads it again. She is a little sleepy. Then, at seven minutes past three, the red radio turns on.
+C: Hello? This is Clara. Is anybody there? Please, is anybody there?
+? What time does the red radio turn on? | 3:07 | 7:03 | 2:53 | 3:17 :: "Seven minutes past three" = tres y siete. "Past" suma minutos a la hora.
+| Aquí la hora es "three" y los minutos "seven". El orden en inglés es al revés que en español. | Eso sería "seven minutes TO three": "to" resta. | "Seventeen" termina en una -n clara y con más fuerza al final. Oíste "seven".
+? Clara pregunta si hay alguien. ¿Qué contesta Nora? | Yes, I'm here. Who are you? | No, there isn't nobody. | Yes, I am anybody. | I'm here since ten. :: Contesta a lo que Clara quiere saber y sigue la conversación con una pregunta.
+| Dos negaciones juntas: sería "there isn't anybody" o "there is nobody". Además, si contesta, hay alguien. | "Anybody" se usa en preguntas y negaciones. En una afirmación sería "somebody", y aun así suena raro decirlo de uno mismo. | Para algo que empezó antes y sigue: "I've been here since ten".
+N: Nobody answers. The red light goes off. In the morning, Walt comes back with two coffees.
+R: Walt, the red radio works. A woman talked to me last night.
+W: That's not possible, Nora. Look behind it.
+N: Nora looks behind the red radio. There is no cable. There is no battery. There is only dust.
+? Why does Walt say it is impossible? | The radio has no power. | Nobody called Clara lives there. | The radio is too old to hear. | Nora was asleep at three. :: No tiene cable ni batería: no hay de dónde salga la energía. El cuento no dice "power", tú lo deduces.
+| Walt no dice nada de ese nombre. Guárdalo: el silencio también es una pista. | Es viejo, pero lo que le enseña es que no hay cable. | Tenía un poco de sueño ("a little sleepy"), pero estaba despierta leyendo el clima.
+
+@ 2 | 1 | Who Is Clara? | La voz vuelve, y el clima que describe no es el de esta noche.
+N: The next night, Nora is ready. She has a notebook and a pen. At seven minutes past three, the red light comes on again.
+C: This is Clara at Gull Point. Is anybody there?
+R: Yes! Hello, Clara. My name is Nora. I'm at Gull Point too.
+C: That's funny. I don't know any Nora. Are you new?
+R: I started yesterday. Where are you, Clara?
+C: At the station, of course. It's raining so hard that I can't see the road.
+N: Nora looks out of the window. The sky is clear. She can see every star.
+? What is strange about what Clara says? | The weather is different where Nora is. | Clara does not know where she is. | Clara started work yesterday. | There is no road near the station. :: Clara dice que llueve tanto que no ve el camino. Nora, en el mismo lugar, ve las estrellas.
+| Sí lo sabe: "At the station, of course". | Quien empezó ayer es Nora. Fíjate en quién habla. | El camino existe. Clara no lo ve por la lluvia: "so hard that I can't see".
+R: Clara, what day is it today?
+C: It's Wednesday. Wednesday, October the third.
+R: And the year?
+C: What a strange question. It's nineteen seventy-nine.
+N: Then there is only noise. Nora writes the date in her notebook. Her hand is shaking.
+? What year is it for Clara? | 1979 | 1917 | 1990 | 1997 :: Los años se leen en dos mitades: nineteen, seventy-nine = 19, 79.
+| Sería "nineteen seventeen". "Seventy" tiene la fuerza al principio; "seventeen", al final. | Sería "nineteen ninety". | Es el mismo par de números al revés: "ninety-seven".
+N: In the morning, Nora goes to the bakery. Priya, the baker, knows everybody on the island.
+R: Priya, did a woman called Clara ever work at the radio station?
+P: Clara Moss? Yes, but that was a long time ago. My mother used to talk about her. She disappeared in the big storm.
+R: What storm?
+P: The storm of seventy-nine. October the fifth. Three fishermen died that night, and nobody saw Clara again.
+? What does "used to talk about her" mean here? | She often talked about her in the past. | She is used to talking about her. | She talked about her only once. | She used Clara's name to talk. :: "Used to" + verbo = algo que pasaba antes con frecuencia: "solía hablar de ella".
+| Eso sería "is used to talking": estar acostumbrada. Cambian el "is" y el "-ing". | Una sola vez sería el pasado simple con "once". "Used to" es repetido. | Ahí tradujiste "use" como "usar". Seguido de "to" + verbo cambia de sentido.
+? Clara está en el 3 de octubre. La tormenta fue el 5. ¿Qué debería decirle Nora? | There's going to be a storm in two days. | There was a storm two days ago. | There is a storm since two days. | It will storm two days before. :: Para Clara todavía no pasa: futuro. "Going to" va bien con algo que ya sabes que viene.
+| "Ago" mira hacia atrás. Para Clara la tormenta está adelante. | "Since" pide un punto de partida en el pasado, y aún no empieza. | "Before" necesita algo después: "two days before WHAT?". Para contar desde hoy se usa "in two days".
+
+@ 3 | 2 | The Old Newspaper | Nora busca en la biblioteca lo que pasó aquella noche. Walt no quiere hablar de eso.
+N: The island library has one room and one librarian, who was asleep when Nora came in. It took her an hour to find the newspaper from October the sixth, nineteen seventy-nine. The front page had been folded so many times that some of the words were missing.
+R: "Three men were lost on Friday night when the lighthouse went dark. Without its light, their boat hit the rocks. The generator had run out of fuel."
+N: Under the story, there was a photograph of a boy. He was about sixteen, and he was looking at the ground.
+? According to the newspaper, why did the boat hit the rocks? | There was no light to guide it. | The boat had no more fuel. | The captain had fallen asleep. | The rocks had moved in the storm. :: El faro se apagó ("went dark") porque su generador se quedó sin combustible. Sin luz, chocaron.
+| El combustible que se acabó ("run out of") era el del generador del faro, no el del barco. | Quien dormía era la persona de la biblioteca, hoy. | Nada de eso se dice. Las rocas siempre estuvieron ahí; faltó la luz.
+N: That evening, she put the newspaper on the table in front of Walt.
+R: This is you, isn't it?
+W: Where did you get that?
+R: You were supposed to look after the generator.
+W: I was sixteen. It was my job to fill it before dark. I'd been told a hundred times. But there was a dance at the school, and I thought it could wait until morning.
+? What did Walt do on the night of the storm? | He left a job unfinished to go to a dance. | He warned the fishermen about the rocks. | He filled the generator too late. | He stayed in the lighthouse until morning. :: "I thought it could wait until morning": lo dejó para después. No lo dice directo porque le da vergüenza.
+| Si los hubiera avisado, no sentiría culpa. | No lo llenó tarde: esa noche no lo llenó. | Estaba en el baile. La mañana es para cuando dejó la tarea.
+R: Walt, tonight I'm going to talk to her again. I could tell her.
+W: Tell who what?
+R: Clara. She's in the third of October. Well, the fourth, by now. It hasn't happened yet, not for her.
+N: Walt didn't laugh. He sat down slowly, as if the floor had moved.
+W: She used to bring me books. She said I was too clever for this island. If you really can talk to her, don't tell her about me. Just tell her to fill the tank.
+? How does Walt react when Nora explains her plan? | He is shocked but takes it seriously. | He finds the idea very funny. | He is angry because she read the paper. | He refuses to let her use the radio. :: "Didn't laugh" y "as if the floor had moved" muestran la impresión. Luego da instrucciones: le cree.
+| Dice lo contrario: "didn't laugh". | Al principio le molestó la pregunta, pero aquí ya no hay enojo. | No se lo prohíbe. Hasta le dice qué mensaje dar.
+? ¿Cómo se lo dices a Clara sin que suene a orden? | You might want to fill the tank before Friday. | You must to fill the tank before Friday. | Fill the tank, would you mind it? | I want that you fill the tank before Friday. :: "You might want to..." no significa "quizá quieras": es la forma cortés de dar un consejo en inglés.
+| Después de "must" va el verbo solo, sin "to": "You must fill". | "Would you mind" va al principio y con -ing: "Would you mind filling the tank?". | Calco de "quiero que llenes". En inglés: "I want you to fill".
+
+@ 4 | 3 | Fifteen or Fifty | La señal se debilita y un número mal oído puede costarlo todo.
+N: The signal was weaker that night. Clara's voice came and went like something carried by the wind.
+C: Nora? I can barely hear you. Say it again.
+R: The storm is coming on Friday. The lighthouse generator is going to run out of fuel. You need to fill the tank. Fifteen gallons, Clara. Fifteen!
+C: Did you say fifty? We haven't got fifty. There's hardly thirty on the whole island.
+? What is the problem here? | Clara has misheard the amount. | There is no fuel left on the island. | The generator needs more than Nora thinks. | Clara refuses to believe in the storm. :: Nora dice "fifTEEN" y Clara entiende "FIFty". La diferencia está en dónde cae la fuerza.
+| Hay poco: "hardly thirty" = apenas treinta. Poco no es nada, y además alcanza para quince. | Nora sabe cuánto hace falta. El error está en lo que se oyó. | No lo discute. Está tratando de ayudar y repite el número.
+? ¿Qué puede decir Nora para que no haya duda? | One five. Fifteen. | Fifteen, no fifty! | It's fifteen, not fifteenth. | I said you fifteen. :: Dar los dígitos por separado ("one five") es lo que hacen los operadores de radio y lo que tú puedes hacer por teléfono.
+| La correcta sería "not fifty". "No" va ante sustantivos; "not" niega lo demás. Y vuelve a sonar igual. | Mete un tercer parecido, "fifteenth" (decimoquinto), y confunde más. | "Say" no lleva la persona directo: "I said fifteen" o "I told you fifteen".
+R: One five, Clara. Fifteen.
+C: Fifteen. All right, we can manage that. The thing is, Nora, nobody's going to hand over fuel because a voice on the radio told me to. They already think I'm odd.
+R: Then don't tell them how you know. Tell them you've heard the forecast.
+C: There's no storm in the forecast.
+R: No. And that's in tomorrow's paper too. I've read it: "No one saw it coming."
+? What does "hand over" mean in this scene? | give | waste | steal | buy :: "Hand over" = entregar, soltar algo que tienes. Nadie va a soltar su combustible solo porque sí.
+| Desperdiciar sería "waste". El punto es si la gente se lo daría. | Robar lo haría quien no tiene permiso. Aquí el dueño es quien entrega. | Comprar lo haría Clara. El sujeto es "nobody", los dueños del combustible.
+N: For a moment there was nothing but static. When Clara spoke again, she sounded different, as though she had sat down.
+C: You've read it. Nora, if you've read Friday's news, then you know what happens to me.
+N: Nora looked at Walt, who had come in without a sound and was standing by the door. He shook his head.
+R: The signal's going, Clara. Fill the tank.
+? Why does Nora say that the signal is going? | To avoid answering a hard question | To warn Clara about the equipment | To ask Clara to speak louder | To tell Walt to leave the room :: Clara le pregunta qué le va a pasar. Nora no se lo quiere decir y usa la señal como pretexto.
+| La frase habla del equipo, pero mira el momento: justo después de la pregunta más difícil. La intención está en el contexto. | No le pide nada sobre su voz. | Walt niega con la cabeza para aconsejarle. Nadie lo está echando.
+
+@ 5 | 3 | The Morning After | El periódico ya no dice lo mismo. Pero falta alguien.
+N: On Saturday Nora went straight from the station to the library. The newspaper was where she had left it, folded along the same lines. The headline, however, had changed.
+R: "Lighthouse saves three in worst storm on record." They lived, Walt. Listen: "The crew credited the light, which had been kept burning all night by a local boy, Walter Hayes."
+W: I know. I was there.
+R: Yesterday you told me that you were at a dance.
+W: What dance?
+? What has happened to Walt's memory? | It has changed along with the past. | It is getting worse because of his age. | He is hiding the truth from Nora. | He has confused two different storms. :: Si el pasado cambió, para Walt nunca hubo baile. Solo Nora recuerda las dos versiones.
+| Recuerda bien, pero otra historia. La edad no explica que el periódico también cambiara. | El periódico confirma lo que dice. No miente. | El titular habla de la misma tormenta.
+N: He said it so simply that she had to look away. He was standing straighter than before, and on the wall behind him hung a medal that she could have sworn hadn't been there the previous day.
+R: And Clara? What happened to Clara?
+W: Clara came to my window on the Thursday with a can in each hand and told me that if I went anywhere on Friday she'd never lend me another book. I didn't even argue. Then, on the Saturday, she was gone. She'd packed a bag, locked the station, and left the key under the mat.
+? What did Clara do to make sure the lighthouse stayed lit? | She put pressure on Walt and brought him fuel. | She filled the generator herself on Friday. | She asked the fishermen to stay at home. | She told everyone about the voice on the radio. :: Llegó con dos latas ("a can in each hand") y lo amenazó con no prestarle más libros.
+| Lo dejó a cargo de Walt. Ella llevó el combustible el jueves. | Los pescadores salieron: por eso la luz los salvó. | Le preocupaba que la creyeran rara. Walt solo cuenta la amenaza de los libros.
+R: So she didn't drown.
+W: Drown? Whoever told you that? She sent me a postcard every Christmas until nineteen ninety-four. Never said where she was. All she ever wrote was the time.
+R: What time?
+W: Seven minutes past three.
+? ¿Qué palabra falta? "She sent a postcard every year, ___ she never said where she was." | although | despite | however | even :: "Although" une dos oraciones completas y marca el contraste en una sola frase.
+| "Despite" va con sustantivo o -ing: "despite never saying where she was". | "However" empieza otra oración, con punto o punto y coma antes. | "Even" solo no une oraciones. Haría falta "even though".
+N: That night Nora sat beside the red radio with two cups of coffee, one of them for nobody. Three o'clock came. Three-oh-seven came. Three-oh-eight. The red light stayed dark.
+? What does the second cup of coffee suggest? | Nora was hoping for Clara's company. | Nora had planned to stay awake all week. | Walt had promised to come and did not. | Nora had made a mistake in the kitchen. :: "One of them for nobody": la sirvió para alguien que no puede estar ahí. Dice mucho sin decirlo.
+| Un café de más no indica una semana. Lo importante es para quién es. | De Walt no se dice que fuera a venir. | La narración lo cuenta como algo hecho a propósito, no como error.
+
+@ 6 | 4 | The Last Broadcast | Cuarenta y siete años después, alguien toca la puerta de la emisora.
+N: She had all but given up by the following Thursday, when, at a quarter to three, somebody knocked. It was not the sort of hour at which people knock. On the step stood a woman in her seventies, in a yellow raincoat, although there hadn't been a cloud in the sky for days.
+C: You're taller than you sound.
+? What does "all but given up" mean? | She had almost stopped hoping. | She had done everything except stop. | She had stopped hoping completely. | She had never intended to continue. :: "All but" + participio = casi. Le faltaba muy poco para rendirse.
+| Es la traducción palabra por palabra ("todo menos"). Como expresión fija quiere decir "casi". | Casi, pero no del todo: por eso sigue en la emisora. | Lleva una semana esperando. Claro que tenía intención.
+R: Clara?
+C: I'd have come sooner, but it wouldn't have been any use. You wouldn't have known who I was. I did look in once, mind you. You were six. You were on a beach in Veracruz, shouting into a seashell, and I thought, well, there she is.
+R: You've known who I was all this time?
+C: You'd given me your name, a place, and a date in the newspaper that you shouldn't have been able to read. I was a radio operator, dear. Finding people who are a long way off was the whole of my trade.
+? Why didn't Clara introduce herself to Nora years earlier? | Their conversations had not yet happened for Nora. | She was not sure that Nora was the right person. | She had been told never to return to the island. | Nora's family would not allow her to do so. :: "You wouldn't have known who I was": para Nora, esas noches todavía estaban en el futuro.
+| Al verla pensó "there she is". No dudó. | Nadie se lo prohibió. Ella misma decidió irse. | La familia no aparece. Es una suposición.
+N: Nora thought of the letter that had arrived in the spring, offering her a job she had never applied for, at a station she had never heard of. It had been signed with two initials.
+R: The letter. C.M. That was you. You hired me.
+C: Somebody had to. Walt would have got round to it eventually, but he does put things off.
+? What does Clara's comment about Walt suggest? | She teases him with affection for an old habit. | She blames him for what happened in the storm. | She thinks he should never have been hired. | She is surprised that he still works there. :: "He does put things off" = siempre deja todo para después. Es la misma falla de la noche del baile, dicha ahora con cariño y humor.
+| En esta versión no hubo tragedia que reclamarle. El tono es ligero. | Habla de que tarda, no de que no sirva. | Lo da por hecho. No hay sorpresa.
+C: Had you told me what the first newspaper said, I'd have been too frightened to do any of it. As it was, you went quiet, and I've been on the radio long enough to know what quiet means. So I packed a bag. I rather think that not telling me was what saved me.
+? Según Clara, ¿qué habría pasado si Nora le hubiera contado todo? | She would not have acted. | She would have left sooner. | She would have told Walt. | She would have gone to sea. :: "Had you told me..., I'd have been too frightened to do any of it". Condicional invertido: "Had you told me" = "If you had told me".
+| Se fue gracias al silencio de Nora, que le dio la pista. El miedo la habría paralizado. | De Walt no dice nada en esta frase. | Nunca se menciona que pensara embarcarse.
+N: They sat down on either side of the red radio. Nora poured the second cup of coffee, and this time somebody drank it. Neither of them mentioned the clock. At seven minutes past three, the red light came on.
+V: Hello? Sorry, I've no idea whether this thing works. My name's Tomás. I'm at Gull Point, and there's, well, there's rather a lot of water. Could somebody tell me what year it is there?
+N: Clara pushed the microphone gently across the table.
+C: Go on, dear. Ask him about the weather.
+? What does the ending imply? | Nora will now do for someone else what she did for Clara. | The station is about to be destroyed by a flood that night. | Tomás is the fisherman who was saved in 1979. | Clara wants Nora to end the conversation politely. :: La historia se repite: otra voz, otro tiempo, otro peligro. Clara le pasa el micrófono, es decir, el oficio.
+| El agua está donde Tomás, en otro año. Con ellas no hay una nube. | Él pregunta en qué año están: habla desde otra época, no desde 1979. | "Go on" la anima a hablar. Preguntar por el clima fue como empezó todo.

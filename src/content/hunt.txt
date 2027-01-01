@@ -1,0 +1,64 @@
+I *have* 25 years. | I am 25 years old. | La edad va con be y termina en "years old". Con have, suena a que guardas 25 años en un cajón.
+She *has cold*. | She is cold. | Frío, calor, hambre y sed son estados: be + adjetivo.
+My mother *work* here. | My mother works here. | He, she e it llevan -s en presente. Es la -s que más puntos cuesta.
+He doesn't *eats* meat. | He doesn't eat meat. | La -s ya está en doesn't. El verbo que sigue va limpio.
+I *no* like coffee. | I don't like coffee. | Para negar un verbo hace falta un auxiliar: don't.
+She *studying* now. | She is studying now. | El -ing no camina solo: necesita be delante.
+I *am needing* help. | I need help. | Need, want, know y like describen estados y casi nunca van en -ing.
+I didn't *went* to class. | I didn't go to class. | Did ya marca el pasado. El verbo vuelve a su forma base.
+Did you *saw* the message? | Did you see the message? | En la pregunta, did carga con el pasado: see.
+Where *you live* now? | Where do you live now? | Las preguntas piden auxiliar entre la palabra interrogativa y el sujeto.
+What *means* this word? | What does this word mean? | Does va antes del sujeto y mean se queda al final.
+She can *to* swim. | She can swim. | Después de can, must, should y will, el verbo va sin to.
+He *cans* drive. | He can drive. | Los modales nunca llevan -s.
+I speak *very well* English. | I speak English very well. | Nada se mete entre el verbo y su objeto. El "very well" va al final.
+She explained *carefully* the problem. | She explained the problem carefully. | Verbo y objeto van pegados: explained the problem.
+*Is* difficult to find a job. | It is difficult to find a job. | En inglés el sujeto nunca se calla. Si no hay uno, pon it.
+*Exist* many problems. | There are many problems. | Para decir que algo existe: there is o there are.
+My sister *she* works in a bank. | My sister works in a bank. | El sujeto se dice una sola vez.
+The book that I read *it* was good. | The book that I read was good. | That ya representa al libro. El it sobra.
+I *have visited* Chicago in 2019. | I visited Chicago in 2019. | Con una fecha cerrada va pasado simple.
+I *live* here since 2015. | I have lived here since 2015. | Empezó antes y sigue: presente perfecto.
+I *am studying* English for two years. | I have been studying English for two years. | Con for + tiempo que llega hasta hoy: have been + -ing.
+I *use* to play tennis as a child. | I used to play tennis as a child. | La costumbre pasada lleva -d: used to.
+If I *would have* money, I would travel. | If I had money, I would travel. | Después de if va el pasado. El would va en la otra mitad.
+If it *will rain*, we will leave. | If it rains, we will leave. | If con futuro real usa presente: if it rains.
+*The* life is hard. | Life is hard. | Para hablar en general no se usa the.
+She is *engineer*. | She is an engineer. | Las profesiones en singular llevan a o an.
+She gave me *an advice*. | She gave me some advice. | Advice, information y research no se cuentan: some advice, a piece of advice.
+I entered *to* the room. | I entered the room. | Enter no lleva preposición.
+We discussed *about* the plan. | We discussed the plan. | Discuss ya significa "hablar sobre". El about sobra.
+He asked *to* me a question. | He asked me a question. | Ask lleva la persona directo.
+I attended *to* the class. | I attended the class. | Attend = asistir a. La "a" ya viene incluida.
+Thank you for *help* me. | Thank you for helping me. | Después de una preposición, el verbo va en -ing.
+I enjoy *to cook*. | I enjoy cooking. | Enjoy, avoid, finish y suggest piden -ing.
+I want *that you* come. | I want you to come. | Want + persona + to. Nunca want that.
+It depends *of* the weather. | It depends on the weather. | Depend va con on.
+Do you know where *is* the station? | Do you know where the station is? | Dentro de otra pregunta, el orden vuelve a ser normal: la estación, está.
+He *said* me the truth. | He told me the truth. | Tell lleva persona. Say no.
+Although it was late, *but* we continued. | Although it was late, we continued. | Although ya marca el contraste. Un solo conector basta.
+*Despite* it was raining, we went. | Although it was raining, we went. | Despite va con sustantivo o -ing. Con una oración completa: although.
+People *is* friendly here. | People are friendly here. | People es plural aunque "la gente" sea singular.
+Everyone *have* a phone. | Everyone has a phone. | Everyone, everybody y nobody llevan verbo en singular.
+They have *differents* ideas. | They have different ideas. | Los adjetivos no tienen plural en inglés.
+It is a ten-*years*-old building. | It is a ten-year-old building. | Como adjetivo, la medida va en singular: ten-year-old.
+This one is *more easier*. | This one is easier. | O more, o -er. Nunca los dos.
+I *am agree* with you. | I agree with you. | Agree ya es verbo: I agree.
+Can I *make* a question? | Can I ask a question? | Las preguntas se "piden": ask a question.
+I *did* a mistake. | I made a mistake. | Los errores se fabrican: make a mistake.
+We have to *take* a decision. | We have to make a decision. | En inglés las decisiones se hacen: make a decision.
+I *knew* new people at the party. | I met new people at the party. | Conocer por primera vez es meet.
+She explained *me* the rule. | She explained the rule to me. | Explain lleva primero la cosa y luego to + persona.
+I was *tired, I* went home. | I was tired, so I went home. | Dos oraciones no se unen con una coma. Falta un conector.
+We made *a* research about sleep. | We did research about sleep. | Research no se cuenta, y se "hace" con do o conduct.
+They *arrived to* a conclusion. | They reached a conclusion. | A las conclusiones se llega con reach. A los lugares, arrive at o arrive in.
+There was a *strong* rain last night. | There was heavy rain last night. | La lluvia y el tráfico son heavy, no strong.
+She insisted that he *is* present. | She insisted that he be present. | Tras insist, suggest o recommend, el verbo va en forma base.
+I have been to Rome two *time*. | I have been to Rome two times. | Más de uno lleva plural: two times, o mejor, twice.
+He is *more tall* than me. | He is taller than me. | Los adjetivos cortos llevan -er.
+I look forward to *see* you. | I look forward to seeing you. | Este to es preposición, así que pide -ing.
+She suggested *to go* early. | She suggested going early. | Suggest va con -ing o con that.
+The news *are* bad. | The news is bad. | News termina en s, pero es singular.
+*In* Monday we have class. | On Monday we have class. | Días con on, meses y años con in, horas con at.
+I am *boring* in this class. | I am bored in this class. | -ed es lo que sientes; -ing, lo que lo causa. "I am boring" es "soy aburrido".
+He has *less* friends than before. | He has fewer friends than before. | Lo que se cuenta lleva fewer. Lo que no, less.

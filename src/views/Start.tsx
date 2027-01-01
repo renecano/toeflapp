@@ -5,6 +5,8 @@ import { ensurePlan, nextLesson, shuffle } from '../lib/study'
 import { estimate, fmt, overall } from '../lib/rating'
 import { sfx, stopAudio } from '../lib/sound'
 import { Dial } from '../ui/Dial'
+import { Scene } from '../ui/Art'
+import { Grillo } from '../ui/Grillo'
 import type { Item, Probe, Section, Sentence } from '../content/parse'
 import { Choice, Frame, Pips } from '../ui/bits'
 import { ClozeTask, ItemTask, SentenceTask } from '../ui/tasks'
@@ -17,9 +19,9 @@ export function Start() {
   const begin = (test: boolean) => { set({ ...f, name: f.name.trim(), started: iso() }); ensurePlan(); go(test ? '/sintonia' : '/') }
   return (
     <main className="start">
-      <div className="intro"><h1>Onda Corta</h1>
+      <div className="intro"><div className="hello small"><Scene h={9} /><Grillo className="host" mood="calma" size={150} /></div><h1>Onda Corta</h1>
         <p className="big">Entender un idioma se parece a sintonizar una emisora lejana. Al principio todo es estática. Un día, sin aviso, hay una voz.</p>
-        <p>Aquí preparas el TOEFL iBT en su formato de 2026: las doce tareas, con reloj y con explicaciones en español. Primero, un examen corto ve qué sabes. Si estás empezando, arrancas desde cero; si ya tienes base, te saltas lo que dominas.</p>
+        <p>Aquí preparas el TOEFL iBT en su formato de 2026: las doce tareas, con explicaciones en español, juegos y una radionovela. Primero, un examen corto ve qué sabes. Si estás empezando, arrancas desde cero; si ya tienes base, te saltas lo que dominas.</p>
         <Dial value={f.goal} goal={f.goal} known label="Tu meta" /></div>
       <form onSubmit={e => { e.preventDefault(); begin(true) }}>
         <label>¿Cómo te llamas?<input required value={f.name} maxLength={30} autoComplete="given-name" onChange={e => setF({ ...f, name: e.target.value })} /></label>

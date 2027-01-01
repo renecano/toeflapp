@@ -1,3 +1,4 @@
 { "$schema": "https://openapi.vercel.sh/vercel.json", "framework": "vite",
-  "functions": { "api/review.ts": { "maxDuration": 120, "includeFiles": "src/content/writing.txt" } },
+  "functions": { "api/review.ts": { "maxDuration": 120, "includeFiles": "src/content/writing.txt" },
+    "api/explain.ts": { "maxDuration": 60, "includeFiles": "src/content/*.txt" } },
   "headers": [{ "source": "/audio/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }] }
