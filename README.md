@@ -1,51 +1,51 @@
 # Onda Corta
 
-App web para preparar el TOEFL iBT (formato vigente desde enero de 2026) con explicaciones en español.
+Web app to prepare for the TOEFL iBT (format in force since January 2026), with explanations in Spanish. **Try it: [onda-corta-toefl.vercel.app](https://onda-corta-toefl.vercel.app)**
 
-- **Examen inicial** adaptativo que decide dónde empiezas y se salta lo que ya dominas.
-- **Plan diario** según tu nivel, tu meta, la fecha del examen y los minutos que tienes.
-- **46 lecciones**, desde el verbo *to be* hasta C2: gramática con los errores típicos del español, estrategia de cada tarea, pronunciación.
-- **Las 12 tareas del examen**, con retroalimentación y explicación.
-- **352 palabras** con repaso espaciado y audio.
-- **Aprender del error**: el primer fallo da una pista y otro intento; el segundo abre una explicación completa (por qué falla cada opción, dónde está la prueba en el texto, la regla y cómo resolver ese tipo). Lo fallado vuelve en la misma sesión hasta que sale a la primera.
-- **Juegos**: Caza la interferencia, Oído fino, Dictado, Pares sueltos y verbos irregulares, con récords, misiones diarias y watts.
-- **La señal de las 3:07**: radionovela en inglés, seis episodios con audio, de fácil a muy avanzado.
-- **Interferencias**: cada pregunta fallada vuelve hasta que la aciertas dos veces.
-- **Simulacros** completos (50, 47, 12 y 11 preguntas, con módulos adaptativos), cortos o por sección.
-- **Tarjetas QSL** que se ganan con constancia y enseñan expresiones de distintos países.
+- **Adaptive placement test** that decides where you start and skips what you already know.
+- **Daily plan** based on your level, goal, exam date and available minutes.
+- **46 lessons**, from the verb *to be* up to C2: grammar with the typical mistakes of Spanish speakers, strategy for each task, and pronunciation.
+- **All 12 exam tasks**, with feedback and explanations.
+- **352 words** with spaced repetition and audio.
+- **Learning from mistakes**: the first miss gives a hint and another try; the second opens a full explanation (why each option fails, where the evidence is in the text, the rule, and how to solve that type). Missed questions come back in the same session until you get them right the first time.
+- **Games**: Caza la interferencia, Oído fino, Dictado, Pares sueltos and irregular verbs, with records, daily missions and watts.
+- **La señal de las 3:07**: a radio drama in English, six episodes with audio, from easy to very advanced.
+- **Interferences**: each missed question returns until you get it right twice.
+- **Mock exams**: full (50, 47, 12 and 11 questions, with adaptive modules), short or by section.
+- **QSL cards** earned through consistency, which teach expressions from different countries.
 
-El progreso se guarda en `localStorage`; no hay cuentas. El único código de servidor son `api/review.ts` (corrección de textos con IA) y `api/explain.ts` (explicar una pregunta de otra forma). Se puede exportar e importar en Ajustes.
+Progress is stored in `localStorage`; there are no accounts. The only server code is `api/review.ts` (AI feedback on writing) and `api/explain.ts` (explains a question another way). Progress can be exported and imported in Settings.
 
-## Desarrollo
+## Development
 
 ```sh
 npm install
 npm run dev
-npm run check   # valida el contenido, compila y construye
+npm run check   # validates the content, compiles and builds
 ```
 
-## Contenido
+## Content
 
-Todo el temario está en `src/content/*.txt`, en un formato de texto simple que lee `parse.ts`. La primera opción (`+`) es la correcta; la app baraja el orden. Las notas de cada opción equivocada y las preguntas gemelas están en `deep-lessons.txt` y `deep-items.txt`; `npm run content` avisa si falta alguna.
+The whole syllabus is in `src/content/*.txt`, in a plain text format read by `parse.ts`. The first option (`+`) is the correct one; the app shuffles the order. Notes for each wrong option and the twin questions are in `deep-lessons.txt` and `deep-items.txt`; `npm run content` warns if any is missing.
 
-Si cambias un texto con audio, vuelve a generarlo (solo crea los archivos que falten):
+If you change a text that has audio, generate it again (it only creates the missing files):
 
 ```sh
 npm run content
-pip install kokoro-onnx soundfile   # y descarga kokoro-v1.0.onnx y voices-v1.0.bin
-python scripts/audio.py <carpeta-de-los-modelos>
+pip install kokoro-onnx soundfile   # and download kokoro-v1.0.onnx and voices-v1.0.bin
+python scripts/audio.py <models-folder>
 ```
 
-Las voces son de [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). Tipografías: Archivo y Literata (OFL).
+Voices are from [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). Typefaces: Archivo and Literata (OFL).
 
-## Límites
+## Limits
 
-- El nivel y los resultados de los simulacros son estimaciones de la app, no puntajes de ETS.
-- La transcripción de voz depende del navegador (Chrome, Edge y Safari). Sin ella, te grabas, te escuchas y te calificas con la rúbrica.
-- La revisión inmediata de textos usa reglas: detecta errores típicos, no todos. La corrección con IA es opcional y también puede equivocarse.
+- The level and mock exam results are the app's estimates, not ETS scores.
+- Speech transcription depends on the browser (Chrome, Edge and Safari). Without it, you record yourself, listen back and grade yourself with the rubric.
+- Instant writing feedback uses rules: it catches typical mistakes, not all of them. AI feedback is optional and can also be wrong.
 
-## Corrección con IA
+## AI feedback
 
-`api/review.ts` y `api/explain.ts` llaman a Vercel AI Gateway con el token OIDC del proyecto, sin claves guardadas. Usan modelos del plan gratuito (5 USD de crédito al mes). Si el crédito se acaba, la app sigue funcionando sin esa corrección. **Si algún día se compra crédito, el gasto deja de tener ese tope**: antes hay que poner un presupuesto en AI Gateway, porque la app es pública. Los límites por persona viven en memoria y solo frenan el abuso casual.
+`api/review.ts` and `api/explain.ts` call Vercel AI Gateway with the project's OIDC token, with no stored keys. They use models from the free plan (5 USD of credit per month). If the credit runs out, the app keeps working without that feedback. **If credit is ever purchased, spending no longer has that cap**: set a budget in AI Gateway first, because the app is public. Per-person limits live in memory and only slow down casual abuse.
 
-TOEFL y TOEFL iBT son marcas registradas de ETS. Este proyecto no está afiliado a ETS.
+TOEFL and TOEFL iBT are registered trademarks of ETS. This project is not affiliated with ETS.
